@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pi2-mvp-governado-e4"
+version = "1.1.0"
+description = "MVP Governado do Sistema de Inteligencia Tributaria de Palmas-TO (Grupo 1 - BIINAR/UFT)"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+include = ["pipeline*", "app*"]
