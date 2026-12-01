@@ -65,3 +65,6 @@ jobs:
         run: |
           pytest tests -v
           python codigo/verificar_portfolio_e4.py
+      - name: Ensaio Ponta a Ponta de Prontidao para a Banca (ENT-10)
+        run: |
+          python scripts/ensaio_defesa_ponta_a_ponta.py

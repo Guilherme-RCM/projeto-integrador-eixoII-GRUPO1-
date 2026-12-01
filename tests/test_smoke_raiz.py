@@ -34,3 +34,11 @@ def test_governanca_raiz_ci_licenca_e_minimizacao_a04_a05_a15() -> None:
     assert not (RAIZ / "dados" / "servidores.csv").exists()
     assert not (RAIZ / "dados" / "dispensas.csv").exists()
     assert not (RAIZ / "dados" / "estagiarios.csv").exists()
+
+
+def test_ensaio_defesa_ponta_a_ponta_cinco_etapas_aprovadas() -> None:
+    from scripts.ensaio_defesa_ponta_a_ponta import executar_ensaio_ponta_a_ponta
+
+    rel = executar_ensaio_ponta_a_ponta(salvar_json=False)
+    assert rel["pronto_para_defesa_banca"] is True
+    assert rel["etapas_aprovadas"] == rel["total_etapas"] == 5

@@ -15,7 +15,8 @@
 
 ## Vitrine Rápida para a Banca Avaliadora (1 Clique)
 
-- **[Índice Executivo Consolidado da Defesa (`docs/README.md`)](docs/README.md)**
+- **[Índice Executivo Consolidado da Defesa (`docs/README.md`)](docs/README.md)** · **[Dossiê de Defesa contra Banca Crítica (`DOSSIE_DEFESA_BANCA_CRITICA_04DEZ.md`)](docs/defesa/DOSSIE_DEFESA_BANCA_CRITICA_04DEZ.md)**
+- **Ensaio Ponta a Ponta Offline (`< 10 s`):** `python scripts/ensaio_defesa_ponta_a_ponta.py` → [`RELATORIO_PRONTIDAO_BANCA.json`](docs/defesa/RELATORIO_PRONTIDAO_BANCA.json)
 - **Componente A — MVP Técnico Executável (Interseção Zero A01 + Autossuficiente A02):** [`sprint 5/E4/mvp/`](sprint%205/E4/mvp/README.md)
   - Desktop Qt: `cd "sprint 5/E4/mvp" && python -m app.qt`
   - Reserva Web Streamlit: `cd "sprint 5/E4/mvp" && streamlit run app/painel_sprint4.py`

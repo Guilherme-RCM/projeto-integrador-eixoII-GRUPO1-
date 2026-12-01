@@ -1,0 +1,60 @@
+{
+  "projeto": "Sistema de Inteligencia Tributaria — Priorizacao da Divida Ativa de Palmas-TO (Grupo 1)",
+  "data_verificacao_utc": "2026-12-01T18:47:48.254744+00:00",
+  "total_etapas": 5,
+  "etapas_aprovadas": 5,
+  "pronto_para_defesa_banca": true,
+  "etapas": [
+    {
+      "etapa": "E1_Raiz_e_Engenharia_Software",
+      "aprovado": true,
+      "detalhes": {
+        "pastas_oficiais": 5,
+        "contrato_engenharia_software": true,
+        "ci_raiz_ativa_a05": true,
+        "licenca_e_notice_a15": true,
+        "acervo_dados_higienizado_a04_a12": true,
+        "pedido_sefin_e_dossie": true
+      }
+    },
+    {
+      "etapa": "E2_Sprint2_SQL_Guardrail_e_Snapshot_Atomico",
+      "aprovado": true,
+      "detalhes": {
+        "bloqueio_drop_banco_persistente_a06": true,
+        "snapshot_atomico_sha256_a13": "45f1c487f7ff767e",
+        "linhas_amostra_lidas": 10,
+        "migracao_nao_destrutiva_v002": true
+      }
+    },
+    {
+      "etapa": "E3_Sprint3_Coleta_Isolada_e_WCAG22",
+      "aprovado": true,
+      "detalhes": {
+        "coleta_sem_io_no_import_a07": true,
+        "rotulos_wcag_painel_html_a10": true,
+        "diario_sem_placeholders_p02": true
+      }
+    },
+    {
+      "etapa": "E4_Sprint4_Checksums_ML_e_Isolamento_Sintetico",
+      "aprovado": true,
+      "detalhes": {
+        "artefatos_v1_integros_a08": 6,
+        "preservar_blob_original_default_false_a14": true,
+        "bloqueio_documento_nao_sintetico_a14": true
+      }
+    },
+    {
+      "etapa": "E5_Sprint5_Portfolio_15_Controles_e_Gate_A01",
+      "aprovado": true,
+      "detalhes": {
+        "controles_e4": "15/15",
+        "id_lote_governado_ativo": "20261201T083000-a01f5e",
+        "devedores_elegiveis": 37863,
+        "creditos_elegiveis": 56458,
+        "protegidos_expostos": 0
+      }
+    }
+  ]
+}
