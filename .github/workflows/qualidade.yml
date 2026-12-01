@@ -1,0 +1,67 @@
+name: Qualidade e Governanca PI2 (A01-A15)
+
+on:
+  push:
+    branches: [main, "fix/*", "sprint-*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fundacao-e-dados:
+    name: Raiz, Eng. Software, Sprint 2 e Sprint 3
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias de teste
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pytest-bdd numpy pandas pyyaml
+      - name: Smoke tests da Raiz e Engenharia de Software
+        run: |
+          pytest tests/test_smoke_raiz.py -v
+          pytest "Atividade Final engenharia de software/tests" -v
+      - name: Suite de Estruturas, Parser e Seguranca SQL (Sprint 2 — A06/A13)
+        working-directory: sprint 2
+        run: |
+          pytest tests/test_grafo.py tests/test_heap.py tests/test_indice_hash.py \
+                 tests/test_parser.py tests/test_integracao_estruturas.py \
+                 tests/test_remediacao_a06_a13.py -v
+      - name: Suite de Camadas, Qualidade V01, Coleta A07 e WCAG A10 (Sprint 3)
+        working-directory: sprint 3
+        run: |
+          pytest tests/test_camadas.py tests/test_qualidade.py tests/test_tabelas.py \
+                 tests/test_coleta_politica.py tests/test_remediacao_s3_a07_a10_v01.py -v
+
+  modelos-e-governanca:
+    name: Sprint 4 (ML/Contratos) e Sprint 5 (Gate Critico A01-A03)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias cientificas e de governanca
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r "sprint 4/requirements.txt" -r "sprint 4/requirements-dev.txt"
+      - name: Contratos arquiteturais import-linter e Suite Temporal ML (Sprint 4 — A08/A14)
+        working-directory: sprint 4
+        run: |
+          lint-imports --no-cache --no-logo --config pyproject.toml
+          pytest tests/ml/test_publicacao.py tests/ml/test_dados_tempo.py \
+                 tests/ml/test_divisao_protocolo.py tests/ml/test_avaliacao.py \
+                 tests/ml/test_remediacao_a08_a14.py -v
+      - name: Gate Eliminatorio A01 (Intersecao Zero), A02 (MVP Limpo) e 15 Controles E4
+        working-directory: sprint 5/E4
+        run: |
+          pytest tests -v
+          python codigo/verificar_portfolio_e4.py
