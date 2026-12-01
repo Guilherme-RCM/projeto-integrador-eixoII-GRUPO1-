@@ -1,52 +1,27 @@
-\# E3 — Proteção do IPTU Social (Sprint 5)
+# E3 — Proteção do IPTU Social (Sprint 5)
 
+Exclui deterministicamente os imóveis protegidos pelo **IPTU Social** (idosos, aposentados, pensionistas e PcD de baixa renda) das ações preditivas de cobrança, com comprovação por testes automatizados e teste de sabotagem.
 
+## Arquivos
 
-Exclui os imóveis protegidos (idosos, aposentados, pensionistas e PcD de baixa
+- [`gerar_protegidos_iptu_social.py`](gerar_protegidos_iptu_social.py): gera a tabela sintética apartada de imóveis protegidos (`SEMENTE = 20261125`, `31.089` imóveis protegidos = `27,94%` de `111.252`, apenas `0/1` e `id_imovel`, sem dados pessoais).
+- [`protecao_iptu_social.py`](protecao_iptu_social.py): implementa a dupla trava externa ao modelo — trava de entrada (`excluir_protegidos`) e trava de saída (`validar_lista_cobranca`, que levanta `ProtegidoNaListaError` sob falha fechada).
+- [`test_protecao_iptu_social.py`](test_protecao_iptu_social.py): `5` testes automatizados (`pytest`), incluindo verificação contra sabotagem.
+- [`TEXTOS_PARA_E1_E2.md`](TEXTOS_PARA_E1_E2.md): notas técnicas reconciliadas no Model Card e no RIA consolidados em [`../E4/docs/`](../E4/docs/README.md).
 
-renda) das ações preditivas de cobrança, com teste automatizado que comprova.
+## Como rodar
 
-
-
-\## Arquivos
-
-\- `gerar\_protegidos\_iptu\_social.py`: gera a tabela SINTÉTICA de imóveis protegidos.
-
-\- `protecao\_iptu\_social.py`: duas travas, fora do modelo. Entrada (`excluir\_protegidos`) e saída (`validar\_lista\_cobranca`).
-
-\- `test\_protecao\_iptu\_social.py`: 5 testes (pytest).
-
-
-
-\## Como rodar
-
+```powershell
+python "sprint 5/E3/gerar_protegidos_iptu_social.py"
+python -m pytest "sprint 5/E3/test_protecao_iptu_social.py" -v
 ```
 
-pip install pytest pandas numpy
+## Evidência e acoplamento ao lote publicado (Achado Crítico A01 encerrado)
 
-python gerar\_protegidos\_iptu\_social.py
+- Na etapa E3 isolada, os `5` testes comprovaram o mecanismo sobre carteira simulada (`5 passed`; sob sabotagem proposital da trava de entrada, `validar_lista_cobranca` barrou imediatamente os `31.089` protegidos).
+- Na consolidação final em [`../E4/`](../E4/README.md), o módulo foi acoplado diretamente à publicação física do lote governado [`20261201T083000-a01f5e`](../E4/mvp/resultados/lote/ativo.json) por [`../E4/codigo/publicar_lote_governado_e4.py`](../E4/codigo/publicar_lote_governado_e4.py) e fiscalizado em *runtime* por `_conferir_governanca_lote()` em [`../E4/mvp/pipeline/ml/painel.py`](../E4/mvp/pipeline/ml/painel.py), reduzindo de `14.647` devedores e `21.664` créditos protegidos expostos para **`0`**.
 
-python -m pytest -v
+## Limites declarados para eventual homologação municipal
 
-```
-
-
-
-\## Evidência
-
-\- Código correto: 5 passed.
-
-\- Trava de entrada sabotada de propósito: 2 failed, 3 passed. O teste apontou 31.089 imóveis protegidos na lista. Após desfazer a sabotagem: 5 passed.
-
-
-
-\## Limites declarados
-
-\- A base da Sprint 3 não tem dados de pessoas. A tabela de protegidos é SINTÉTICA, com semente própria. As taxas são premissas, não dados de Palmas.
-
-\- O teste prova o mecanismo, não a identificação de beneficiários reais.
-
-\- O módulo ainda NÃO está ligado ao pipeline `pipeline.ml` da Sprint 4. Os testes usam uma carteira simulada.
-
-\- "PcD de baixa renda" está como indicador sim/não. Falta conferir se a lei de Palmas define um corte de renda.
-
+- A tabela de protegidos é **sintética**, com semente própria (`20261125`); as proporções parametrizadas são premissas de engenharia de testes, e não estatísticas oficiais de Palmas.
+- Para eventual implantação institucional na Sefin Palmas, permanece obrigatório conectar as travas ao cadastro administrativo oficial de isenções (Lei Complementar Municipal nº 285/2013, art. 20, II) e parametrizar o corte legal exato de renda familiar aplicável a PcD.

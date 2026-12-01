@@ -21,12 +21,12 @@
 
 | Componente / Entregável | Documentos em `docs/` (Markdown e PDF) | Código, Modelos e Testes em `E4/` | Evidência Verificada |
 |---|---|---|---|
-| **E4 — Portfólio Revisado e Governança Ética** | [`docs/E4_PORTFOLIO_GOVERNANCA_ETICA.md`](docs/E4_PORTFOLIO_GOVERNANCA_ETICA.md) · [`PDF`](docs/E4_PORTFOLIO_GOVERNANCA_ETICA.pdf) · [`docs/README.md`](docs/README.md) | [`codigo/pipeline_governado_e4.py`](codigo/pipeline_governado_e4.py) · [`codigo/verificar_portfolio_e4.py`](codigo/verificar_portfolio_e4.py) · [`tests/test_portfolio_governado_e4.py`](tests/test_portfolio_governado_e4.py) | Introdução Ética Digital/LGPD, 4 camadas, reconciliação E1–E3 e `12/12` controles aprovados. |
+| **E4 — Portfólio Revisado e Governança Ética** | [`docs/E4_PORTFOLIO_GOVERNANCA_ETICA.md`](docs/E4_PORTFOLIO_GOVERNANCA_ETICA.md) · [`PDF`](docs/E4_PORTFOLIO_GOVERNANCA_ETICA.pdf) · [`docs/README.md`](docs/README.md) | [`codigo/pipeline_governado_e4.py`](codigo/pipeline_governado_e4.py) · [`codigo/publicar_lote_governado_e4.py`](codigo/publicar_lote_governado_e4.py) · [`codigo/verificar_portfolio_e4.py`](codigo/verificar_portfolio_e4.py) · [`tests/test_portfolio_governado_e4.py`](tests/test_portfolio_governado_e4.py) | Introdução Ética Digital/LGPD, 4 camadas, reconciliação E1–E3 e `15/15` controles aprovados (`C01–C15`). |
 | **Componente B — Model Card Completo (E1 — 30%)** | [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md) · [`PDF Consolidado`](docs/MODEL_CARD_CONSOLIDADO_E4.pdf) · [`PDF Oficial E1`](docs/Model_Card_E1_Versao_Oficial.pdf) | [`docs/dados_auditoria/metadata_sprint4_v1.json`](docs/dados_auditoria/metadata_sprint4_v1.json) · [`metrics_sprint4_v1.json`](docs/dados_auditoria/metrics_sprint4_v1.json) | Padrão Mitchell et al. (2019): `M1` (`ROC-AUC 0,741`, apoio educativo) e `M2` (`ROC-AUC 0,508`, bloqueado para decisão individual). |
-| **Componente C — Relatório de Impacto Algorítmico (E2 — 55%)** | [`docs/RELATORIO_IMPACTO_ALGORITMICO.md`](docs/RELATORIO_IMPACTO_ALGORITMICO.md) · [`PDF`](docs/RELATORIO_IMPACTO_ALGORITMICO.pdf) | [`codigo/analise_shap_m1.py`](codigo/analise_shap_m1.py) · [`codigo/auditoria_fairness_e4.py`](codigo/auditoria_fairness_e4.py) | LGPD, Fairness (Paridade `44,72 p.p.`, TPR `36,73 p.p.`, FPR `32,17 p.p.`, IC 95% Wilson, Chouldechova) e SHAP Art. 20 (`73,8%`). |
-| **E3 — Proteção do IPTU Social no Código (15%)** | [`docs/PROTECAO_IPTU_SOCIAL_E3.md`](docs/PROTECAO_IPTU_SOCIAL_E3.md) | [`codigo/gerar_protegidos_iptu_social.py`](codigo/gerar_protegidos_iptu_social.py) · [`codigo/protecao_iptu_social.py`](codigo/protecao_iptu_social.py) · [`tests/test_protecao_iptu_social.py`](tests/test_protecao_iptu_social.py) | Exclusão determinística dos `31.089` imóveis protegidos (`27,94%`) por dupla trava comprovada via `pytest`. |
-| **Componente A — MVP Técnico Consolidado** | [`docs/MVP_SISTEMA_INTELIGENCIA_TRIBUTARIA.md`](docs/MVP_SISTEMA_INTELIGENCIA_TRIBUTARIA.md) · [`PDF`](docs/MVP_SISTEMA_INTELIGENCIA_TRIBUTARIA.pdf) | [`mvp/`](mvp/README.md) (`app/qt`, `app/painel_sprint4.py`, `modelos/v1/*.joblib`, `resultados/lote`) e [`docs/figuras/mvp/`](docs/figuras/mvp/) | Painéis Qt (`gov.br DS` / `WCAG 2.2`) e Streamlit sobre lote `SHA-256` conciliado em centavos (`R$ 60,12 mi` em aberto). |
-| **Governança e Rastreabilidade** | [`docs/ADRs_SPRINT5.md`](docs/ADRs_SPRINT5.md) · [`docs/DIARIO_DE_BORDO.md`](docs/DIARIO_DE_BORDO.md) | [`docs/dados_auditoria/verificacao_portfolio_e4.json`](docs/dados_auditoria/verificacao_portfolio_e4.json) | `5` ADRs ético-arquiteturais e diário de participação dos 5 integrantes. |
+| **Componente C — Relatório de Impacto Algorítmico (E2 — 55%)** | [`docs/RELATORIO_IMPACTO_ALGORITMICO.md`](docs/RELATORIO_IMPACTO_ALGORITMICO.md) · [`PDF`](docs/RELATORIO_IMPACTO_ALGORITMICO.pdf) | [`codigo/analise_shap_m1.py`](codigo/analise_shap_m1.py) · [`codigo/auditoria_fairness_e4.py`](codigo/auditoria_fairness_e4.py) · [`docs/dados_auditoria/shap_local_m1_v1.json`](docs/dados_auditoria/shap_local_m1_v1.json) | LGPD, Fairness (Paridade `44,72 p.p.`, TPR `36,73 p.p.`, FPR `32,17 p.p.`, IC 95% Wilson, Chouldechova) e SHAP Art. 20 (`73,8%`). |
+| **E3 — Proteção do IPTU Social no Código (15%)** | [`docs/PROTECAO_IPTU_SOCIAL_E3.md`](docs/PROTECAO_IPTU_SOCIAL_E3.md) | [`codigo/gerar_protegidos_iptu_social.py`](codigo/gerar_protegidos_iptu_social.py) · [`codigo/protecao_iptu_social.py`](codigo/protecao_iptu_social.py) · [`tests/test_protecao_iptu_social.py`](tests/test_protecao_iptu_social.py) | Exclusão determinística dos `31.089` imóveis protegidos (`27,94%`) acoplada ao lote ativo (`0` protegidos expostos). |
+| **Componente A — MVP Técnico Consolidado** | [`docs/MVP_SISTEMA_INTELIGENCIA_TRIBUTARIA.md`](docs/MVP_SISTEMA_INTELIGENCIA_TRIBUTARIA.md) · [`PDF`](docs/MVP_SISTEMA_INTELIGENCIA_TRIBUTARIA.pdf) | [`mvp/`](mvp/README.md) (`pipeline/`, `app/qt`, `app/painel_sprint4.py`, `modelos/v1/*.joblib`, `resultados/lote`) e [`docs/figuras/mvp/`](docs/figuras/mvp/) | Painéis Qt (`gov.br DS` / `WCAG 2.2`) e Streamlit autossuficientes sobre lote governado `20261201T083000-a01f5e` (`37.863` devedores elegíveis, `R$ 43,52 mi` em aberto). |
+| **Governança e Rastreabilidade** | [`docs/ADRs_SPRINT5.md`](docs/ADRs_SPRINT5.md) · [`docs/DIARIO_DE_BORDO.md`](docs/DIARIO_DE_BORDO.md) | [`docs/dados_auditoria/verificacao_portfolio_e4.json`](docs/dados_auditoria/verificacao_portfolio_e4.json) | `5` ADRs ético-arquiteturais e diário de participação dos 4 integrantes confirmados da equipe. |
 
 ---
 
@@ -46,26 +46,27 @@ E4/
 │   ├── MVP_SISTEMA_INTELIGENCIA_TRIBUTARIA.md / .pdf# [Componente A] Documentação consolidada do MVP e conciliação do lote
 │   ├── PROTECAO_IPTU_SOCIAL_E3.md                   # [E3] Arquitetura e evidências de teste da dupla trava do IPTU Social
 │   ├── ADRs_SPRINT5.md                              # Decisões arquiteturais e éticas da Sprint 5 (ADR-S5-01 a ADR-S5-05)
-│   ├── DIARIO_DE_BORDO.md                           # Cronograma, frentes e participação dos 5 integrantes da equipe
+│   ├── DIARIO_DE_BORDO.md                           # Cronograma, frentes e participação dos 4 integrantes da equipe
 │   ├── dados_auditoria/                             # Metadados sprint4-v1, protegidos_iptu_social.csv, fairness e JSON do verificador
 │   └── figuras/                                     # Gráficos SHAP, fairness (quintis e regiões) e as 9 capturas do painel Qt
-├── mvp/                                             # [Componente A — Artefatos Executáveis]
+├── mvp/                                             # [Componente A — Artefatos Executáveis Autossuficientes]
 │   ├── README.md                                    # Guia dos artefatos executáveis do MVP
+│   ├── pyproject.toml + pipeline/                   # Pacote pipeline embarcado (execução limpa sem PYTHONPATH externo)
 │   ├── app/                                         # Painel Principal Qt (app/qt) e Reserva Streamlit (painel_sprint4.py)
-│   ├── codigo/                                      # Camada compartilhada de leitura verificada do lote e conciliação
 │   ├── modelos/v1/                                  # Binários congelados inadimplencia.joblib, recuperabilidade.joblib e SHA-256
-│   └── resultados/lote/                             # Ponteiro ativo.json e lote imutável 20261108T042152-6f13fb
+│   └── resultados/lote/                             # Ponteiro ativo.json e lote governado imutável 20261201T083000-a01f5e
 ├── codigo/                                          # Módulos reprodutíveis da Sprint 5 (E3, SHAP, Fairness, Governança e PDFs)
 │   ├── gerar_protegidos_iptu_social.py              # [E3] Simulador determinístico dos 31.089 imóveis protegidos
 │   ├── protecao_iptu_social.py                      # [E3] Dupla trava externa: excluir_protegidos() e validar_lista_cobranca()
 │   ├── analise_shap_m1.py                           # [E2] Rotina de reprodução SHAP linear sobre sprint4-v1
 │   ├── pipeline_governado_e4.py                     # [E4] Ponte em 4 camadas (falha fechada, dupla trava, Art. 20 e SHA-256)
+│   ├── publicar_lote_governado_e4.py                # [E4/A01] Publicador atômico do lote governado sem imóveis protegidos
 │   ├── auditoria_fairness_e4.py                     # [E4] Intervalos de Wilson 95%, Regra dos 4/5, Chouldechova e figuras
 │   ├── gerar_pdfs_portfolio_e4.py                   # [E4] Renderizador institucional A4 dos documentos de /docs
-│   └── verificar_portfolio_e4.py                    # [E4] Verificador automatizado dos 12 controles de prontidão da entrega
-└── tests/                                           # Suíte automatizada pytest (12 testes cobrindo E3, governança, fairness e /docs)
+│   └── verificar_portfolio_e4.py                    # [E4] Verificador automatizado dos 15 controles de prontidão da entrega (CC <= 5)
+└── tests/                                           # Suíte automatizada pytest (15 testes cobrindo E3, governança, lote e /docs)
     ├── test_protecao_iptu_social.py                 # [E3] 5 testes originais comprovando exclusão dos imóveis protegidos
-    └── test_portfolio_governado_e4.py               # [E4] 7 testes integrados das 4 camadas, falha fechada, Art. 20 e portfólio
+    └── test_portfolio_governado_e4.py               # [E4] 10 testes integrados das 4 camadas, lote ativo pós-A01, Art. 20 e portfólio
 ```
 
 ---

@@ -52,17 +52,18 @@ Os gráficos gerados estão disponíveis na pasta `resultados/`.
 Execute o projeto no ambiente Python/Google Colab, a partir da raiz do repositório.
 
 ```bash
-python3 SPRINT-5/E2/codigo/analise_shap_m1.py
+python "sprint 5/E2/codigo/analise_shap_m1.py"
 ```
 
-O script utiliza os dados e o modelo da Sprint 4 e gera os gráficos SHAP na pasta `SPRINT-5/E2/resultados/`.
+O script verifica previamente o digest SHA-256 contra `checksums.sha256` antes de carregar `inadimplencia.joblib` (Achado `A08`) e gera os gráficos SHAP na pasta `sprint 5/E2/resultados/`.
 
 Consulte o relatório completo para conhecer as dependências, metodologia, métricas e limitações da análise.
 
 ## 6. Documentação principal
 
-O relatório completo está disponível em:
-
-`documentacao/RELATORIO_IMPACTO_ALGORITMICO.md`
+- Versão da etapa E2: [`documentacao/RELATORIO_IMPACTO_ALGORITMICO.md`](documentacao/RELATORIO_IMPACTO_ALGORITMICO.md)
+- Versão consolidada final (com IC 95% de Wilson, Regra dos 4/5, Chouldechova, integração E3 e lote governado `20261201T083000-a01f5e`): [`../E4/docs/RELATORIO_IMPACTO_ALGORITMICO.md`](../E4/docs/RELATORIO_IMPACTO_ALGORITMICO.md)
 
 ## 7. Limitação de uso
+
+Todos os dados individuais empregados neste experimento são **sintéticos** (`origem_dado = 'SINTETICO'`). Os modelos e escores avaliados não podem ser utilizados para cobrança automática, inscrição em dívida ativa, protesto ou execução fiscal contra cidadãos reais sem base legal específica, RIPD aprovado, acoplamento ao cadastro oficial de isenções (LC Municipal nº 285/2013) e supervisão humana efetiva.
