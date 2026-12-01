@@ -56,11 +56,13 @@ Banco e usuário da aplicação (uma vez, como root; dispensável com `--sem-ban
 CREATE DATABASE pi2_tributario CHARACTER SET utf8mb4;
 CREATE DATABASE pi2_tributario_teste CHARACTER SET utf8mb4;
 CREATE USER 'pi2_app'@'127.0.0.1' IDENTIFIED BY '<senha forte>';
-GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, ALTER, INDEX, REFERENCES, CREATE VIEW, SHOW VIEW
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX, REFERENCES, CREATE VIEW, SHOW VIEW
   ON pi2_tributario.* TO 'pi2_app'@'127.0.0.1';
 GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, ALTER, INDEX, REFERENCES, CREATE VIEW, SHOW VIEW
   ON pi2_tributario_teste.* TO 'pi2_app'@'127.0.0.1';
 ```
+
+> **Nota de menor privilégio (Achado A06):** o usuário da aplicação (`pi2_app`) **não** recebe `DROP` sobre o banco persistente `pi2_tributario.*`; comandos destrutivos (`DROP`/`TRUNCATE`) são restritos ao banco efêmero de testes (`*_teste`) e bloqueados em *runtime* no executor SQL.
 
 Pipeline:
 

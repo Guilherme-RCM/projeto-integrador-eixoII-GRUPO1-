@@ -63,9 +63,17 @@ A série temporal precisa mostrar a lacuna de 2018 e a troca de fonte, e não es
 
 Todo visual que usar `setores_simulados` precisa dizer que o dado é simulado. Coloque "(dados simulados)" no título do visual e mantenha-o numa página separada, "Simulação — ADR-003", para que ninguém leia a inadimplência simulada como observada (ver o relatório de EDA, seção de relação e mapas).
 
-## 5. Entrega
+## 5. Entrega e reconciliação entre artefatos visuais (A11)
 
 O arquivo vai para `powerbi/painel_sefin_v1.pbix` (ou por link no README, se passar de 50 MB) e a captura de tela do filtro cruzado em ação vai para `docs/sprint3/figuras/powerbi_filtro_cruzado.png`. Antes de entregar, atualize o painel depois de apagar `data/limpo` e `data/pronto` e rodar `python etl_sefin.py --offline`: se o painel continuar igual, ele depende só do pipeline, como deve ser.
+
+Como o arquivo binário `.pbix` depende de licença desktop local e não é auditável por *diff* textual em integração contínua, a equipe consolidou a rastreabilidade visual em três camadas complementares que consomem exatamente os mesmos indicadores em centavos inteiros deflacionados pelo IPCA (`data/pronto/`):
+
+| Camada visual | Artefato auditável no repositório | Indicadores reconciliados (`data/pronto/`) | Conformidade de acessibilidade e governança |
+|---|---|---|---|
+| **Especificação BI Desktop** | `docs/sprint3/power_bi.md` (este guia DAX + Power Query) | `Arrecadação real (R$ mi)`, `Participação da dívida ativa`, `Variação real anual (%)` e `Inadimplência simulada (SIMULADO)` | Separação obrigatória da aba `"Simulação — ADR-003"` e anotação explícita da lacuna de 2018 (`D-REC-05`) |
+| **Painel Web Estático Autocontido** | `painel_interativo_sefin.html` | Mesmas séries de `receita_tributaria.csv` e `indicadores_receita_anual.csv`, inspecionáveis em qualquer navegador sem servidor | Remediado para **WCAG 2.2 Nível AA** (rótulos programáticos `<label for>` + `aria-label` em `anoInicio`/`anoFim`, contraste mínimo e navegação por teclado — Achado `A10`) |
+| **Painéis Analíticos Operacionais (MVP)** | `sprint 4/app/painel_sprint4.py` (Streamlit) e `sprint 5/E4/mvp/app/qt/` (PySide6) | Consumo de lotes governados imutáveis (`manifesto.json` + SHA-256), exibindo apenas créditos elegíveis (37.863 devedores / 56.458 créditos no lote `20261201T083000-a01f5e`) | Bloqueio em *runtime* de lote sem auditoria de *fairness* ou com M2 individual não calibrado (Achados `A01` e `A02`) |
 
 ## Referências
 

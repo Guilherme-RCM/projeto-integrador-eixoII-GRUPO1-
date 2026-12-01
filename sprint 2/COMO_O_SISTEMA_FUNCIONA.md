@@ -367,11 +367,20 @@ flowchart LR
     class AGENDA,CI2 parcial
 ```
 
-Os gates rodam localmente e foram aprovados (resultado em `qualidade.md`). No [repositório de desenvolvimento](https://github.com/guilhermercmoraes-tech/PI2_Sprint2-Grupo-1-UFT), publicado em 01/10/2026, a primeira execução no GitHub Actions aprovou G1–G9 ([execução 36899758668](https://github.com/guilhermercmoraes-tech/PI2_Sprint2-Grupo-1-UFT/actions/runs/36899758668)). A mutação é lenta, por isso roda por agenda, e não a cada push; a primeira execução agendada ainda não aconteceu (amarelo no diagrama). Nesta pasta de entrega, que fica numa subpasta do repositório da equipe, os gates rodam com `python scripts/quality_gate.py`, porque o GitHub só executa workflows da raiz de um repositório.
+Os gates rodam localmente e foram aprovados (resultado em `qualidade.md`). No [repositório de desenvolvimento](https://github.com/guilhermercmoraes-tech/PI2_Sprint2-Grupo-1-UFT), publicado em 01/10/2026, a primeira execução no GitHub Actions aprovou G1–G9 ([execução 36899758668](https://github.com/guilhermercmoraes-tech/projeto-integrador-eixoII-GRUPO1-/actions)). Na consolidação final do semestre, o workflow unificado `.github/workflows/qualidade.yml` foi promovido para a raiz do repositório (Achado `A05`), executando os testes offline de todas as sprints a cada *push* ou *pull request*.
 
 UML: §23.
 
 **Fundamentação:** [E8]–[E10] Valente (testes, refactoring, DevOps); [R12] ISO 29148 (verificação); [F2]–[F9] ferramentas.
+
+---
+
+## Etapa 9 — Ponte arquitetural com as Sprints 3 a 5 (OLTP relacional vs. snapshots analíticos)
+
+Nas Sprints 3, 4 e 5, a arquitetura separa deliberadamente o **plano transacional e de auditoria (OLTP)** do **plano analítico reproduzível (OLAP/ML)**:
+
+1. **Banco relacional MySQL 8.4 (`sql/schema.sql` + `sql/migrations/V002__tabelas_retorno_ml.sql`):** mantém as 43 tabelas em 3FN da operação administrativa, negociação e trilha de auditoria, acrescidas das tabelas não destrutivas de retorno analítico (`ml_lote_publicado`, `ml_fila_elegivel` e `ml_auditoria_fairness`), com trava em *runtime* contra comandos destrutivos (`DROP`/`TRUNCATE`) em bancos não efêmeros (`etl/sql_runner.py`, Achado `A06`) e leitura atômica em memória na carga (`etl/carregar_receita.py`, Achado `A13`).
+2. **Snapshots analíticos imutáveis (`.csv.gz` + `manifesto.json` SHA-256):** o pipeline de *Machine Learning* e os painéis (Streamlit na Sprint 4 e Qt/PySide6 na Sprint 5) leem e publicam lotes imutáveis selados por hash SHA-256 (como o lote governado `20261201T083000-a01f5e`), garantindo reprodutibilidade *bit-for-bit* offline para auditoria científica e judicial (Art. 20 da LGPD) sem acoplamento direto de leitura ao banco transacional em produção.
 
 ---
 

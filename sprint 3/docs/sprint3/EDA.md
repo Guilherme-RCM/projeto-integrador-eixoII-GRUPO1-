@@ -346,6 +346,13 @@ As conclusões desta análise têm alcance delimitado, e explicitar esse alcance
 
 Os próximos passos decorrem diretamente dessas limitações. A base de créditos da Sefin, pseudonimizada antes do armazenamento (LGPD), permitirá substituir a simulação pelo dado observado e refazer as figuras de relação e o mapa sem a marca SIMULADO; a conferência dos totais anuais com as declarações contábeis do município resolverá a dúvida sobre 2017; e o modelo da Sprint 4 deverá usar apenas os atributos conhecidos no lançamento.
 
+### 12.1. Reconciliação macrofiscal com o estoque contábil da Dívida Ativa (SICONFI / ODS 17.1)
+
+Para situar a série arrecadatória do pipeline diante dos balanços patrimoniais declarados por Palmas no SICONFI/STN, cumpre distinguir **fluxo anual recuperado** (medido em `receita_tributaria.csv`) de **estoque inscrito em Dívida Ativa**:
+
+- **Evolução do estoque inscrito:** o saldo contábil reportado passou de **R$ 1,06 bilhão** (início de 2024) para **R$ 919,6 milhões** (início de 2025), apresentando salto para **R$ 1,88 bilhão** no encerramento de 2025 — variação abrupta que exige nota de cautela por possível reclassificação ou ajuste contábil de créditos inscritos e não deve ser lida isoladamente como deterioração comportamental imediata.
+- **Taxa histórica de recuperação efetiva vs. premissa uniforme:** nos balanços municipais históricos, a recuperação anual mediana da dívida ativa situa-se em **4,06%** do estoque (com fração expressiva estruturalmente irrecuperável ou prescrita nos termos do art. 174 do CTN), ao passo que a autonomia fiscal municipal (ODS 17.1 — receitas próprias sobre receita corrente) oscila entre **24,4% e 29,1%**. Esse contraste explica por que a simulação inicial com probabilidade uniforme de recuperação (~12% em 365 dias) produziu sinal preditivo individual nulo no classificador M2 (`ROC-AUC = 0,508` na Sprint 4), motivando na evolução arquitetural a substituição por especificação de **mistura de cura (*mixture cure*)** capaz de separar créditos estruturalmente incobráveis dos recuperáveis (BOEMIO et al., 2018; KLEVEN et al., 2011).
+
 ## Referências
 
 - ALM; HODGE; SANDS et al. Detroit Property Tax Delinquency: Social Contract in Crisis. *Public Finance and Management*, v. 14, n. 3, p. 280-305, 2014. DOI: [10.1177/152397211401400302](https://doi.org/10.1177/152397211401400302).
