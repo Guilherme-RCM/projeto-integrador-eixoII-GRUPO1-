@@ -1,0 +1,1401 @@
+[
+ {
+  "id": "abedin2021",
+  "doi": "10.1109/ACCESS.2020.3048018",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Tax Default Prediction Using Feature Transformation-Based Machine Learning",
+   "subtitulo": "",
+   "autores": [
+    "Abedin",
+    "Chi",
+    "Uddin",
+    "Satu",
+    "Khan",
+    "Hajek"
+   ],
+   "ano": 2021,
+   "veiculo": "IEEE Access",
+   "volume": "9",
+   "numero": null,
+   "paginas": "19864-19881",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "alm2014",
+  "doi": "10.1177/152397211401400302",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Detroit Property Tax Delinquency: Social Contract in Crisis",
+   "subtitulo": "",
+   "autores": [
+    "Alm",
+    "Hodge",
+    "Sands",
+    "Skidmore"
+   ],
+   "ano": 2014,
+   "veiculo": "Public Finance and Management",
+   "volume": "14",
+   "numero": "3",
+   "paginas": "280-305",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "alm2016",
+  "doi": "10.1016/j.regsciurbeco.2016.02.006",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Property tax delinquency and its spillover effects on nearby properties",
+   "subtitulo": "",
+   "autores": [
+    "Alm",
+    "Hawley",
+    "Lee",
+    "Miller"
+   ],
+   "ano": 2016,
+   "veiculo": "Regional Science and Urban Economics",
+   "volume": "58",
+   "numero": null,
+   "paginas": "71-77",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "alvarezmelis2018",
+  "doi": "10.48550/arXiv.1806.08049",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "On the Robustness of Interpretability Methods",
+   "subtitulo": "",
+   "autores": [
+    "Alvarez-Melis",
+    "Jaakkola"
+   ],
+   "ano": 2018,
+   "veiculo": "arXiv",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "Preprint",
+   "registro": "DataCite"
+  }
+ },
+ {
+  "id": "amico2018",
+  "doi": "10.1146/annurev-statistics-031017-100101",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Cure Models in Survival Analysis",
+   "subtitulo": "",
+   "autores": [
+    "Amico",
+    "Van Keilegom"
+   ],
+   "ano": 2018,
+   "veiculo": "Annual Review of Statistics and Its Application",
+   "volume": "5",
+   "numero": "1",
+   "paginas": "311-342",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "barocas2016",
+  "doi": "10.15779/Z38BG31",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Big Data�s Disparate Impact",
+   "subtitulo": "",
+   "autores": [
+    "Barocas, Solon; Selbst, Andrew D"
+   ],
+   "ano": 2016,
+   "veiculo": "clr",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "Text",
+   "registro": "DataCite"
+  }
+ },
+ {
+  "id": "benjamini1995",
+  "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+   "subtitulo": "",
+   "autores": [
+    "Benjamini",
+    "Hochberg"
+   ],
+   "ano": 1995,
+   "veiculo": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+   "volume": "57",
+   "numero": "1",
+   "paginas": "289-300",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "black2022",
+  "doi": "10.1145/3531146.3533204",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Algorithmic Fairness and Vertical Equity: Income Fairness with IRS Tax Audit Models",
+   "subtitulo": "",
+   "autores": [
+    "Black",
+    "Elzayn",
+    "Chouldechova",
+    "Goldin",
+    "Ho"
+   ],
+   "ano": 2022,
+   "veiculo": "2022 ACM Conference on Fairness Accountability and Transparency",
+   "volume": null,
+   "numero": null,
+   "paginas": "1479-1503",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "brown2001",
+  "doi": "10.1214/ss/1009213286",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Interval Estimation for a Binomial Proportion",
+   "subtitulo": "",
+   "autores": [
+    "Brown",
+    "Cai",
+    "DasGupta"
+   ],
+   "ano": 2001,
+   "veiculo": "Statistical Science",
+   "volume": "16",
+   "numero": "2",
+   "paginas": "101-133",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "chicco2020",
+  "doi": "10.1186/s12864-019-6413-7",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation",
+   "subtitulo": "",
+   "autores": [
+    "Chicco",
+    "Jurman"
+   ],
+   "ano": 2020,
+   "veiculo": "BMC Genomics",
+   "volume": "21",
+   "numero": "1",
+   "paginas": null,
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "chirico2019",
+  "doi": "10.17310/ntj.2019.3.01",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "DETERRING PROPERTY TAX DELINQUENCY IN PHILADELPHIA",
+   "subtitulo": "AN EXPERIMENTAL EVALUATION OF NUDGE STRATEGIES",
+   "autores": [
+    "Chirico",
+    "Inman",
+    "Loeffler",
+    "MacDonald",
+    "Sieg"
+   ],
+   "ano": 2019,
+   "veiculo": "National Tax Journal",
+   "volume": "72",
+   "numero": "3",
+   "paginas": "479-506",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "chouldechova2017",
+  "doi": "10.1089/big.2016.0047",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments",
+   "subtitulo": "",
+   "autores": [
+    "Chouldechova"
+   ],
+   "ano": 2017,
+   "veiculo": "Big Data",
+   "volume": "5",
+   "numero": "2",
+   "paginas": "153-163",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "corbettdavies2017",
+  "doi": "10.1145/3097983.3098095",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Algorithmic Decision Making and the Cost of Fairness",
+   "subtitulo": "",
+   "autores": [
+    "Corbett-Davies",
+    "Pierson",
+    "Feller",
+    "Goel",
+    "Huq"
+   ],
+   "ano": 2017,
+   "veiculo": "Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+   "volume": null,
+   "numero": null,
+   "paginas": "797-806",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "dirick2017",
+  "doi": "10.1057/s41274-016-0128-9",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Time to default in credit scoring using survival analysis: a benchmark study",
+   "subtitulo": "",
+   "autores": [
+    "Dirick",
+    "Claeskens",
+    "Baesens"
+   ],
+   "ano": 2017,
+   "veiculo": "Journal of the Operational Research Society",
+   "volume": "68",
+   "numero": "6",
+   "paginas": "652-665",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "doshivelez2017",
+  "doi": "10.48550/arXiv.1702.08608",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Towards A Rigorous Science of Interpretable Machine Learning",
+   "subtitulo": "",
+   "autores": [
+    "Doshi-Velez",
+    "Kim"
+   ],
+   "ano": 2017,
+   "veiculo": "arXiv",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "Preprint",
+   "registro": "DataCite"
+  }
+ },
+ {
+  "id": "dwork2012",
+  "doi": "10.1145/2090236.2090255",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Fairness through awareness",
+   "subtitulo": "",
+   "autores": [
+    "Dwork",
+    "Hardt",
+    "Pitassi",
+    "Reingold",
+    "Zemel"
+   ],
+   "ano": 2012,
+   "veiculo": "Proceedings of the 3rd Innovations in Theoretical Computer Science Conference",
+   "volume": null,
+   "numero": null,
+   "paginas": "214-226",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "efron1979",
+  "doi": "10.1214/aos/1176344552",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Bootstrap Methods: Another Look at the Jackknife",
+   "subtitulo": "",
+   "autores": [
+    "Efron"
+   ],
+   "ano": 1979,
+   "veiculo": "The Annals of Statistics",
+   "volume": "7",
+   "numero": "1",
+   "paginas": "1-26",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "farewell1982",
+  "doi": "10.2307/2529885",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "The Use of Mixture Models for the Analysis of Survival Data with Long-Term Survivors",
+   "subtitulo": "",
+   "autores": [
+    "Farewell"
+   ],
+   "ano": 1982,
+   "veiculo": "Biometrics",
+   "volume": "38",
+   "numero": "4",
+   "paginas": "1041",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "feldman2015",
+  "doi": "10.1145/2783258.2783311",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Certifying and Removing Disparate Impact",
+   "subtitulo": "",
+   "autores": [
+    "Feldman",
+    "Friedler",
+    "Moeller",
+    "Scheidegger",
+    "Venkatasubramanian"
+   ],
+   "ano": 2015,
+   "veiculo": "Proceedings of the 21th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+   "volume": null,
+   "numero": null,
+   "paginas": "259-268",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "friedler2021",
+  "doi": "10.1145/3433949",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "The (Im)possibility of fairness",
+   "subtitulo": "different value systems require different mechanisms for fair decision making",
+   "autores": [
+    "Friedler",
+    "Scheidegger",
+    "Venkatasubramanian"
+   ],
+   "ano": 2021,
+   "veiculo": "Communications of the ACM",
+   "volume": "64",
+   "numero": "4",
+   "paginas": "136-143",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "gebru2021",
+  "doi": "10.1145/3458723",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Datasheets for datasets",
+   "subtitulo": "",
+   "autores": [
+    "Gebru",
+    "Morgenstern",
+    "Vecchione",
+    "Vaughan",
+    "Wallach",
+    "III",
+    "Crawford"
+   ],
+   "ano": 2021,
+   "veiculo": "Communications of the ACM",
+   "volume": "64",
+   "numero": "12",
+   "paginas": "86-92",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "gering2021",
+  "doi": "10.21527/2237-6453.2021.55.10665",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Determinantes da Inadimplência do IPTU no Município de Santa Maria/RS",
+   "subtitulo": "",
+   "autores": [
+    "Gering",
+    "Pinto",
+    "Vieira"
+   ],
+   "ano": 2021,
+   "veiculo": "Desenvolvimento em Questão",
+   "volume": "19",
+   "numero": "55",
+   "paginas": "115-131",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "gobbo2021",
+  "doi": "10.36810/rde.v3i50.7171",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "IPTU NO MUNICÍPIO DE PONTA GROSSA: INADIMPLÊNCIA E SUA CORRELAÇÃO COM A SEGREGAÇÃO RESIDENCIAL",
+   "subtitulo": "",
+   "autores": [
+    "Gobbo",
+    "Raiher"
+   ],
+   "ano": 2021,
+   "veiculo": "RDE – Revista de Desenvolvimento Econômico",
+   "volume": "3",
+   "numero": "50",
+   "paginas": "148-172",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "goodman2017",
+  "doi": "10.1609/aimag.v38i3.2741",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "European Union Regulations on Algorithmic Decision Making and a “Right to Explanation”",
+   "subtitulo": "",
+   "autores": [
+    "Goodman",
+    "Flaxman"
+   ],
+   "ano": 2017,
+   "veiculo": "AI Magazine",
+   "volume": "38",
+   "numero": "3",
+   "paginas": "50-57",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "hardt2016",
+  "doi": "10.48550/arXiv.1610.02413",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Equality of Opportunity in Supervised Learning",
+   "subtitulo": "",
+   "autores": [
+    "Hardt",
+    "Price",
+    "Srebro"
+   ],
+   "ano": 2016,
+   "veiculo": "arXiv",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "Preprint",
+   "registro": "DataCite"
+  }
+ },
+ {
+  "id": "hoglund2017",
+  "doi": "10.1016/j.eswa.2017.07.027",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Tax payment default prediction using genetic algorithm-based variable selection",
+   "subtitulo": "",
+   "autores": [
+    "Höglund"
+   ],
+   "ano": 2017,
+   "veiculo": "Expert Systems with Applications",
+   "volume": "88",
+   "numero": null,
+   "paginas": "368-375",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "kaminski2021",
+  "doi": "10.1093/idpl/ipaa020",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Algorithmic impact assessments under the GDPR: producing multi-layered explanations",
+   "subtitulo": "",
+   "autores": [
+    "Kaminski",
+    "Malgieri"
+   ],
+   "ano": 2021,
+   "veiculo": "International Data Privacy Law",
+   "volume": "11",
+   "numero": "2",
+   "paginas": "125-144",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "kamiran2012",
+  "doi": "10.1007/s10115-011-0463-8",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Data preprocessing techniques for classification without discrimination",
+   "subtitulo": "",
+   "autores": [
+    "Kamiran",
+    "Calders"
+   ],
+   "ano": 2012,
+   "veiculo": "Knowledge and Information Systems",
+   "volume": "33",
+   "numero": "1",
+   "paginas": "1-33",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "kearns2018",
+  "doi": "10.48550/arXiv.1711.05144",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Preventing Fairness Gerrymandering: Auditing and Learning for Subgroup Fairness",
+   "subtitulo": "",
+   "autores": [
+    "Kearns",
+    "Neel",
+    "Roth",
+    "Wu"
+   ],
+   "ano": 2017,
+   "veiculo": "arXiv",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "Preprint",
+   "registro": "DataCite"
+  }
+ },
+ {
+  "id": "kleinberg2017",
+  "doi": "10.4230/LIPIcs.ITCS.2017.43",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Inherent Trade-Offs in the Fair Determination of Risk Scores",
+   "subtitulo": "",
+   "autores": [
+    "Kleinberg",
+    "Mullainathan",
+    "Raghavan"
+   ],
+   "ano": 2017,
+   "veiculo": "LIPIcs, Volume 67, ITCS 2017",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "ConferencePaper",
+   "registro": "DataCite"
+  }
+ },
+ {
+  "id": "kriebel2020",
+  "doi": "10.1111/eufm.12242",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Forecasting recoveries in debt collection: Debt collectors and information production",
+   "subtitulo": "",
+   "autores": [
+    "Kriebel",
+    "Yam"
+   ],
+   "ano": 2020,
+   "veiculo": "European Financial Management",
+   "volume": "26",
+   "numero": "3",
+   "paginas": "537-559",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "lipton2018",
+  "doi": "10.48550/arXiv.1711.07076",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Does mitigating ML's impact disparity require treatment disparity?",
+   "subtitulo": "",
+   "autores": [
+    "Lipton",
+    "Chouldechova",
+    "McAuley"
+   ],
+   "ano": 2017,
+   "veiculo": "arXiv",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "Preprint",
+   "registro": "DataCite"
+  }
+ },
+ {
+  "id": "lundberg2017",
+  "doi": "10.48550/arXiv.1705.07874",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "A Unified Approach to Interpreting Model Predictions",
+   "subtitulo": "",
+   "autores": [
+    "Lundberg",
+    "Lee"
+   ],
+   "ano": 2017,
+   "veiculo": "arXiv",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "Preprint",
+   "registro": "DataCite"
+  }
+ },
+ {
+  "id": "matthews1975",
+  "doi": "10.1016/0005-2795(75)90109-9",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Comparison of the predicted and observed secondary structure of T4 phage lysozyme",
+   "subtitulo": "",
+   "autores": [
+    "Matthews"
+   ],
+   "ano": 1975,
+   "veiculo": "Biochimica et Biophysica Acta (BBA) - Protein Structure",
+   "volume": "405",
+   "numero": "2",
+   "paginas": "442-451",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "mcfadden1989",
+  "doi": "10.2307/1913621",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "A Method of Simulated Moments for Estimation of Discrete Response Models Without Numerical Integration",
+   "subtitulo": "",
+   "autores": [
+    "McFadden"
+   ],
+   "ano": 1989,
+   "veiculo": "Econometrica",
+   "volume": "57",
+   "numero": "5",
+   "paginas": "995",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "metcalf2021",
+  "doi": "10.1145/3442188.3445935",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Algorithmic Impact Assessments and Accountability",
+   "subtitulo": "The Co-construction of Impacts",
+   "autores": [
+    "Metcalf",
+    "Moss",
+    "Watkins",
+    "Singh",
+    "Elish"
+   ],
+   "ano": 2021,
+   "veiculo": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
+   "volume": null,
+   "numero": null,
+   "paginas": "735-746",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "miller2019",
+  "doi": "10.1016/j.artint.2018.07.007",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Explanation in artificial intelligence: Insights from the social sciences",
+   "subtitulo": "",
+   "autores": [
+    "Miller"
+   ],
+   "ano": 2019,
+   "veiculo": "Artificial Intelligence",
+   "volume": "267",
+   "numero": null,
+   "paginas": "1-38",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "mitchell2019",
+  "doi": "10.1145/3287560.3287596",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Model Cards for Model Reporting",
+   "subtitulo": "",
+   "autores": [
+    "Mitchell",
+    "Wu",
+    "Zaldivar",
+    "Barnes",
+    "Vasserman",
+    "Hutchinson",
+    "Spitzer",
+    "Raji",
+    "Gebru"
+   ],
+   "ano": 2019,
+   "veiculo": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
+   "volume": null,
+   "numero": null,
+   "paginas": "220-229",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "mitchell2021",
+  "doi": "10.1146/annurev-statistics-042720-125902",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Algorithmic Fairness: Choices, Assumptions, and Definitions",
+   "subtitulo": "",
+   "autores": [
+    "Mitchell",
+    "Potash",
+    "Barocas",
+    "D'Amour",
+    "Lum"
+   ],
+   "ano": 2021,
+   "veiculo": "Annual Review of Statistics and Its Application",
+   "volume": "8",
+   "numero": "1",
+   "paginas": "141-163",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "nist2023",
+  "doi": "10.6028/NIST.AI.100-1",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+   "subtitulo": "",
+   "autores": [
+    "Tabassi"
+   ],
+   "ano": 2023,
+   "veiculo": "National Institute of Standards and Technology (U.S.)",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "report",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "oecd2014",
+  "doi": "10.1787/9789264223257-en",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Working Smarter in Tax Debt Management",
+   "subtitulo": "",
+   "autores": [
+    "OECD"
+   ],
+   "ano": 2014,
+   "veiculo": "OECD",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "book",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "oflaherty1990",
+  "doi": "10.1016/0094-1190(90)90030-Q",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "The option value of tax delinquency: Theory",
+   "subtitulo": "",
+   "autores": [
+    "O'Flaherty"
+   ],
+   "ano": 1990,
+   "veiculo": "Journal of Urban Economics",
+   "volume": "28",
+   "numero": "3",
+   "paginas": "287-317",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "passi2019",
+  "doi": "10.1145/3287560.3287567",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Problem Formulation and Fairness",
+   "subtitulo": "",
+   "autores": [
+    "Passi",
+    "Barocas"
+   ],
+   "ano": 2019,
+   "veiculo": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
+   "volume": null,
+   "numero": null,
+   "paginas": "39-48",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "pleiss2017",
+  "doi": "10.48550/arXiv.1709.02012",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "On Fairness and Calibration",
+   "subtitulo": "",
+   "autores": [
+    "Pleiss",
+    "Raghavan",
+    "Wu",
+    "Kleinberg",
+    "Weinberger"
+   ],
+   "ano": 2017,
+   "veiculo": "arXiv",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "Preprint",
+   "registro": "DataCite"
+  }
+ },
+ {
+  "id": "raji2020",
+  "doi": "10.1145/3351095.3372873",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Closing the AI accountability gap",
+   "subtitulo": "defining an end-to-end framework for internal algorithmic auditing",
+   "autores": [
+    "Raji",
+    "Smart",
+    "White",
+    "Mitchell",
+    "Gebru",
+    "Hutchinson",
+    "Smith-Loud",
+    "Theron",
+    "Barnes"
+   ],
+   "ano": 2020,
+   "veiculo": "Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency",
+   "volume": null,
+   "numero": null,
+   "paginas": "33-44",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "ribeiro2016",
+  "doi": "10.1145/2939672.2939778",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "\"Why Should I Trust You?\"",
+   "subtitulo": "Explaining the Predictions of Any Classifier",
+   "autores": [
+    "Ribeiro",
+    "Singh",
+    "Guestrin"
+   ],
+   "ano": 2016,
+   "veiculo": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+   "volume": null,
+   "numero": null,
+   "paginas": "1135-1144",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "robinson1950",
+  "doi": "10.2307/2087176",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Ecological Correlations and the Behavior of Individuals",
+   "subtitulo": "",
+   "autores": [
+    "Robinson"
+   ],
+   "ano": 1950,
+   "veiculo": "American Sociological Review",
+   "volume": "15",
+   "numero": "3",
+   "paginas": "351",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "rodolfa2021",
+  "doi": "10.1038/s42256-021-00396-x",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Empirical observation of negligible fairness–accuracy trade-offs in machine learning for public policy",
+   "subtitulo": "",
+   "autores": [
+    "Rodolfa",
+    "Lamba",
+    "Ghani"
+   ],
+   "ano": 2021,
+   "veiculo": "Nature Machine Intelligence",
+   "volume": "3",
+   "numero": "10",
+   "paginas": "896-904",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "roth2006",
+  "doi": "10.1037/0021-9010.91.3.507",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Modeling the behavior of the 4/5ths rule for determining adverse impact: Reasons for caution.",
+   "subtitulo": "",
+   "autores": [
+    "Roth",
+    "Bobko",
+    "Switzer"
+   ],
+   "ano": 2006,
+   "veiculo": "Journal of Applied Psychology",
+   "volume": "91",
+   "numero": "3",
+   "paginas": "507-522",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "sarlet2020",
+  "doi": "10.30899/dfj.v14i42.875",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "PROTEÇÃO DE DADOS PESSOAIS COMO DIREITO FUNDAMENTAL NA CONSTITUIÇÃO FEDERAL BRASILEIRA DE 1988",
+   "subtitulo": "",
+   "autores": [
+    "Sarlet"
+   ],
+   "ano": 2020,
+   "veiculo": "Revista Brasileira de Direitos Fundamentais &amp; Justiça",
+   "volume": "14",
+   "numero": "42",
+   "paginas": "179-218",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "selbst2017",
+  "doi": "10.1093/idpl/ipx022",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Meaningful information and the right to explanation",
+   "subtitulo": "",
+   "autores": [
+    "Selbst",
+    "Powles"
+   ],
+   "ano": 2017,
+   "veiculo": "International Data Privacy Law",
+   "volume": "7",
+   "numero": "4",
+   "paginas": "233-242",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "selbst2019",
+  "doi": "10.1145/3287560.3287598",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Fairness and Abstraction in Sociotechnical Systems",
+   "subtitulo": "",
+   "autores": [
+    "Selbst",
+    "Boyd",
+    "Friedler",
+    "Venkatasubramanian",
+    "Vertesi"
+   ],
+   "ano": 2019,
+   "veiculo": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
+   "volume": null,
+   "numero": null,
+   "paginas": "59-68",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "silva2023",
+  "doi": "10.20873/uft.2359-0106.2023.v10n2.p584-612",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "A VISÃO DOS TRIBUNAIS SOBRE A REVISÃO DAS DECISÕES AUTOMATIZADAS À LUZ DO ART. 20 DA LGPD",
+   "subtitulo": "",
+   "autores": [
+    "Silva",
+    "Silva"
+   ],
+   "ano": 2023,
+   "veiculo": "Revista Vertentes do Direito",
+   "volume": "10",
+   "numero": "2",
+   "paginas": "584-612",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "stepanova2002",
+  "doi": "10.1287/opre.50.2.277.426",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Survival Analysis Methods for Personal Loan Data",
+   "subtitulo": "",
+   "autores": [
+    "Stepanova",
+    "Thomas"
+   ],
+   "ano": 2002,
+   "veiculo": "Operations Research",
+   "volume": "50",
+   "numero": "2",
+   "paginas": "277-289",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "suresh2021",
+  "doi": "10.1145/3465416.3483305",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "A Framework for Understanding Sources of Harm throughout the Machine Learning Life Cycle",
+   "subtitulo": "",
+   "autores": [
+    "Suresh",
+    "Guttag"
+   ],
+   "ano": 2021,
+   "veiculo": "Equity and Access in Algorithms, Mechanisms, and Optimization",
+   "volume": null,
+   "numero": null,
+   "paginas": "1-9",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "sweeney2002",
+  "doi": "10.1142/S0218488502001648",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "k-ANONYMITY: A MODEL FOR PROTECTING PRIVACY",
+   "subtitulo": "",
+   "autores": [
+    "SWEENEY"
+   ],
+   "ano": 2002,
+   "veiculo": "International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems",
+   "volume": "10",
+   "numero": "05",
+   "paginas": "557-570",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "tong2012",
+  "doi": "10.1016/j.ejor.2011.10.007",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Mixture cure models in credit scoring: If and when borrowers default",
+   "subtitulo": "",
+   "autores": [
+    "Tong",
+    "Mues",
+    "Thomas"
+   ],
+   "ano": 2012,
+   "veiculo": "European Journal of Operational Research",
+   "volume": "218",
+   "numero": "1",
+   "paginas": "132-139",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "vaupel1979",
+  "doi": "10.2307/2061224",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "The impact of heterogeneity in individual frailty on the dynamics of mortality",
+   "subtitulo": "",
+   "autores": [
+    "Vaupel",
+    "Manton",
+    "Stallard"
+   ],
+   "ano": 1979,
+   "veiculo": "Demography",
+   "volume": "16",
+   "numero": "3",
+   "paginas": "439-454",
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "verma2018",
+  "doi": "10.1145/3194770.3194776",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Fairness definitions explained",
+   "subtitulo": "",
+   "autores": [
+    "Verma",
+    "Rubin"
+   ],
+   "ano": 2018,
+   "veiculo": "Proceedings of the International Workshop on Software Fairness",
+   "volume": null,
+   "numero": null,
+   "paginas": "1-7",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "wachter2017",
+  "doi": "10.2139/ssrn.3063289",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR",
+   "subtitulo": "",
+   "autores": [
+    "Wachter",
+    "Mittelstadt",
+    "Russell"
+   ],
+   "ano": 2017,
+   "veiculo": "SSRN Electronic Journal",
+   "volume": null,
+   "numero": null,
+   "paginas": null,
+   "tipo_crossref": "journal-article",
+   "registro": "Crossref"
+  }
+ },
+ {
+  "id": "zafar2017",
+  "doi": "10.1145/3038912.3052660",
+  "conferido_em": "2026-11-24",
+  "verificado": true,
+  "problema": "",
+  "crossref": {
+   "titulo": "Fairness Beyond Disparate Treatment &amp; Disparate Impact",
+   "subtitulo": "Learning Classification without Disparate Mistreatment",
+   "autores": [
+    "Zafar",
+    "Valera",
+    "Gomez Rodriguez",
+    "Gummadi"
+   ],
+   "ano": 2017,
+   "veiculo": "Proceedings of the 26th International Conference on World Wide Web",
+   "volume": null,
+   "numero": null,
+   "paginas": "1171-1180",
+   "tipo_crossref": "proceedings-article",
+   "registro": "Crossref"
+  }
+ }
+]

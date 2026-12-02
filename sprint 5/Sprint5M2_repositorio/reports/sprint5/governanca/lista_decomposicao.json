@@ -1,0 +1,12 @@
+{
+  "devedores": 53078,
+  "fracao_variancia_principal": 0.67177667398631,
+  "fracao_variancia_score": 0.2108489236487997,
+  "score_p05_p50_p95": [
+    0.018615507500000003,
+    0.05459011,
+    0.0972006585
+  ],
+  "spearman_valor_esperado_vs_principal": 0.8817353401823611,
+  "variancia_log_valor_esperado": 1.127892994870007
+}

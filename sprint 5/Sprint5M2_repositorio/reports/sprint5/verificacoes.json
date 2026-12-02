@@ -1,0 +1,96 @@
+{
+  "executado_em": "2026-12-01T22:37:42-03:00",
+  "commit": "dc458dc",
+  "estado": "aprovado",
+  "reprovados": [],
+  "pendentes": [],
+  "controles": {
+    "testes": {
+      "status": "aprovado",
+      "resumo": "358 passed, 6 warnings in 31.30s"
+    },
+    "contratos": {
+      "status": "aprovado",
+      "resumo": "Contracts: 14 kept, 0 broken."
+    },
+    "tipos": {
+      "status": "aprovado",
+      "erros": 0
+    },
+    "estrutura": {
+      "status": "aprovado",
+      "complexidade_max": 10,
+      "maior_funcao_linhas": 37,
+      "maior_modulo_sloc": 199,
+      "menor_manutenibilidade": 42.7
+    },
+    "pacote_v2": {
+      "status": "aprovado",
+      "arquivos_conferidos": 6,
+      "modelos": {
+        "inadimplencia.joblib": "83b33066fe09",
+        "recuperabilidade.joblib": "65b4d30fdb68"
+      }
+    },
+    "v1_intacto": {
+      "status": "aprovado",
+      "modelos_iguais_aos_da_sprint4": {
+        "inadimplencia.joblib": true,
+        "recuperabilidade.joblib": true
+      }
+    },
+    "lote_v2": {
+      "status": "aprovado",
+      "lote": "20261124T124459-a74fce",
+      "imoveis_protegidos": 5473,
+      "protegidos_encontrados_no_lote": {
+        "creditos_m2": 0,
+        "devedores_m2": 0,
+        "risco_m1": 0
+      },
+      "atestado_concilia": true
+    },
+    "governanca": {
+      "status": "aprovado",
+      "saidas_integras": {
+        "equidade_grupos.csv": true,
+        "equidade_resumo.json": true,
+        "explicacao.json": true,
+        "explicacao_importancia.csv": true,
+        "lista_decomposicao.json": true,
+        "mitigacao.json": true,
+        "mitigacao_grupos.csv": true
+      },
+      "entradas_atuais": {
+        "configs/sprint5_v3.yaml": true,
+        "reports/sprint5/predicoes_m1.csv.gz": true,
+        "reports/sprint5/predicoes_m2.csv.gz": true
+      },
+      "fidelidade_erro_maximo": 1.1102230246251565e-15
+    },
+    "documentos": {
+      "status": "aprovado",
+      "premissas_violadas": [],
+      "documentos_desatualizados": [],
+      "pdfs_presentes": {
+        "MODEL_CARD": true,
+        "RIA": true,
+        "E3_iptu_social": true,
+        "ANEXO_B_recuperacao": true,
+        "ANEXO_C_dimensoes": true
+      }
+    },
+    "referencias": {
+      "status": "aprovado",
+      "resumo": "61/61 DOIs conferidos no cache"
+    },
+    "links": {
+      "status": "aprovado",
+      "quebrados": []
+    },
+    "privacidade": {
+      "status": "aprovado",
+      "achados": []
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "resultados": [
+    {
+      "versao": "completo",
+      "atributos": [
+        "idade_divida_dias",
+        "dias_desde_inscricao",
+        "valor_relativo_credito",
+        "creditos_inscritos_abertos_imovel",
+        "inadimplencias_imovel_t0",
+        "inadimplente_ultimo_exercicio",
+        "imovel_desocupado"
+      ],
+      "familia": "regressao_logistica",
+      "supera_referencia": true,
+      "roc_auc": 0.6326889728317503,
+      "average_precision": 0.08387363696600991,
+      "prevalencia": 0.0489843785238532,
+      "ganho_brier_sobre_constante": 0.0185345854505925,
+      "f1": 0.1334322453016815
+    },
+    {
+      "versao": "sem_desocupacao",
+      "atributos": [
+        "idade_divida_dias",
+        "dias_desde_inscricao",
+        "valor_relativo_credito",
+        "creditos_inscritos_abertos_imovel",
+        "inadimplencias_imovel_t0",
+        "inadimplente_ultimo_exercicio"
+      ],
+      "familia": "regressao_logistica",
+      "supera_referencia": true,
+      "roc_auc": 0.6049520436103808,
+      "average_precision": 0.07736882912855196,
+      "prevalencia": 0.0489843785238532,
+      "ganho_brier_sobre_constante": 0.014755899618326906,
+      "f1": 0.12768173297229743
+    }
+  ]
+}

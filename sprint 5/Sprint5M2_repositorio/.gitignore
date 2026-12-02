@@ -1,0 +1,65 @@
+# Segredos e configuração local
+.env
+*.local.txt
+
+# Dados: versionam-se a amostra pública, as entradas sintéticas usadas no treino (data/pronto), o extrato
+# de Palmas dos agregados do Censo 2022 e o cadastro SINTÉTICO do IPTU Social (Sprint 5); o bruto fica
+# fora (zips de até 142 MB) e nenhum desses arquivos contém dado pessoal real.
+data/*
+!data/amostra/
+!data/pronto/
+data/pronto/*
+!data/pronto/base_analitica_creditos.csv.gz
+!data/pronto/quadras_socioeconomia.csv
+!data/pronto/qualidade_dados.json
+!data/pronto/setores_socioeconomia.csv
+!data/pronto/simulacao_imoveis.csv.gz
+# alternativa 3 (pacote v3): base com a regra de cura em mistura, sua procedência e a série usada para calibrar λ
+!data/pronto/base_analitica_creditos_v3.csv.gz
+!data/pronto/base_analitica_creditos_v3.procedencia.json
+!data/pronto/receita_tributaria.csv
+!data/limpo/
+data/limpo/*
+!data/limpo/setores_ibge.csv
+!data/limpo/sociodemografia_setores_censo2022.csv
+!data/limpo/sociodemografia_setores_censo2022.procedencia.json
+!data/limpo/estoque_divida_ativa_siconfi.csv
+!data/limpo/estoque_divida_ativa_siconfi.procedencia.json
+# Sprint 5 (anexo C): agregados públicos usados na análise das dimensões de treino
+!data/limpo/censo2022_domicilios_setores_palmas.csv
+!data/limpo/censo2022_domicilios_setores_palmas.procedencia.json
+!data/limpo/renda_setores_censo2022.csv
+!data/limpo/quadras_geopalmas.csv
+!data/limpo/receita_nucleogov.csv
+!data/externo/
+!data/protegido/
+*.sqlite
+*.db
+
+# Sprint 4: vetores da base vetorial (57 MB) são regeráveis por `python base_vetorial.py construir`;
+# só o manifesto, com os SHA-256 de cada arquivo, é versionado (ADR-ML-10)
+banco_vetorial/*
+!banco_vetorial/manifesto.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Resultados gerados
+saida/
+
+# Artefatos de cobertura
+.coverage
+coverage.xml
+
+# Sprint 3: logs de execução (a evidência da execução real vai para docs/)
+logs/
+
+# Sprint 4: pastas temporárias da publicação atômica do lote
+reports/sprint4/lote.tmp/
+reports/sprint4/lote.antigo/
+reports/sprint5/lote.tmp/
+reports/sprint5/lote.antigo/

@@ -1,0 +1,73 @@
+{
+  "base_legal": "Lei Complementar nº 285/2013 (Código Tributário de Palmas), art. 20, II, a–d, e § 1º; texto consolidado em legislativo.palmas.to.gov.br, versão de 21/02/2024, consultado em 23/11/2026",
+  "beneficiarios": 5473,
+  "beta_idosos": 0.5,
+  "beta_renda": 1.0,
+  "fonte": "SINTETICO",
+  "gerador": "scripts/gerar_cadastro_iptu_social.py",
+  "imoveis_no_universo": 111252,
+  "insumos_sha256": {
+    "data/limpo/sociodemografia_setores_censo2022.csv": "12078767392cc9729a342f4df495958f32001ca3fff19e2af245d22c3f435946",
+    "data/pronto/base_analitica_creditos.csv.gz": "c45d7ea9b875fb59b0cf8a70f9f51f080d361e9c637f3bb3dfab504fa22951c3",
+    "data/pronto/simulacao_imoveis.csv.gz": "0c6e8562c8e604681a6635b21a9262d060f1404febdf0ce5f0ee2a8bcadff3bf"
+  },
+  "nota": "cadastro sintético: nenhum imóvel ou pessoa real; a renda e a idade usadas no sorteio são agregados do setor censitário (hipótese ecológica). A cobrança lê só id_imovel e vigência.",
+  "por_categoria": {
+    "APOSENTADO": 1602,
+    "IDOSO_65_MAIS": 2156,
+    "PENSIONISTA": 903,
+    "PESSOA_COM_DEFICIENCIA": 812
+  },
+  "por_quintil": [
+    {
+      "fracao_dos_protegidos": 0.360497,
+      "fracao_protegida": 0.079345,
+      "imoveis": 24866,
+      "protegidos": 1973,
+      "quintil_renda": 1,
+      "taxa_alvo": 0.05
+    },
+    {
+      "fracao_dos_protegidos": 0.324868,
+      "fracao_protegida": 0.069838,
+      "imoveis": 25459,
+      "protegidos": 1778,
+      "quintil_renda": 2,
+      "taxa_alvo": 0.05
+    },
+    {
+      "fracao_dos_protegidos": 0.179792,
+      "fracao_protegida": 0.045402,
+      "imoveis": 21673,
+      "protegidos": 984,
+      "quintil_renda": 3,
+      "taxa_alvo": 0.05
+    },
+    {
+      "fracao_dos_protegidos": 0.090627,
+      "fracao_protegida": 0.024875,
+      "imoveis": 19940,
+      "protegidos": 496,
+      "quintil_renda": 4,
+      "taxa_alvo": 0.05
+    },
+    {
+      "fracao_dos_protegidos": 0.044217,
+      "fracao_protegida": 0.01253,
+      "imoveis": 19314,
+      "protegidos": 242,
+      "quintil_renda": 5,
+      "taxa_alvo": 0.05
+    }
+  ],
+  "proporcoes_categorias_arbitrarias": {
+    "APOSENTADO": 0.3,
+    "IDOSO_65_MAIS": 0.4,
+    "PENSIONISTA": 0.15,
+    "PESSOA_COM_DEFICIENCIA": 0.15
+  },
+  "semente": 20261123,
+  "sha256_cadastro": "0552fb19e840b559a31856bbf8e317568b51389497fbda408939bd867e627620",
+  "taxa_alvo": 0.05,
+  "vigente_desde": "2021-01-01"
+}

@@ -1,0 +1,9 @@
+﻿modelo;metrica;validacao;erro_padrao;ic95_inf;ic95_sup;melhores_parametros;segundos_busca;dentro_de_um_erro_padrao;escolhido;tarefa
+dummy;average_precision;0.35855888219778975;0.0014295331975265853;0.35636303046918577;0.3618629406592991;{};0.74;False;False;M1
+regressao_logistica;average_precision;0.598578004919159;0.0028634749580643344;0.5942256177214685;0.6046012247246644;{'modelo__C': 10.0};2.71;True;True;M1
+arvore_decisao;average_precision;0.5827179219393874;0.002847320653546698;0.5784683044357491;0.5887504388717713;{'modelo__max_depth': 10, 'modelo__min_samples_leaf': 100};4.8;False;False;M1
+random_forest;average_precision;0.596841420576561;0.0028727186269858697;0.5920828490877368;0.6030157586389923;{'modelo__max_depth': 6, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 20};131.41;True;False;M1
+dummy;neg_brier_score;0.055693038113931136;0.00094981275594379;0.05374311508638441;0.05742348063705008;{};0.09;False;False;M2
+regressao_logistica;neg_brier_score;0.05512494089309735;0.0009594015142200674;0.05319963295915283;0.056902991889802065;{'modelo__C': 0.1};0.29;True;True;M2
+arvore_decisao;neg_brier_score;0.05503959713575042;0.000929032792797402;0.053143847277338035;0.056719972893870645;{'modelo__max_depth': 3, 'modelo__min_samples_leaf': 100};0.46;True;False;M2
+random_forest;neg_brier_score;0.05490870483451764;0.0009430662401573449;0.05298451829057285;0.05661437713084424;{'modelo__max_depth': 6, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 100};12.67;True;False;M2

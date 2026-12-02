@@ -1,0 +1,45 @@
+﻿modelo;params;mean_test_score;std_test_score;rank_test_score;mean_fit_time;split0_test_score;split1_test_score;tarefa
+dummy;{};0.33509014076518023;0.015385851634067249;1;0.17474043369293213;0.319704289131113;0.3504759923992475;M1
+regressao_logistica;{'modelo__C': 0.1};0.44918605120624167;0.12948176207512865;3;0.2638571262359619;0.319704289131113;0.5786678132813703;M1
+regressao_logistica;{'modelo__C': 1.0};0.44919170704507216;0.12948741791395915;2;0.26727187633514404;0.319704289131113;0.5786791249590313;M1
+regressao_logistica;{'modelo__C': 10.0};0.4491921681055263;0.1294878789744133;1;0.27579331398010254;0.319704289131113;0.5786800470799396;M1
+arvore_decisao;{'modelo__max_depth': 3, 'modelo__min_samples_leaf': 20};0.42051870383320866;0.10081441470209565;5;0.22728204727172852;0.319704289131113;0.5213331185353043;M1
+arvore_decisao;{'modelo__max_depth': 3, 'modelo__min_samples_leaf': 100};0.42051870383320866;0.10081441470209565;5;0.230759859085083;0.319704289131113;0.5213331185353043;M1
+arvore_decisao;{'modelo__max_depth': 6, 'modelo__min_samples_leaf': 20};0.4260446408850064;0.10634035175389342;3;0.2825239896774292;0.319704289131113;0.5323849926388998;M1
+arvore_decisao;{'modelo__max_depth': 6, 'modelo__min_samples_leaf': 100};0.4263441024989705;0.10663981336785752;2;0.27086520195007324;0.319704289131113;0.532983915866828;M1
+arvore_decisao;{'modelo__max_depth': 10, 'modelo__min_samples_leaf': 20};0.42522665030583784;0.10552236117472483;4;0.3233109712600708;0.319704289131113;0.5307490114805626;M1
+arvore_decisao;{'modelo__max_depth': 10, 'modelo__min_samples_leaf': 100};0.4272227921062489;0.1075185029751359;1;0.3302738666534424;0.319704289131113;0.5347412950813848;M1
+random_forest;{'modelo__max_depth': 6, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 20};0.449331929086469;0.129627639955356;3;3.275184154510498;0.319704289131113;0.578959569041825;M1
+random_forest;{'modelo__max_depth': 6, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 100};0.44906430244637263;0.12936001331525962;4;3.1929140090942383;0.319704289131113;0.5784243157616322;M1
+random_forest;{'modelo__max_depth': 6, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 20};0.4497109076785968;0.13000661854748377;1;3.8113338947296143;0.319704289131113;0.5797175262260805;M1
+random_forest;{'modelo__max_depth': 6, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 100};0.4494049764069701;0.12970068727585712;2;3.7200679779052734;0.319704289131113;0.5791056636828272;M1
+random_forest;{'modelo__max_depth': 12, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 20};0.44725392611818626;0.12754963698707325;6;4.6982728242874146;0.319704289131113;0.5748035631052595;M1
+random_forest;{'modelo__max_depth': 12, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 100};0.4466330469688201;0.1269287578377071;8;4.370493292808533;0.319704289131113;0.5735618048065272;M1
+random_forest;{'modelo__max_depth': 12, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 20};0.44755276606000216;0.12784847692888915;5;4.934554934501648;0.319704289131113;0.5754012429888913;M1
+random_forest;{'modelo__max_depth': 12, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 100};0.4470661086165256;0.12736181948541267;7;4.5803302526474;0.319704289131113;0.5744279281019383;M1
+random_forest;{'modelo__max_depth': None, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 20};0.4409453811845976;0.12124109205348463;12;6.6288875341415405;0.319704289131113;0.5621864732380822;M1
+random_forest;{'modelo__max_depth': None, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 100};0.44562967420975474;0.12592538507864173;10;5.13345730304718;0.319704289131113;0.5715550592883964;M1
+random_forest;{'modelo__max_depth': None, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 20};0.44149897921618864;0.12179469008507562;11;6.932154536247253;0.319704289131113;0.5632936693012642;M1
+random_forest;{'modelo__max_depth': None, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 100};0.4460381015441611;0.1263338124130481;9;5.257952570915222;0.319704289131113;0.5723719139572092;M1
+dummy;{};-0.06102075163831798;0.0;1;0.019101381301879883;-0.06102075163831798;;M2
+regressao_logistica;{'modelo__C': 0.1};-0.06116242323215374;0.0;1;0.04116702079772949;-0.06116242323215374;;M2
+regressao_logistica;{'modelo__C': 1.0};-0.06117826890532528;0.0;2;0.03550434112548828;-0.06117826890532528;;M2
+regressao_logistica;{'modelo__C': 10.0};-0.061179897334612786;0.0;3;0.03768110275268555;-0.061179897334612786;;M2
+arvore_decisao;{'modelo__max_depth': 3, 'modelo__min_samples_leaf': 20};-0.0608887586558795;0.0;2;0.04288768768310547;-0.0608887586558795;;M2
+arvore_decisao;{'modelo__max_depth': 3, 'modelo__min_samples_leaf': 100};-0.06032536107885272;0.0;1;0.03114771842956543;-0.06032536107885272;;M2
+arvore_decisao;{'modelo__max_depth': 6, 'modelo__min_samples_leaf': 20};-0.06167835663670465;0.0;4;0.042382240295410156;-0.06167835663670465;;M2
+arvore_decisao;{'modelo__max_depth': 6, 'modelo__min_samples_leaf': 100};-0.061015980495660274;0.0;3;0.041350364685058594;-0.061015980495660274;;M2
+arvore_decisao;{'modelo__max_depth': 10, 'modelo__min_samples_leaf': 20};-0.06391604159866149;0.0;6;0.048871755599975586;-0.06391604159866149;;M2
+arvore_decisao;{'modelo__max_depth': 10, 'modelo__min_samples_leaf': 100};-0.06192123152329668;0.0;5;0.04578685760498047;-0.06192123152329668;;M2
+random_forest;{'modelo__max_depth': 6, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 20};-0.060831693029974626;0.0;8;0.6353511810302734;-0.060831693029974626;;M2
+random_forest;{'modelo__max_depth': 6, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 100};-0.06045946548723898;0.0;1;0.6552350521087646;-0.06045946548723898;;M2
+random_forest;{'modelo__max_depth': 6, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 20};-0.0608032941703714;0.0;7;0.7965948581695557;-0.0608032941703714;;M2
+random_forest;{'modelo__max_depth': 6, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 100};-0.06047988147239056;0.0;2;0.7544257640838623;-0.06047988147239056;;M2
+random_forest;{'modelo__max_depth': 12, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 20};-0.06167481065777176;0.0;9;0.8404271602630615;-0.06167481065777176;;M2
+random_forest;{'modelo__max_depth': 12, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 100};-0.06062722190352355;0.0;3;0.7600975036621094;-0.06062722190352355;;M2
+random_forest;{'modelo__max_depth': 12, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 20};-0.06168392674351919;0.0;10;0.9117534160614014;-0.06168392674351919;;M2
+random_forest;{'modelo__max_depth': 12, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 100};-0.060658561478780626;0.0;5;0.8720464706420898;-0.060658561478780626;;M2
+random_forest;{'modelo__max_depth': None, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 20};-0.061941190279360694;0.0;11;0.9092175960540771;-0.061941190279360694;;M2
+random_forest;{'modelo__max_depth': None, 'modelo__max_features': 'sqrt', 'modelo__min_samples_leaf': 100};-0.06063846577269053;0.0;4;0.7866332530975342;-0.06063846577269053;;M2
+random_forest;{'modelo__max_depth': None, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 20};-0.06204019321582779;0.0;12;0.9848263263702393;-0.06204019321582779;;M2
+random_forest;{'modelo__max_depth': None, 'modelo__max_features': 0.7, 'modelo__min_samples_leaf': 100};-0.06068572748715912;0.0;6;0.8344852924346924;-0.06068572748715912;;M2

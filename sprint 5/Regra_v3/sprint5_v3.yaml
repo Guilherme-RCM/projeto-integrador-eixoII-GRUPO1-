@@ -1,0 +1,114 @@
+# Protocolo de modelagem da alternativa 3 da Sprint 5 (pacote v3), pré-especificado antes do treino.
+#
+# É o protocolo do pacote v2 (configs/sprint5.yaml, beneficiários do IPTU Social fora do treino e da pontuação)
+# com duas mudanças, ambas no M2 e ambas registradas antes do treino (ADR-ML-15):
+#   1. a base passa a ser a v3, em que o pagamento das dívidas inscritas segue a cura em mistura calibrada na taxa
+#      real de Palmas, com três dimensões na chance de um dia pagar (configs/recuperacao_v3.yaml);
+#   2. o M2 ganha o atributo imovel_desocupado (imóvel sem morador permanente), a dimensão que a regra pondera e
+#      que um cadastro imobiliário pode registrar.
+# O M1, as janelas, as grades, a seleção e a semente são os mesmos do v2. O v2 continua reproduzível pelo seu
+# protocolo (configs/sprint5.yaml) e intacto em models/sprint5/v2. É um CENÁRIO: o M2 aprende a regra imposta,
+# que não foi validada com pagamentos reais.
+versao_protocolo: "3.0.0"
+semente: 20261107
+
+dados:
+  base: data/pronto/base_analitica_creditos_v3.csv.gz   # scripts/construir_base_v3.py (regra: configs/recuperacao_v3.yaml)
+  setores: data/pronto/setores_socioeconomia.csv
+  quadras: data/pronto/quadras_socioeconomia.csv
+  geometrias: data/limpo/setores_ibge.csv
+  qualidade: data/pronto/qualidade_dados.json
+  cadastro_iptu_social: data/protegido/cadastro_iptu_social.csv   # SINTÉTICO (scripts/gerar_cadastro_iptu_social.py)
+  data_corte: "2026-07-31"
+
+# M1 — inadimplência: o crédito do exercício ficará sem pagamento no vencimento?
+# t0 = 1º de janeiro do exercício (premissa da simulação: o arquivo não traz a data real
+# do lançamento). Rótulo disponível no fim do dia do vencimento (10/03).
+m1:
+  treino: [2021, 2022, 2023]
+  validacao: [2024]
+  teste: [2025]
+  # validação interna em janela crescente, só dentro do treino: [anos de ajuste] -> [ano avaliado]
+  validacao_interna:
+    - [[2021], [2022]]
+    - [[2021, 2022], [2023]]
+  atributos:
+    - inadimplente_exercicio_anterior
+    - inadimplencias_anteriores
+    - exercicios_anteriores
+    - debitos_abertos_t0
+    - valor_relativo_anterior
+  metrica_selecao: average_precision
+  limiar: maximo_f1_na_validacao
+
+# M2 — recuperabilidade: o crédito inscrito e aberto na fotografia t0 será pago
+# integralmente nos 365 dias seguintes, isto é, em (t0, t0 + 365]?
+m2:
+  horizonte_dias: 365
+  treino: ["2022-06-29", "2023-06-30"]
+  validacao: ["2024-07-01"]
+  teste: ["2025-07-31"]
+  validacao_interna:
+    - [["2022-06-29"], ["2023-06-30"]]
+  fotografia_demonstracao: "2026-07-31"
+  atributos:
+    - idade_divida_dias
+    - dias_desde_inscricao
+    - valor_relativo_credito
+    - creditos_inscritos_abertos_imovel
+    - inadimplencias_imovel_t0
+    - inadimplente_ultimo_exercicio
+    - imovel_desocupado        # v3: imóvel sem morador permanente (cadastro sintético, Censo 2022)
+  metrica_selecao: neg_brier_score
+  # recalibrar só se a calibração na média se afastar mais que isto na validação
+  tolerancia_calibracao: 0.02
+
+# O Dummy (prevalência do treino) é a referência mínima, não candidato à implantação.
+# Entre os candidatos, vale a regra de um erro-padrão (Hastie, Tibshirani e Friedman,
+# 2009, §7.10): dos modelos a até um erro-padrão do melhor na validação, fica o mais
+# simples, nesta ordem. O erro-padrão vem de bootstrap por imóvel, porque os créditos
+# de um mesmo imóvel não são independentes. O relatório diz ainda se o escolhido supera
+# o Dummy por mais de um erro-padrão; se não superar, o achado é publicado como tal.
+selecao:
+  referencia: dummy
+  ordem_parcimonia: [regressao_logistica, arvore_decisao, random_forest]
+  reamostras_bootstrap: 200
+
+grades:
+  regressao_logistica:
+    modelo__C: [0.1, 1.0, 10.0]
+  arvore_decisao:
+    modelo__max_depth: [3, 6, 10]
+    modelo__min_samples_leaf: [20, 100]
+  # 12 combinações; o número de árvores fica fixo em 200 porque o erro de generalização
+  # converge quando as árvores aumentam (Breiman, 2001), e não é um ajuste a otimizar.
+  random_forest:
+    modelo__max_depth: [6, 12, null]
+    modelo__min_samples_leaf: [20, 100]
+    modelo__max_features: [sqrt, 0.7]
+
+random_forest:
+  n_estimators: 200
+  n_jobs: 10   # não altera o resultado: as sementes das árvores são sorteadas antes da paralelização
+
+# Faixas de apresentação herdadas do exemplo da coordenação; não são política pública.
+faixas:
+  media_a_partir_de: 0.33
+  alta_a_partir_de: 0.66
+
+painel:
+  k_minimo_imoveis: 10   # mesma regra de supressão da Sprint 3 (agregar_por_setor)
+
+# ---- Sprint 5 ----
+# Onde fica o pacote desta definição (o v1 e o v2 continuam intactos em models/sprint4/v1 e models/sprint5/v2).
+pacote:
+  versao_modelo: sprint5-v3
+  pasta_modelos: models/sprint5/v3
+  pasta_relatorios: reports/sprint5
+
+# E3: porta única do IPTU Social (pipeline/governanca/protecao.py). O sha256 fixa o cadastro autorizado;
+# com exigir: true, cadastro ausente, alterado ou ilegível para o treino e o lote (falha segura).
+iptu_social:
+  cadastro: cadastro_iptu_social
+  sha256: 0552fb19e840b559a31856bbf8e317568b51389497fbda408939bd867e627620
+  exigir: true

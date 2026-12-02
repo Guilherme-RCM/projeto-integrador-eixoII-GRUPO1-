@@ -73,7 +73,7 @@ Como o arquivo binário `.pbix` depende de licença desktop local e não é audi
 |---|---|---|---|
 | **Especificação BI Desktop** | `docs/sprint3/power_bi.md` (este guia DAX + Power Query) | `Arrecadação real (R$ mi)`, `Participação da dívida ativa`, `Variação real anual (%)` e `Inadimplência simulada (SIMULADO)` | Separação obrigatória da aba `"Simulação — ADR-003"` e anotação explícita da lacuna de 2018 (`D-REC-05`) |
 | **Painel Web Estático Autocontido** | `painel_interativo_sefin.html` | Mesmas séries de `receita_tributaria.csv` e `indicadores_receita_anual.csv`, inspecionáveis em qualquer navegador sem servidor | Remediado para **WCAG 2.2 Nível AA** (rótulos programáticos `<label for>` + `aria-label` em `anoInicio`/`anoFim`, contraste mínimo e navegação por teclado — Achado `A10`) |
-| **Painéis Analíticos Operacionais (MVP)** | `sprint 4/app/painel_sprint4.py` (Streamlit) e `sprint 5/E4/mvp/app/qt/` (PySide6) | Consumo de lotes governados imutáveis (`manifesto.json` + SHA-256), exibindo apenas créditos elegíveis (37.863 devedores / 56.458 créditos no lote `20261201T083000-a01f5e`) | Bloqueio em *runtime* de lote sem auditoria de *fairness* ou com M2 individual não calibrado (Achados `A01` e `A02`) |
+| **Painéis Analíticos Operacionais (MVP `v3`)** | `sprint 5/Sprint5M2_repositorio/app/painel_sprint4.py` (Streamlit) e `app/qt/` (PySide6) | Consumo de lotes governados imutáveis (`manifesto.json` + SHA-256), exibindo apenas créditos cobráveis (`53.078` devedores / `84.127` créditos no lote `20261124T124459-a74fce`) | Bloqueio em *runtime* (`_conferir_protecao`) de qualquer lote sem atestado do IPTU Social (`0` protegidos expostos — Achados `A01` e `A02`) |
 
 ## Referências
 

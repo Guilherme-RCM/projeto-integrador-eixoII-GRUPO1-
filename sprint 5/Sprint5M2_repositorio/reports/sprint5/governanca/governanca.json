@@ -1,0 +1,36 @@
+{
+  "codigo": {
+    "arvore_com_alteracoes": true,
+    "commit": "82b133175e3067b0110b810bb4ef9cc81c444c81"
+  },
+  "entradas_sha256": {
+    "configs/sprint5_v3.yaml": "99d4940d2866782c67e41e9f1f941131899f820cb7292ea273f7a26c77a2f060",
+    "reports/sprint5/predicoes_m1.csv.gz": "fe0ef9c4c6522823952da686351be7fa61b851e9983d9d7f3d0c500f51a6edea",
+    "reports/sprint5/predicoes_m2.csv.gz": "b0ec7c9323d00e9c0edadb871067715f57b44fd9a1f8df155f3965a0474889bf"
+  },
+  "figuras": [
+    "equidade_m1_quintis.png",
+    "equidade_lista_teste_quintis.png",
+    "mitigacao_fpr.png",
+    "explicacao_exemplo.png"
+  ],
+  "lote": "20261124T124459-a74fce",
+  "pacote": {
+    "modelos_sha256": {
+      "M1": "83b33066fe09ee47fabca4be4cd05cc3084ab447083260470123e994eaf50f9d",
+      "M2": "65b4d30fdb68f359b85d7d69c6de025c10015dd24febb6bfb79701db6dc400e8"
+    },
+    "versao_modelo": "sprint5-v3"
+  },
+  "protocolo_governanca_sha256": "18fd969b0cf4ffb7b328ca21c866fc91c778f836acf6e5895574c07f820d83ef",
+  "saidas_sha256": {
+    "equidade_grupos.csv": "f11d17f8b2218cb051ca5ad944ef89cec4499f1f77120e98c8867f778ced7a16",
+    "equidade_resumo.json": "c3b52f12b1523cdc9b836af5213ad316eee93d6d8127f59ec5980047aae6c079",
+    "explicacao.json": "56f65184864902ce59a11670a332fd53fecbaa3ec9013a1638da83ab84ea8982",
+    "explicacao_importancia.csv": "ec63915867d79f6d412d35c500f34e2344007940c9ea06409f587a45b4daa66c",
+    "lista_decomposicao.json": "07ddd1bb1a3dd3f94cbd934001b4659a5b98afb3e1fd3faeb4a79b85655f460c",
+    "mitigacao.json": "8371af130b3eef4ace5f4c78b507edd7bce13f0e0b448af92991998242279808",
+    "mitigacao_grupos.csv": "eb80d604faec19c010893b360aab65f130341f5e8ae402c48c758be3ab0946b8"
+  },
+  "segundos": 102.5
+}

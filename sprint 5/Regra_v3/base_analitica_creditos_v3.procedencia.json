@@ -1,0 +1,58 @@
+{
+  "regra": {
+    "versao": "3.0.0",
+    "pi_medio": 0.3,
+    "efeitos_por_desvio": {
+      "valor_relativo_imovel": 0.5,
+      "atrasos_anteriores": -0.5,
+      "imovel_desocupado": -0.5
+    },
+    "desocupacao": {
+      "fonte": "data/limpo/censo2022_domicilios_setores_palmas.csv",
+      "taxas": [
+        "taxa_vacancia",
+        "taxa_uso_ocasional"
+      ],
+      "semente": 20261125
+    },
+    "semente_pagamentos": 20261124,
+    "juros_mes": 0.01,
+    "data_corte": "2026-07-31",
+    "conferencia_lambda": "reports/sprint5/recuperacao/cenarios.json",
+    "base_origem": "data/pronto/base_analitica_creditos.csv.gz",
+    "saida": "data/pronto/base_analitica_creditos_v3.csv.gz"
+  },
+  "regra_sha256": "b4865db27b8d279b62c2b5a5115b22d69ebacac43b6716d1765df88bb7a7a14d",
+  "base_origem_sha256": "c45d7ea9b875fb59b0cf8a70f9f51f080d361e9c637f3bb3dfab504fa22951c3",
+  "lambda": 0.22613568032768572,
+  "alvo_taxa_real": 0.04058481773213126,
+  "mediana_pagamento_anos": 3.0651827237326223,
+  "desocupacao": {
+    "imoveis": 111252,
+    "desocupados": 17893,
+    "fracao": 0.16083306367525976,
+    "setores_com_taxa": 684,
+    "taxa_media_dos_setores": 0.1869513347953216
+  },
+  "dividas_inscritas": 101103,
+  "pagas_depois_da_inscricao": {
+    "v2": 22981,
+    "v3": 11624
+  },
+  "situacoes": {
+    "v2": {
+      "PAGO_EM_DIA": 372694,
+      "PAGO_EM_ATRASO": 82463,
+      "DIVIDA_ATIVA": 78122,
+      "RECUPERADO_DIVIDA_ATIVA": 22981
+    },
+    "v3": {
+      "PAGO_EM_DIA": 372694,
+      "DIVIDA_ATIVA": 89479,
+      "PAGO_EM_ATRASO": 82463,
+      "RECUPERADO_DIVIDA_ATIVA": 11624
+    }
+  },
+  "rotulo_m1_inalterado": true,
+  "sha256": "2d5e889ce14b0d9d2d254abfbfb75ae0d74df1da61507a4b6d7c436b436d20c1"
+}

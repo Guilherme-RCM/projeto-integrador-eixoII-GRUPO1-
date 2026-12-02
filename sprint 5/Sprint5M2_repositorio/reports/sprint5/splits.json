@@ -1,0 +1,245 @@
+{
+  "M1": {
+    "coluna_periodo": "exercicio",
+    "conjuntos": {
+      "teste": {
+        "fim_rotulo": [
+          "2025-03-10",
+          "2025-03-10"
+        ],
+        "imoveis": 105779,
+        "n": 105779,
+        "periodos": [
+          2025
+        ],
+        "positivos": 38412,
+        "prevalencia": 0.363134,
+        "sha256_chaves": "c257b84b52021c4480f5093bfb7dcb962d00c91bc1784f4d5b07798862305bfd",
+        "t0": [
+          "2025-01-01",
+          "2025-01-01"
+        ]
+      },
+      "treino": {
+        "fim_rotulo": [
+          "2021-03-10",
+          "2023-03-10"
+        ],
+        "imoveis": 105779,
+        "n": 317337,
+        "periodos": [
+          2021,
+          2022,
+          2023
+        ],
+        "positivos": 96412,
+        "prevalencia": 0.303816,
+        "sha256_chaves": "f5fcb6d49cc73160f0144f3180a0cf398155dce1dd81deece9d58ea0175bcd48",
+        "t0": [
+          "2021-01-01",
+          "2023-01-01"
+        ]
+      },
+      "validacao": {
+        "fim_rotulo": [
+          "2024-03-10",
+          "2024-03-10"
+        ],
+        "imoveis": 105779,
+        "n": 105779,
+        "periodos": [
+          2024
+        ],
+        "positivos": 37928,
+        "prevalencia": 0.358559,
+        "sha256_chaves": "85c4dadf97f712fef7752c23f53f5a3769eaad5add22a82ed59a9c68e5d5b0a5",
+        "t0": [
+          "2024-01-01",
+          "2024-01-01"
+        ]
+      }
+    },
+    "invariantes": [
+      {
+        "evidencia": "0 repetida(s)",
+        "invariante": "chave (tarefa, id_credito, t0) única",
+        "passou": true
+      },
+      {
+        "evidencia": "último rótulo disponível em 2023-03-10 < primeiro t0 2024-01-01",
+        "invariante": "cronologia treino → validação",
+        "passou": true
+      },
+      {
+        "evidencia": "último rótulo disponível em 2024-03-10 < primeiro t0 2025-01-01",
+        "invariante": "cronologia validação → teste",
+        "passou": true
+      },
+      {
+        "evidencia": "0 imaturo(s)",
+        "invariante": "rótulos maduros em treino",
+        "passou": true
+      },
+      {
+        "evidencia": "classes [0, 1]",
+        "invariante": "duas classes em treino",
+        "passou": true
+      },
+      {
+        "evidencia": "0 imaturo(s)",
+        "invariante": "rótulos maduros em validacao",
+        "passou": true
+      },
+      {
+        "evidencia": "classes [0, 1]",
+        "invariante": "duas classes em validacao",
+        "passou": true
+      },
+      {
+        "evidencia": "0 imaturo(s)",
+        "invariante": "rótulos maduros em teste",
+        "passou": true
+      },
+      {
+        "evidencia": "classes [0, 1]",
+        "invariante": "duas classes em teste",
+        "passou": true
+      }
+    ],
+    "repeticao_entre_conjuntos": {
+      "creditos_treino_e_teste": 0,
+      "imoveis_treino_e_teste": 105779,
+      "nota": "a mesma entidade em fotografias posteriores não é vazamento; a mesma fotografia é"
+    },
+    "tarefa": "M1",
+    "validacao_interna": [
+      {
+        "ajuste": 105779,
+        "avaliacao": 105779
+      },
+      {
+        "ajuste": 211558,
+        "avaliacao": 105779
+      }
+    ]
+  },
+  "M2": {
+    "coluna_periodo": "t0",
+    "conjuntos": {
+      "teste": {
+        "fim_rotulo": [
+          "2026-07-31",
+          "2026-07-31"
+        ],
+        "imoveis": 45861,
+        "n": 66511,
+        "periodos": [
+          "2025-07-31"
+        ],
+        "positivos": 3258,
+        "prevalencia": 0.048984,
+        "sha256_chaves": "e902cec811255e92464f12ddbe124efcf8f6ca4c90d43e07891dd5258a075c92",
+        "t0": [
+          "2025-07-31",
+          "2025-07-31"
+        ]
+      },
+      "treino": {
+        "fim_rotulo": [
+          "2023-06-29",
+          "2024-06-29"
+        ],
+        "imoveis": 27402,
+        "n": 44895,
+        "periodos": [
+          "2022-06-29",
+          "2023-06-30"
+        ],
+        "positivos": 3044,
+        "prevalencia": 0.067803,
+        "sha256_chaves": "10055dcfc2e9950440ea1039304fb1264f4ef843516dc913439452ee43868991",
+        "t0": [
+          "2022-06-29",
+          "2023-06-30"
+        ]
+      },
+      "validacao": {
+        "fim_rotulo": [
+          "2025-07-01",
+          "2025-07-01"
+        ],
+        "imoveis": 37561,
+        "n": 49195,
+        "periodos": [
+          "2024-07-01"
+        ],
+        "positivos": 2908,
+        "prevalencia": 0.059112,
+        "sha256_chaves": "18fab62a9d94430675ff8476ded93642d6dde84f0a86655f0d6b2f6c45950235",
+        "t0": [
+          "2024-07-01",
+          "2024-07-01"
+        ]
+      }
+    },
+    "invariantes": [
+      {
+        "evidencia": "0 repetida(s)",
+        "invariante": "chave (tarefa, id_credito, t0) única",
+        "passou": true
+      },
+      {
+        "evidencia": "último rótulo disponível em 2024-06-29 < primeiro t0 2024-07-01",
+        "invariante": "cronologia treino → validação",
+        "passou": true
+      },
+      {
+        "evidencia": "último rótulo disponível em 2025-07-01 < primeiro t0 2025-07-31",
+        "invariante": "cronologia validação → teste",
+        "passou": true
+      },
+      {
+        "evidencia": "0 imaturo(s)",
+        "invariante": "rótulos maduros em treino",
+        "passou": true
+      },
+      {
+        "evidencia": "classes [0, 1]",
+        "invariante": "duas classes em treino",
+        "passou": true
+      },
+      {
+        "evidencia": "0 imaturo(s)",
+        "invariante": "rótulos maduros em validacao",
+        "passou": true
+      },
+      {
+        "evidencia": "classes [0, 1]",
+        "invariante": "duas classes em validacao",
+        "passou": true
+      },
+      {
+        "evidencia": "0 imaturo(s)",
+        "invariante": "rótulos maduros em teste",
+        "passou": true
+      },
+      {
+        "evidencia": "classes [0, 1]",
+        "invariante": "duas classes em teste",
+        "passou": true
+      }
+    ],
+    "repeticao_entre_conjuntos": {
+      "creditos_treino_e_teste": 27238,
+      "imoveis_treino_e_teste": 25190,
+      "nota": "a mesma entidade em fotografias posteriores não é vazamento; a mesma fotografia é"
+    },
+    "tarefa": "M2",
+    "validacao_interna": [
+      {
+        "ajuste": 13837,
+        "avaliacao": 31058
+      }
+    ]
+  }
+}

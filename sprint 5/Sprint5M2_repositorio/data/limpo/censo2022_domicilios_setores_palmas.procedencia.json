@@ -1,0 +1,137 @@
+{
+  "fonte": "IBGE, Censo Demográfico 2022, Agregados por Setores Censitários (universo)",
+  "pacote": "dados_brutos_prefeitura_ibge_2010-2026.zip",
+  "sha256_pacote": "61774cd4bdff0c32b2d502328845bcffd3b054c129f567bc1ac2e9d3e43904f3",
+  "municipio": "1721000",
+  "extraido_em": "2026-11-24",
+  "arquivos": {
+    "basico": {
+      "arquivo": "Agregados_por_setores_basico_BR_20260520.zip",
+      "sha256": "ec04624286233d699ebe69c7b9625744a1cfdfc8352126f30245bdef5e9bdc63",
+      "setores": 733,
+      "celulas_sigilosas": 0
+    },
+    "domicilio1": {
+      "arquivo": "Agregados_por_setores_caracteristicas_domicilio1_BR_20261021.zip",
+      "sha256": "29db91e0a65776a317addbb1a2a1367c5ca2e1d72f5ffd223f80304800657810",
+      "setores": 683,
+      "celulas_sigilosas": 329
+    },
+    "domicilio2": {
+      "arquivo": "Agregados_por_setores_caracteristicas_domicilio2_BR_20250417.zip",
+      "sha256": "513f8a0d9c84b1325487f651f6d5d90bbc6f5ad7af60460b53598555ac008759",
+      "setores": 683,
+      "celulas_sigilosas": 969
+    }
+  },
+  "indicadores": {
+    "taxa_vacancia": {
+      "calculo": "domicílios particulares permanentes vagos ÷ domicílios particulares",
+      "variaveis": [
+        "v0009",
+        "v0003"
+      ],
+      "ausentes": 49
+    },
+    "taxa_uso_ocasional": {
+      "calculo": "domicílios de uso ocasional ÷ domicílios particulares",
+      "variaveis": [
+        "v0008",
+        "v0003"
+      ],
+      "ausentes": 49
+    },
+    "media_moradores": {
+      "calculo": "média de moradores por domicílio particular ocupado",
+      "variaveis": [
+        "v0005"
+      ],
+      "ausentes": 0
+    },
+    "prop_apartamento": {
+      "calculo": "apartamentos ÷ domicílios ocupados",
+      "variaveis": [
+        "V00049",
+        "V00001"
+      ],
+      "ausentes": 129
+    },
+    "prop_casa_condominio": {
+      "calculo": "casas de vila ou condomínio ÷ domicílios ocupados",
+      "variaveis": [
+        "V00048",
+        "V00001"
+      ],
+      "ausentes": 153
+    },
+    "prop_estrutura_degradada": {
+      "calculo": "estrutura degradada ou inacabada ÷ domicílios ocupados",
+      "variaveis": [
+        "V00052",
+        "V00001"
+      ],
+      "ausentes": 85
+    },
+    "prop_um_morador": {
+      "calculo": "domicílios com um morador ÷ domicílios ocupados",
+      "variaveis": [
+        "V00017",
+        "V00001"
+      ],
+      "ausentes": 93
+    },
+    "prop_agua_rede": {
+      "calculo": "abastecidos pela rede geral de água ÷ domicílios ocupados",
+      "variaveis": [
+        "V00111",
+        "V00001"
+      ],
+      "ausentes": 87
+    },
+    "prop_esgoto_rede": {
+      "calculo": "esgoto na rede geral ou fossa ligada à rede ÷ ocupados",
+      "variaveis": [
+        "V00309",
+        "V00310",
+        "V00001"
+      ],
+      "ausentes": 265
+    },
+    "prop_fossa_rudimentar": {
+      "calculo": "fossa rudimentar ou buraco ÷ domicílios ocupados",
+      "variaveis": [
+        "V00312",
+        "V00001"
+      ],
+      "ausentes": 169
+    },
+    "prop_lixo_coletado": {
+      "calculo": "lixo coletado ou em caçamba ÷ domicílios ocupados",
+      "variaveis": [
+        "V00397",
+        "V00398",
+        "V00001"
+      ],
+      "ausentes": 221
+    },
+    "prop_tres_banheiros": {
+      "calculo": "3 ou mais banheiros exclusivos ÷ domicílios ocupados",
+      "variaveis": [
+        "V00234",
+        "V00235",
+        "V00001"
+      ],
+      "ausentes": 329
+    },
+    "prop_sem_banheiro": {
+      "calculo": "sem banheiro nem sanitário ÷ domicílios ocupados",
+      "variaveis": [
+        "V00238",
+        "V00001"
+      ],
+      "ausentes": 92
+    }
+  },
+  "setores": 733,
+  "sha256_extrato": "bfb4f4432d91eb1f800f93f039410d70e7c9123814cb2b73c6a8b5050fe724e7"
+}

@@ -1,0 +1,334 @@
+{
+  "ambiente": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "python": "3.14.7",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "sistema": "Windows-11"
+  },
+  "codigo": {
+    "arvore_com_alteracoes": false,
+    "commit": "ca196afed528cde57a7b51609bbe6cd6b14f5ecd"
+  },
+  "dados": {
+    "data_corte": "2026-07-31",
+    "insumos_sha256": {
+      "data/limpo/setores_ibge.csv": "bb1c984fca36e9d05a5f53e42eb96b329c8a0d2ee707b22d682f8b1827134a04",
+      "data/pronto/base_analitica_creditos.csv.gz": "c45d7ea9b875fb59b0cf8a70f9f51f080d361e9c637f3bb3dfab504fa22951c3",
+      "data/pronto/quadras_socioeconomia.csv": "6265085137233a2df32d69cdda8e63cd1cef39b7dd04d7f349b500991ebcbe59",
+      "data/pronto/qualidade_dados.json": "4840a4db30c192d2303625c05554eb3e814b12b05e12c2430a7971a71e1b61e4",
+      "data/pronto/setores_socioeconomia.csv": "66f8af16b5bfb1a7d9875af0ca1f63313b03b2c7d64166d73340bac39b0fb1d9",
+      "data/protegido/cadastro_iptu_social.csv": "0552fb19e840b559a31856bbf8e317568b51389497fbda408939bd867e627620"
+    },
+    "origem": "créditos e imóveis SINTÉTICOS sobre setores censitários reais (ADR-003 da Sprint 3)",
+    "simulacao": {
+      "assinatura": "e66099c7d0c854ba2f6bc0507a1d770051a35246f6fd79ab783460ef964c87de",
+      "execucao_sprint3": "20261107T184930-2adc77",
+      "parametros": {
+        "beta_historico": 1.5,
+        "beta_renda": -0.5,
+        "data_corte": "2026-07-31",
+        "desvio_efeito_setor": 0.3,
+        "dias_ate_inscricao": 365,
+        "dispersao_valor": 0.6,
+        "elasticidade_valor_renda": 1.0,
+        "exercicios": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "juros_mes": 0.01,
+        "n_imoveis": 111252,
+        "prob_pagar_antes_inscricao": 0.45,
+        "prob_pagar_por_ano_inscrito": 0.12,
+        "semente": 20261027,
+        "taxa_inadimplencia_alvo": 0.33,
+        "tipos_excluidos": [
+          "Quartel e Base Militar",
+          "Unidades Prisionais"
+        ],
+        "vencimento_dia": 10,
+        "vencimento_mes": 3,
+        "versao": "1.0.0"
+      }
+    },
+    "versao_dados": "c45d7ea9b875"
+  },
+  "definicao_protocolo": {
+    "grades": {
+      "arvore_decisao": {
+        "modelo__max_depth": [
+          3,
+          6,
+          10
+        ],
+        "modelo__min_samples_leaf": [
+          20,
+          100
+        ]
+      },
+      "random_forest": {
+        "modelo__max_depth": [
+          6,
+          12,
+          null
+        ],
+        "modelo__max_features": [
+          "sqrt",
+          0.7
+        ],
+        "modelo__min_samples_leaf": [
+          20,
+          100
+        ]
+      },
+      "regressao_logistica": {
+        "modelo__C": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      }
+    },
+    "m1.atributos": [
+      "inadimplente_exercicio_anterior",
+      "inadimplencias_anteriores",
+      "exercicios_anteriores",
+      "debitos_abertos_t0",
+      "valor_relativo_anterior"
+    ],
+    "m1.metrica_selecao": "average_precision",
+    "m1.teste": [
+      2025
+    ],
+    "m1.treino": [
+      2021,
+      2022,
+      2023
+    ],
+    "m1.validacao": [
+      2024
+    ],
+    "m1.validacao_interna": [
+      [
+        [
+          2021
+        ],
+        [
+          2022
+        ]
+      ],
+      [
+        [
+          2021,
+          2022
+        ],
+        [
+          2023
+        ]
+      ]
+    ],
+    "m2.atributos": [
+      "idade_divida_dias",
+      "dias_desde_inscricao",
+      "valor_relativo_credito",
+      "creditos_inscritos_abertos_imovel",
+      "inadimplencias_imovel_t0",
+      "inadimplente_ultimo_exercicio"
+    ],
+    "m2.horizonte_dias": 365,
+    "m2.metrica_selecao": "neg_brier_score",
+    "m2.teste": [
+      "2025-07-31"
+    ],
+    "m2.tolerancia_calibracao": 0.02,
+    "m2.treino": [
+      "2022-06-29",
+      "2023-06-30"
+    ],
+    "m2.validacao": [
+      "2024-07-01"
+    ],
+    "m2.validacao_interna": [
+      [
+        [
+          "2022-06-29"
+        ],
+        [
+          "2023-06-30"
+        ]
+      ]
+    ],
+    "protecao.iptu_social": "beneficiarios_fora_do_treino_e_da_pontuacao",
+    "random_forest.n_estimators": 200,
+    "selecao.ordem_parcimonia": [
+      "regressao_logistica",
+      "arvore_decisao",
+      "random_forest"
+    ],
+    "selecao.reamostras_bootstrap": 200,
+    "selecao.referencia": "dummy",
+    "semente": 20261107
+  },
+  "definicao_protocolo_sha256": "45f278de19229991f0daf21cd22913444f3dde66dd36df69f2e4c4f8a3421a85",
+  "execucao": "20261123T160548-0ae3de",
+  "faixas": {
+    "ALTA": "p >= 0.66",
+    "BAIXA": "p < 0.33",
+    "MEDIA": "0.33 <= p < 0.66",
+    "nota": "cortes de apresentação herdados do exemplo da coordenação; não são política pública"
+  },
+  "gerado_em": "2026-11-23T16:10:53-03:00",
+  "modelos": {
+    "M1": {
+      "arquivo": "inadimplencia.joblib",
+      "atributos": [
+        "inadimplente_exercicio_anterior",
+        "inadimplencias_anteriores",
+        "exercicios_anteriores",
+        "debitos_abertos_t0",
+        "valor_relativo_anterior"
+      ],
+      "calibracao": {
+        "motivo": "M1 usa o limiar de decisão; a calibração é só diagnóstico",
+        "recalibrado": false
+      },
+      "classe_positiva": "1 = sem pagamento até o vencimento (10/03)",
+      "classes": [
+        0,
+        1
+      ],
+      "familia": "regressao_logistica",
+      "hiperparametros": {
+        "modelo__C": 10.0
+      },
+      "limiar": 0.3050181260071941,
+      "pergunta": "o crédito do exercício ficará sem pagamento até o vencimento?",
+      "periodos": {
+        "teste": [
+          2025
+        ],
+        "treino": [
+          2021,
+          2022,
+          2023
+        ],
+        "validacao": [
+          2024
+        ]
+      },
+      "populacao": "créditos de IPTU lançados, vistos antes do vencimento",
+      "prevalencia_treino": 0.3038158172542124,
+      "regra_limiar": "F1 máximo na validação, com o modelo congelado",
+      "rotulo_disponivel": "no fim do dia do vencimento",
+      "selecao": {
+        "aceitos_pela_regra": [
+          "regressao_logistica",
+          "random_forest"
+        ],
+        "ganho_sobre_referencia": {
+          "erro_padrao": 0.0024867880774117022,
+          "estimativa": 0.23983479208392833,
+          "ic95": [
+            0.23566168852364558,
+            0.24441153003186014
+          ],
+          "reamostras_validas": 200
+        },
+        "melhor_na_validacao": "regressao_logistica",
+        "referencia": "dummy",
+        "supera_referencia": true
+      },
+      "sha256": "ee0df7d3462c7382958eba73ff35ebba23f117b006e0b62b5775b698bfad9548",
+      "t0": "1º de janeiro do exercício (premissa: a base não traz a data real do lançamento)"
+    },
+    "M2": {
+      "arquivo": "recuperabilidade.joblib",
+      "atributos": [
+        "idade_divida_dias",
+        "dias_desde_inscricao",
+        "valor_relativo_credito",
+        "creditos_inscritos_abertos_imovel",
+        "inadimplencias_imovel_t0",
+        "inadimplente_ultimo_exercicio"
+      ],
+      "calibracao": {
+        "desvio_medio_validacao": -0.0024748884142814787,
+        "recalibrado": false,
+        "tolerancia": 0.02
+      },
+      "classe_positiva": "1 = pagamento em (t0, t0 + 365 dias]",
+      "classes": [
+        0,
+        1
+      ],
+      "familia": "regressao_logistica",
+      "hiperparametros": {
+        "modelo__C": 0.1
+      },
+      "limiar": 0.10224397938517597,
+      "pergunta": "o crédito inscrito e aberto em t0 será pago integralmente nos 365 dias seguintes?",
+      "periodos": {
+        "fotografia_demonstracao": "2026-07-31",
+        "horizonte_dias": 365,
+        "teste": [
+          "2025-07-31"
+        ],
+        "treino": [
+          "2022-06-29",
+          "2023-06-30"
+        ],
+        "validacao": [
+          "2024-07-01"
+        ]
+      },
+      "populacao": "créditos inscritos em dívida ativa até t0 e sem pagamento conhecido em t0",
+      "prevalencia_treino": 0.12009132420091324,
+      "regra_limiar": "F1 máximo na validação, com o modelo congelado",
+      "rotulo_disponivel": "no fim da janela de 365 dias; antes disso o rótulo é ausente, não negativo",
+      "selecao": {
+        "aceitos_pela_regra": [
+          "regressao_logistica",
+          "arvore_decisao",
+          "random_forest"
+        ],
+        "ganho_sobre_referencia": {
+          "erro_padrao": 1.5510284191301763e-05,
+          "estimativa": -1.80130360318137e-05,
+          "ic95": [
+            -5.0475629431987604e-05,
+            1.0368716898167064e-05
+          ],
+          "reamostras_validas": 200
+        },
+        "melhor_na_validacao": "regressao_logistica",
+        "referencia": "dummy",
+        "supera_referencia": false
+      },
+      "sha256": "8da849f1ffd2c62a6dcf5cbbad5d9614d3f77fd6cf6023165c3b041ce7037f22",
+      "t0": "data da fotografia da carteira"
+    }
+  },
+  "protecao_iptu_social": {
+    "aplicada": true,
+    "cadastro_sha256": "0552fb19e840b559a31856bbf8e317568b51389497fbda408939bd867e627620",
+    "categoria_lida": false,
+    "creditos_cobraveis": 528895,
+    "creditos_excluidos": 27365,
+    "data_referencia": "2026-07-31",
+    "imoveis_do_cadastro_sem_credito": 0,
+    "imoveis_excluidos": 5473,
+    "imoveis_protegidos_vigentes": 5473,
+    "linhas_no_cadastro": 5473,
+    "regra": "beneficiarios_fora_do_treino_e_da_pontuacao"
+  },
+  "protocolo_sha256": "7f0262640184b553a621b090b42c666c29284b87ea75669cb14043f4c7f24aaa",
+  "seguranca": "carregar só por pipeline.ml.artefatos.carregar_modelo, que confere SHA-256 e versão",
+  "semente": 20261107,
+  "versao_modelo": "sprint5-v2",
+  "versao_protocolo": "2.0.0"
+}

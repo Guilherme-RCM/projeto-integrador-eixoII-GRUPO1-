@@ -1,0 +1,127 @@
+{
+  "arquivo_sha256": "a3c8b7c4f7c1b58742b3f12151c9812de5d6226f59ebdbeb7fce9ffc1af77487",
+  "qualidade": {
+    "linhas": 20000,
+    "colunas": 17,
+    "nulos": 0,
+    "linhas_duplicadas": 0,
+    "ids_unicos": true,
+    "violacoes_de_consistencia": {
+      "divida_so_com_exercicio_inadimplente": 0,
+      "recuperada_so_com_divida": 0,
+      "rompido_so_com_parcelamento": 0,
+      "notificacao_so_com_divida": 0,
+      "terreno_sem_area": 0,
+      "valores_negativos": 0
+    },
+    "iptu_social": 1393,
+    "taxas": {
+      "inadimplente_proximo_exercicio": 0.51155,
+      "divida_recuperada_12m_entre_devedores": 0.5158395567333173
+    }
+  },
+  "populacoes": {
+    "inadimplencia": 18607,
+    "recuperacao_devedores": 15361
+  },
+  "modelos": {
+    "inadimplencia_permitidos": {
+      "atributos": [
+        "area_construida_m2",
+        "valor_venal",
+        "valor_iptu_anual",
+        "exercicios_inadimplentes_5a",
+        "tempo_inadimplencia_dias",
+        "valor_divida_consolidada",
+        "qtd_parcelamentos_anteriores",
+        "parcelamento_rompido",
+        "qtd_notificacoes",
+        "tipo_imovel"
+      ],
+      "n": 18607,
+      "prevalencia": 0.5070134895469447,
+      "roc_auc": 0.7069777788696542,
+      "average_precision": 0.7059294855838973
+    },
+    "inadimplencia_com_proibidos": {
+      "atributos": [
+        "area_construida_m2",
+        "valor_venal",
+        "valor_iptu_anual",
+        "distancia_centro_km",
+        "exercicios_inadimplentes_5a",
+        "tempo_inadimplencia_dias",
+        "valor_divida_consolidada",
+        "qtd_parcelamentos_anteriores",
+        "parcelamento_rompido",
+        "qtd_notificacoes",
+        "setor_urbano",
+        "faixa_renda_setor",
+        "tipo_imovel"
+      ],
+      "n": 18607,
+      "prevalencia": 0.5070134895469447,
+      "roc_auc": 0.7088483888515117,
+      "average_precision": 0.70788664204485
+    },
+    "recuperacao_permitidos": {
+      "atributos": [
+        "area_construida_m2",
+        "valor_venal",
+        "valor_iptu_anual",
+        "exercicios_inadimplentes_5a",
+        "tempo_inadimplencia_dias",
+        "valor_divida_consolidada",
+        "qtd_parcelamentos_anteriores",
+        "parcelamento_rompido",
+        "qtd_notificacoes",
+        "tipo_imovel"
+      ],
+      "n": 15361,
+      "prevalencia": 0.5155263329210338,
+      "roc_auc": 0.6756932145443728,
+      "average_precision": 0.6568741537764968
+    },
+    "recuperacao_com_proibidos": {
+      "atributos": [
+        "area_construida_m2",
+        "valor_venal",
+        "valor_iptu_anual",
+        "distancia_centro_km",
+        "exercicios_inadimplentes_5a",
+        "tempo_inadimplencia_dias",
+        "valor_divida_consolidada",
+        "qtd_parcelamentos_anteriores",
+        "parcelamento_rompido",
+        "qtd_notificacoes",
+        "setor_urbano",
+        "faixa_renda_setor",
+        "tipo_imovel"
+      ],
+      "n": 15361,
+      "prevalencia": 0.5155263329210338,
+      "roc_auc": 0.6770411644723573,
+      "average_precision": 0.6582922186464275
+    }
+  },
+  "validas": {
+    "inadimplente_proximo_exercicio": [
+      "exercicios_inadimplentes_5a",
+      "tempo_inadimplencia_dias",
+      "valor_divida_consolidada",
+      "qtd_notificacoes",
+      "valor_venal",
+      "parcelamento_rompido",
+      "valor_iptu_anual",
+      "qtd_parcelamentos_anteriores",
+      "area_construida_m2"
+    ],
+    "divida_recuperada_12m": [
+      "tempo_inadimplencia_dias",
+      "exercicios_inadimplentes_5a",
+      "valor_divida_consolidada",
+      "qtd_parcelamentos_anteriores",
+      "parcelamento_rompido"
+    ]
+  }
+}

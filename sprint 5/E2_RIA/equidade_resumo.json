@@ -1,0 +1,678 @@
+{
+  "lista_lote": {
+    "cd_setor": {
+      "dispersao": {
+        "fpr": {
+          "global": null,
+          "mediana": null,
+          "p10": null,
+          "p90": null,
+          "setores_abaixo_de_0_8_global": 0,
+          "setores_acima_de_global_sobre_0_8": 0
+        },
+        "setores_com_suporte": 517,
+        "setores_sem_suporte": 118,
+        "taxa_selecao": {
+          "global": 0.10000376803948906,
+          "mediana": 0.05555555555555555,
+          "p10": 0.00710261569416499,
+          "p90": 0.39286987522281647,
+          "setores_abaixo_de_0_8_global": 166,
+          "setores_acima_de_global_sobre_0_8": 122
+        },
+        "tpr": {
+          "global": null,
+          "mediana": null,
+          "p10": null,
+          "p90": null,
+          "setores_abaixo_de_0_8_global": 0,
+          "setores_acima_de_global_sobre_0_8": 0
+        }
+      },
+      "fpr": {
+        "alerta_quatro_quintos": false,
+        "diferenca": null,
+        "grupo_max": null,
+        "grupo_min": null,
+        "razao": null
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.9032258064516129,
+        "grupo_max": "172100005000545",
+        "grupo_min": "172100005000006",
+        "razao": 0.0,
+        "valor_max": 0.9032258064516129,
+        "valor_min": 0.0
+      },
+      "tpr": {
+        "alerta_quatro_quintos": false,
+        "diferenca": null,
+        "grupo_max": null,
+        "grupo_min": null,
+        "razao": null
+      }
+    },
+    "descricao": "Lista de ação do lote publicado (projeção de 31/07/2026, sem desfecho)",
+    "globais": {
+      "fpr": null,
+      "taxa_selecao": 0.10000376803948906,
+      "tpr": null
+    },
+    "n": 53078,
+    "quintil_renda": {
+      "fpr": {
+        "alerta_quatro_quintos": false,
+        "diferenca": null,
+        "diferenca_ic": [
+          null,
+          null
+        ],
+        "grupo_max": null,
+        "grupo_min": null,
+        "razao": null,
+        "razao_ic": [
+          null,
+          null
+        ]
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.45517211481778663,
+        "diferenca_ic": [
+          0.44173560449324817,
+          0.46932053502985954
+        ],
+        "grupo_max": "5",
+        "grupo_min": "1",
+        "razao": 0.02785438408528762,
+        "razao_ic": [
+          0.0241227528280284,
+          0.0317641690893899
+        ],
+        "valor_max": 0.4682139253279516,
+        "valor_min": 0.01304181051016494
+      },
+      "tpr": {
+        "alerta_quatro_quintos": false,
+        "diferenca": null,
+        "diferenca_ic": [
+          null,
+          null
+        ],
+        "grupo_max": null,
+        "grupo_min": null,
+        "razao": null,
+        "razao_ic": [
+          null,
+          null
+        ]
+      }
+    },
+    "regiao": {
+      "fpr": {
+        "alerta_quatro_quintos": false,
+        "diferenca": null,
+        "diferenca_ic": [
+          null,
+          null
+        ],
+        "grupo_max": null,
+        "grupo_min": null,
+        "razao": null,
+        "razao_ic": [
+          null,
+          null
+        ]
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.2711942106183024,
+        "diferenca_ic": [
+          0.2583277554264334,
+          0.2834283269336443
+        ],
+        "grupo_max": "SUDOESTE",
+        "grupo_min": "SUL",
+        "razao": 0.0896150749816114,
+        "razao_ic": [
+          0.08193383695855277,
+          0.09734262326720917
+        ],
+        "valor_max": 0.29788961038961037,
+        "valor_min": 0.026695399771307943
+      },
+      "tpr": {
+        "alerta_quatro_quintos": false,
+        "diferenca": null,
+        "diferenca_ic": [
+          null,
+          null
+        ],
+        "grupo_max": null,
+        "grupo_min": null,
+        "razao": null,
+        "razao_ic": [
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "lista_teste": {
+    "cd_setor": {
+      "dispersao": {
+        "fpr": {
+          "global": 0.09771868527974957,
+          "mediana": 0.06201550387596899,
+          "p10": 0.0,
+          "p90": 0.41628289473684243,
+          "setores_abaixo_de_0_8_global": 170,
+          "setores_acima_de_global_sobre_0_8": 143
+        },
+        "setores_com_suporte": 515,
+        "setores_sem_suporte": 119,
+        "taxa_selecao": {
+          "global": 0.10288523702846146,
+          "mediana": 0.06060606060606061,
+          "p10": 0.0,
+          "p90": 0.4240691489361703,
+          "setores_abaixo_de_0_8_global": 183,
+          "setores_acima_de_global_sobre_0_8": 141
+        },
+        "tpr": {
+          "global": 0.20319214241866176,
+          "mediana": 0.0,
+          "p10": 0.0,
+          "p90": 0.6666666666666666,
+          "setores_abaixo_de_0_8_global": 0,
+          "setores_acima_de_global_sobre_0_8": 52
+        }
+      },
+      "fpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.9142857142857143,
+        "grupo_max": "172100005000391",
+        "grupo_min": "172100005000003",
+        "razao": 0.0,
+        "valor_max": 0.9142857142857143,
+        "valor_min": 0.0
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.9166666666666666,
+        "grupo_max": "172100005000391",
+        "grupo_min": "172100005000003",
+        "razao": 0.0,
+        "valor_max": 0.9166666666666666,
+        "valor_min": 0.0
+      },
+      "tpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 1.0,
+        "grupo_max": "172100005000024",
+        "grupo_min": "172100005000003",
+        "razao": 0.0,
+        "valor_max": 1.0,
+        "valor_min": 0.0
+      }
+    },
+    "descricao": "Lista de ação: 10% dos devedores por valor esperado (teste 31/07/2025)",
+    "globais": {
+      "fpr": 0.09771868527974957,
+      "taxa_selecao": 0.10288523702846146,
+      "tpr": 0.20319214241866176
+    },
+    "n": 66511,
+    "quintil_renda": {
+      "fpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.4983157393097211,
+        "diferenca_ic": [
+          0.4818350683651262,
+          0.5158698128626333
+        ],
+        "grupo_max": "5",
+        "grupo_min": "1",
+        "razao": 0.026075535185060433,
+        "razao_ic": [
+          0.02168707877774772,
+          0.03138235150755453
+        ],
+        "valor_max": 0.5116574819838915,
+        "valor_min": 0.013341742674170386
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.512721903533485,
+        "diferenca_ic": [
+          0.49676953478988917,
+          0.5290301108876969
+        ],
+        "grupo_max": "5",
+        "grupo_min": "1",
+        "razao": 0.026071912140815404,
+        "razao_ic": [
+          0.021703719983793713,
+          0.031168937538875365
+        ],
+        "valor_max": 0.5264473937295634,
+        "valor_min": 0.013725490196078431
+      },
+      "tpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.648002820032523,
+        "diferenca_ic": [
+          0.6049007757429448,
+          0.6905028948068197
+        ],
+        "grupo_max": "5",
+        "grupo_min": "1",
+        "razao": 0.03501747233546884,
+        "razao_ic": [
+          0.019437433479445577,
+          0.05086700877739923
+        ],
+        "valor_max": 0.6715176715176715,
+        "valor_min": 0.023514851485148515
+      }
+    },
+    "regiao": {
+      "fpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.2931508187611525,
+        "diferenca_ic": [
+          0.27677215304250746,
+          0.30960461657213034
+        ],
+        "grupo_max": "SUDOESTE",
+        "grupo_min": "SUL",
+        "razao": 0.0859854740641891,
+        "razao_ic": [
+          0.07614252441179571,
+          0.09569855344955008
+        ],
+        "valor_max": 0.3207288401253918,
+        "valor_min": 0.027578021364239334
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.30003367533838654,
+        "diferenca_ic": [
+          0.283394408730658,
+          0.3168090648195759
+        ],
+        "grupo_max": "SUDOESTE",
+        "grupo_min": "SUL",
+        "razao": 0.08692634278949998,
+        "razao_ic": [
+          0.07749255562043576,
+          0.09660098413225149
+        ],
+        "valor_max": 0.3285974499089253,
+        "valor_min": 0.028563774570538793
+      },
+      "tpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.38087584776972166,
+        "diferenca_ic": [
+          0.3381515564115918,
+          0.43712763909090085
+        ],
+        "grupo_max": "SUDOESTE",
+        "grupo_min": "SUL",
+        "razao": 0.11965223210112233,
+        "razao_ic": [
+          0.0662029641798099,
+          0.1479291974530979
+        ],
+        "valor_max": 0.4326424870466321,
+        "valor_min": 0.051766639276910435
+      }
+    }
+  },
+  "m1": {
+    "cd_setor": {
+      "dispersao": {
+        "fpr": {
+          "global": 0.2598601689254383,
+          "mediana": 0.26666666666666666,
+          "p10": 0.09210526315789473,
+          "p90": 0.5,
+          "setores_abaixo_de_0_8_global": 108,
+          "setores_acima_de_global_sobre_0_8": 113
+        },
+        "setores_com_suporte": 591,
+        "setores_sem_suporte": 44,
+        "taxa_selecao": {
+          "global": 0.4009207876799743,
+          "mediana": 0.3806818181818182,
+          "p10": 0.13074204946996468,
+          "p90": 0.6582278481012658,
+          "setores_abaixo_de_0_8_global": 168,
+          "setores_acima_de_global_sobre_0_8": 106
+        },
+        "tpr": {
+          "global": 0.6483130271790065,
+          "mediana": 0.6,
+          "p10": 0.3076923076923077,
+          "p90": 0.7808219178082192,
+          "setores_abaixo_de_0_8_global": 63,
+          "setores_acima_de_global_sobre_0_8": 8
+        }
+      },
+      "fpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.8823529411764706,
+        "grupo_max": "172100005000677",
+        "grupo_min": "172100005000302",
+        "razao": 0.0,
+        "valor_max": 0.8823529411764706,
+        "valor_min": 0.0
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.9222813238770686,
+        "grupo_max": "172100005000716",
+        "grupo_min": "172100005000330",
+        "razao": 0.014835858585858584,
+        "valor_max": 0.9361702127659575,
+        "valor_min": 0.013888888888888888
+      },
+      "tpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 1.0,
+        "grupo_max": "172100008000001",
+        "grupo_min": "172100005000231",
+        "razao": 0.0,
+        "valor_max": 1.0,
+        "valor_min": 0.0
+      }
+    },
+    "descricao": "M1 no limiar do pacote (teste 2025)",
+    "globais": {
+      "fpr": 0.2598601689254383,
+      "taxa_selecao": 0.4009207876799743,
+      "tpr": 0.6483130271790065
+    },
+    "n": 105779,
+    "quintil_renda": {
+      "fpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.34574345958446917,
+        "diferenca_ic": [
+          0.335408526985634,
+          0.35623833637183466
+        ],
+        "grupo_max": "1",
+        "grupo_min": "5",
+        "razao": 0.23919549326934747,
+        "razao_ic": [
+          0.22753409235663144,
+          0.25072374359773164
+        ],
+        "valor_max": 0.45444454722042366,
+        "valor_min": 0.1087010876359545
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.4631542180327095,
+        "diferenca_ic": [
+          0.45484545614725835,
+          0.4715940570583304
+        ],
+        "grupo_max": "1",
+        "grupo_min": "5",
+        "razao": 0.24844134438454643,
+        "razao_ic": [
+          0.23972058910893312,
+          0.25666491876333347
+        ],
+        "valor_max": 0.6162582448783471,
+        "valor_min": 0.1531040268456376
+      },
+      "tpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.37685951463524514,
+        "diferenca_ic": [
+          0.35960470784320236,
+          0.3950468680538133
+        ],
+        "grupo_max": "1",
+        "grupo_min": "5",
+        "razao": 0.5048160243803119,
+        "razao_ic": [
+          0.48247846850009823,
+          0.5266089151048187
+        ],
+        "valor_max": 0.7610494951167025,
+        "valor_min": 0.38418998048145736
+      }
+    },
+    "regiao": {
+      "fpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.23940977356261153,
+        "diferenca_ic": [
+          0.23179952679303245,
+          0.258252652293337
+        ],
+        "grupo_max": "SUL",
+        "grupo_min": "SUDOESTE",
+        "razao": 0.3798673158289622,
+        "razao_ic": [
+          0.35752348176237886,
+          0.3957353539917384
+        ],
+        "valor_max": 0.38606217616580313,
+        "valor_min": 0.1466524026031916
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.3517861366845694,
+        "diferenca_ic": [
+          0.33460054444096576,
+          0.36788544096206754
+        ],
+        "grupo_max": "SEM_QUADRA",
+        "grupo_min": "SUDOESTE",
+        "razao": 0.38845675137328395,
+        "razao_ic": [
+          0.372971614478764,
+          0.40484536003404703
+        ],
+        "valor_max": 0.5752432677076261,
+        "valor_min": 0.22345713102305675
+      },
+      "tpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.27588751564998276,
+        "diferenca_ic": [
+          0.25089490881049137,
+          0.29977120771854204
+        ],
+        "grupo_max": "SEM_QUADRA",
+        "grupo_min": "SUDOESTE",
+        "razao": 0.6383636619182658,
+        "razao_ic": [
+          0.6128030011441418,
+          0.6659802414713416
+        ],
+        "valor_max": 0.7628865979381443,
+        "valor_min": 0.4869990822881615
+      }
+    }
+  },
+  "m2": {
+    "cd_setor": {
+      "dispersao": {
+        "fpr": {
+          "global": 0.24683414225412234,
+          "mediana": 0.25,
+          "p10": 0.1055542081008974,
+          "p90": 0.5874239350912779,
+          "setores_abaixo_de_0_8_global": 87,
+          "setores_acima_de_global_sobre_0_8": 137
+        },
+        "setores_com_suporte": 515,
+        "setores_sem_suporte": 119,
+        "taxa_selecao": {
+          "global": 0.2550254845063223,
+          "mediana": 0.2564102564102564,
+          "p10": 0.10851612903225807,
+          "p90": 0.6060396893874029,
+          "setores_abaixo_de_0_8_global": 88,
+          "setores_acima_de_global_sobre_0_8": 140
+        },
+        "tpr": {
+          "global": 0.41405770411295273,
+          "mediana": 0.375,
+          "p10": 0.0,
+          "p90": 0.8660714285714286,
+          "setores_abaixo_de_0_8_global": 11,
+          "setores_acima_de_global_sobre_0_8": 20
+        }
+      },
+      "fpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.9541847041847042,
+        "grupo_max": "172100005000296",
+        "grupo_min": "172100005000677",
+        "razao": 0.010475121586232698,
+        "valor_max": 0.9642857142857143,
+        "valor_min": 0.010101010101010102
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.957741935483871,
+        "grupo_max": "172100005000296",
+        "grupo_min": "172100005000677",
+        "razao": 0.010333333333333333,
+        "valor_max": 0.967741935483871,
+        "valor_min": 0.01
+      },
+      "tpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 1.0,
+        "grupo_max": "172100005000007",
+        "grupo_min": "172100005000004",
+        "razao": 0.0,
+        "valor_max": 1.0,
+        "valor_min": 0.0
+      }
+    },
+    "descricao": "M2 no limiar do pacote (teste 31/07/2025)",
+    "globais": {
+      "fpr": 0.24683414225412234,
+      "taxa_selecao": 0.2550254845063223,
+      "tpr": 0.41405770411295273
+    },
+    "n": 66511,
+    "quintil_renda": {
+      "fpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.4902151847407441,
+        "diferenca_ic": [
+          0.47324402768085483,
+          0.5084078772013453
+        ],
+        "grupo_max": "5",
+        "grupo_min": "1",
+        "razao": 0.20602978317650844,
+        "razao_ic": [
+          0.1971109661385678,
+          0.21551303873071279
+        ],
+        "valor_max": 0.6174226367104705,
+        "valor_min": 0.12720745196972638
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.5018802904889595,
+        "diferenca_ic": [
+          0.4848331766424875,
+          0.5187681511389606
+        ],
+        "grupo_max": "5",
+        "grupo_min": "1",
+        "razao": 0.2056999603494366,
+        "razao_ic": [
+          0.19678737851557931,
+          0.21481351964127762
+        ],
+        "valor_max": 0.6318522792844777,
+        "valor_min": 0.12997198879551822
+      },
+      "tpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.572893723883823,
+        "diferenca_ic": [
+          0.5249530444272713,
+          0.617077211151656
+        ],
+        "grupo_max": "5",
+        "grupo_min": "1",
+        "razao": 0.25924225487064834,
+        "razao_ic": [
+          0.2238123386176665,
+          0.296929035008826
+        ],
+        "valor_max": 0.7733887733887734,
+        "valor_min": 0.2004950495049505
+      }
+    },
+    "regiao": {
+      "fpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.34507969452550735,
+        "diferenca_ic": [
+          0.32365682983628924,
+          0.36600292723068967
+        ],
+        "grupo_max": "SUDOESTE",
+        "grupo_min": "SEM_QUADRA",
+        "razao": 0.2748922351345453,
+        "razao_ic": [
+          0.24939528039704026,
+          0.30409539965779653
+        ],
+        "valor_max": 0.4759012539184953,
+        "valor_min": 0.13082155939298795
+      },
+      "taxa_selecao": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.3486251842088402,
+        "diferenca_ic": [
+          0.32727347173458765,
+          0.36864424497943893
+        ],
+        "grupo_max": "SUDOESTE",
+        "grupo_min": "SEM_QUADRA",
+        "razao": 0.2842362523161807,
+        "razao_ic": [
+          0.258027239880338,
+          0.3127349326055219
+        ],
+        "valor_max": 0.4870673952641166,
+        "valor_min": 0.13844221105527638
+      },
+      "tpr": {
+        "alerta_quatro_quintos": true,
+        "diferenca": 0.36766490265283275,
+        "diferenca_ic": [
+          0.3120523155256536,
+          0.44808596644133897
+        ],
+        "grupo_max": "SUDOESTE",
+        "grupo_min": "SUL",
+        "razao": 0.4207401941877819,
+        "razao_ic": [
+          0.3568845284470735,
+          0.4735870909172118
+        ],
+        "valor_max": 0.6347150259067358,
+        "valor_min": 0.26705012325390304
+      }
+    }
+  }
+}

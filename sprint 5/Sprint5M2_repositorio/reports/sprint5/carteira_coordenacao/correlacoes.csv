@@ -1,0 +1,27 @@
+﻿alvo;atributo;spearman;p;auc_univariada;estavel_5_partes;cramer_v;p_ajustado_bh;uso;literatura;valida
+inadimplente_proximo_exercicio;exercicios_inadimplentes_5a;0.336556098342071;0.0;0.6881408638106863;True;;0.0;permitido;"persistência do atraso (premissa da Sprint 3; variáveis de comportamento em modelos de crédito, Stepanova e Thomas, 2002)";True
+inadimplente_proximo_exercicio;tempo_inadimplencia_dias;0.20224693191488743;5.413032010236879e-171;0.6164683890266947;True;;3.518470806653972e-170;permitido;;True
+inadimplente_proximo_exercicio;valor_divida_consolidada;0.19047695618462354;1.525736726431044e-151;0.6096904019666163;True;;6.611525814534524e-151;permitido;;True
+inadimplente_proximo_exercicio;qtd_notificacoes;0.18374560617258992;5.563254584593509e-141;0.6036085939598246;True;;1.8080577399928904e-140;permitido;;True
+inadimplente_proximo_exercicio;faixa_renda_setor;;2.8091116098874764e-121;;True;0.1727312231545374;7.3036901857074385e-121;renda do setor (atributo proibido);;False
+inadimplente_proximo_exercicio;setor_urbano;;2.9211406678026847e-117;;True;0.17386516600069532;6.329138113572483e-117;território (atributo proibido);;False
+inadimplente_proximo_exercicio;distancia_centro_km;0.1488553900064564;1.1697496917125687e-92;0.5859501369582006;True;;2.172392284609056e-92;território: intermediário da renda (atributo proibido);;False
+inadimplente_proximo_exercicio;valor_venal;-0.13318756694829723;2.1498873455836206e-74;0.42309655649636424;True;;3.4935669365733834e-74;permitido;"inadimplência maior onde o valor venal é menor (Gobbo e Raiher, 2021); valor tributável influencia a inadimplência (Gering, Pinto e Vieira, 2021)";True
+inadimplente_proximo_exercicio;parcelamento_rompido;0.12251663423594283;3.763472670769724e-63;0.5433142948557608;True;;5.436127191111824e-63;permitido;;True
+inadimplente_proximo_exercicio;valor_iptu_anual;-0.11877276527659447;1.9609530388472472e-59;0.43141976500010715;True;;2.3402946610214906e-59;permitido;;True
+inadimplente_proximo_exercicio;qtd_parcelamentos_anteriores;0.11876841262633651;1.980249328556646e-59;0.5576109371132122;True;;2.3402946610214906e-59;permitido;;True
+inadimplente_proximo_exercicio;area_construida_m2;-0.07348687971931887;1.0475100022037547e-23;0.45757553304682674;True;;1.1348025023874008e-23;permitido;;True
+inadimplente_proximo_exercicio;tipo_imovel;;3.290723809531773e-09;;False;0.047739019334779094;3.290723809531773e-09;permitido;;False
+divida_recuperada_12m;tempo_inadimplencia_dias;-0.2767004493557345;5.140955636600335e-268;0.3401698818380771;True;;6.683242327580436e-267;permitido;"dívida mais antiga é mais difícil de recuperar (heterogeneidade, Vaupel, Manton e Stallard, 1979; cura em mistura, Dirick, Claeskens e Baesens, 2017)";True
+divida_recuperada_12m;exercicios_inadimplentes_5a;-0.1281626694040011;2.8979864254345637e-57;0.4298454752107632;True;;1.8836911765324664e-56;permitido;;True
+divida_recuperada_12m;valor_divida_consolidada;-0.09375207233997863;2.453498387933809e-31;0.445846100189574;True;;1.0631826347713174e-30;permitido;;True
+divida_recuperada_12m;qtd_parcelamentos_anteriores;0.06319762268752822;4.509713763540543e-15;0.5321307016123578;True;;1.4656569731506767e-14;permitido;;True
+divida_recuperada_12m;parcelamento_rompido;-0.057054986518992705;1.4778141117513336e-12;0.478197356607052;True;;3.8423166905534676e-12;permitido;;True
+divida_recuperada_12m;setor_urbano;;2.878842529740279e-05;;False;0.04621239701535249;6.237492147770605e-05;território (atributo proibido);;False
+divida_recuperada_12m;distancia_centro_km;-0.027522122217212893;0.0006461913844100303;0.48410243238454487;False;;0.0012000697139043421;território: intermediário da renda (atributo proibido);;False
+divida_recuperada_12m;faixa_renda_setor;;0.0010686015524443949;;False;0.029845433134733222;0.0017364775227221418;renda do setor (atributo proibido);;False
+divida_recuperada_12m;qtd_notificacoes;-0.02356366228110887;0.003493172720829274;0.48669838857209136;False;;0.005045693930086729;permitido;"sanção comunicada eleva o pagamento (Chirico, Inman e Loeffler, 2019); aqui a correlação também reflete o histórico, porque notificação cresce com o atraso";False
+divida_recuperada_12m;valor_iptu_anual;-0.022484737199500043;0.00532193928648089;0.4870121675731902;False;;0.006918521072425157;permitido;;False
+divida_recuperada_12m;valor_venal;-0.018403808260086033;0.022550437549376048;0.4893694297736905;False;;0.026650517103808058;permitido;;False
+divida_recuperada_12m;tipo_imovel;;0.1258535196312309;;False;0.01930320342230743;0.13634131293383348;permitido;;False
+divida_recuperada_12m;area_construida_m2;0.010428036874169525;0.19622708522863488;0.5060223441463333;False;;0.19622708522863488;permitido;;False

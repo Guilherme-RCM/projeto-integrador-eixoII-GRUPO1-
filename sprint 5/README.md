@@ -1,23 +1,53 @@
-# Sprint 5 — Governança, Ética Digital, LGPD e Portfólio Consolidado
+# Sprint 5 — Governança, Ética Digital e Pacote Canônico `v3` (Cura em Mistura)
 
-**Universidade Federal do Tocantins (UFT) — BIINAR — Eixo II — Projeto Integrador (2026/2)**  
-**Projeto:** Sistema de Inteligência Tributária — Priorização da Cobrança da Dívida Ativa de Palmas-TO (Opção D)  
-**Equipe (Grupo 1 — 4 integrantes):** Guilherme Rocha (`@Guilherme-RCM`), José Guilherme (`@josegui04monici-arch`), Samuel Jacó (`@samueljaco591`) e Kaio Douglas Santos (`@kaiodouglassantos`).
+Esta pasta reúne a entrega consolidada da **Sprint 5** adotada oficialmente pelo **Grupo 1** (`Guilherme Rocha`, `José Guilherme`, `Samuel Jacó` e `Kaio Douglas Santos`) para a Defesa Pública: o **pacote `sprint5-v3`** (regra pré-registrada de cura em mistura ancorada no SICONFI/NUCLEOGOV + vacância censitária, com os `5.473` imóveis do IPTU Social excluídos antes do treino e da pontuação e `0` protegidos expostos no lote ativo `20261124T124459-a74fce`), preservando integralmente o pacote `v2` em `Sprint5M2_repositorio/models/sprint5/v2/` para comparação direta. Toda a camada individual dos dados permanece **100% sintética**.
 
----
+## O que mudou em relação ao v2
 
-## Mapa dos Entregáveis da Sprint 5
+A simulação da Sprint 3 dava a toda dívida inscrita a mesma chance anual de pagamento, e por isso nenhum modelo conseguia distinguir quem paga (ROC-AUC de 0,507 no v2). Na alternativa 3, o pagamento da dívida inscrita segue uma regra de **cura em mistura**, registrada antes do treino em `configs/recuperacao_v3.yaml` (ADR-ML-15):
 
-| Pasta | Entregável Oficial | Artefatos Principais | Papel na Arquitetura |
-|---|---|---|---|
-| [`E1/`](E1/README.md) | **Model Card Preliminar (30%)** | [`E1/Model_Card.md`](E1/Model_Card.md) (ficha original da etapa E1) | Documentação inicial de `sprint4-v1` (M1 e M2) segundo Mitchell et al. (2019), posteriormente consolidada em [`E4/docs/MODEL_CARD.md`](E4/docs/MODEL_CARD.md). |
-| [`E2/`](E2/README.md) | **Relatório de Impacto Algorítmico — RIA (55%)** | [`E2/documentacao/RELATORIO_IMPACTO_ALGORITMICO.md`](E2/documentacao/RELATORIO_IMPACTO_ALGORITMICO.md) e [`E2/codigo/analise_shap_m1.py`](E2/codigo/analise_shap_m1.py) | Auditoria de LGPD, *fairness* por quintil/região e interpretabilidade SHAP (Art. 20), verificando SHA-256 antes de desserializar modelos (`A08`). |
-| [`E3/`](E3/README.md) | **Proteção do IPTU Social no Código (15%)** | [`E3/gerar_protegidos_iptu_social.py`](E3/gerar_protegidos_iptu_social.py), [`E3/protecao_iptu_social.py`](E3/protecao_iptu_social.py) e [`E3/test_protecao_iptu_social.py`](E3/test_protecao_iptu_social.py) | Simulação apartada (`SEMENTE = 20261125`, `31.089` imóveis protegidos) e dupla trava determinística de entrada e saída. |
-| [`E4/`](E4/README.md) | **Portfólio Revisado, Governança Ética e MVP Governado** | [`E4/docs/`](E4/docs/README.md) (Markdown + PDFs A4), [`E4/mvp/`](E4/mvp/README.md) (lote `20261201T083000-a01f5e`), [`E4/codigo/`](E4/codigo/) e [`E4/tests/`](E4/tests/) | Consolidação final com **0 imóveis protegidos expostos** no lote publicado (`A01`), painéis autossuficientes (`A02`), protocolo de 15 dias separado de homologação municipal (`A03`), `15/15` testes `pytest` e `15/15` controles automatizados aprovados. |
+- só uma parte das dívidas é paga algum dia (π médio de 0,30, centro da faixa compatível com a taxa real de Palmas e com a prescrição de cinco anos); quem paga, paga ao longo do tempo, com λ calibrado na taxa real de recuperação do estoque (SICONFI + NUCLEOGOV);
+- a chance de um dia pagar depende de três dimensões, com o mesmo peso: o valor do imóvel (+), o histórico de atrasos (−) e, **nova**, o imóvel sem morador permanente (−);
+- a premissa de que parte dos devedores nunca paga segue a literatura de modelos de cura (Farewell, 1982; Amico e Van Keilegom, 2018; Tong, Mues e Thomas, 2012); a dimensão nova segue Alm, Hodge, Sands e Skidmore (2014), que encontraram mais inadimplência de imposto predial em imóveis não ocupados pelo dono, e O'Flaherty (1990);
+- a desocupação de cada imóvel foi sorteada com a proporção de domicílios vagos e de uso ocasional do seu setor no Censo 2022, e o M2 ganhou o atributo `imovel_desocupado`.
 
-## Verificação Rápida
+## O que os números mostram
 
-```powershell
-python -m pytest "sprint 5/E4/tests" -q
-python "sprint 5/E4/codigo/verificar_portfolio_e4.py"
+| | v2 oficial | v3 (alternativa 3) |
+|---|---|---|
+| M1: AP / ROC-AUC (teste 2025) | 0,602 / 0,740 | 0,602 / 0,740 |
+| M1: limiar de F1 máximo / MCC | 0,305 / 0,387 | 0,299 / 0,381 |
+| M1: falsos positivos no Q1 / no Q5 | 42,7% / 10,7% | 45,4% / 10,9% |
+| M2: ROC-AUC (IC 95%) | 0,507 | 0,633 (0,623–0,642) |
+| M2: MCC | −0,002 | 0,083 |
+| M2 sem o atributo de desocupação | — | 0,605 |
+| M2: razão de paridade (menor ÷ maior taxa de marcados) | 0,955 | 0,206 |
+| fila: Q5 no topo em relação ao Q1 | 18,1 vezes | 38,4 vezes |
+
+O M1 ordena os créditos como no v2, mas não é idêntico: a única entrada dele que depende da recuperação, `debitos_abertos_t0`, mudou de peso no retreino, e o limiar de F1 máximo, numa curva quase plana, desceu de 0,305 para 0,299. Com isso, o M1 marca 1.258 créditos a mais no teste, e as suas medidas no limiar e de equidade não se misturam com as do v2 (Model Card, seção 8).
+
+O M2 passa a distinguir devedores, mas pouco, e aprende sobretudo a desocupação; a idade da dívida quase não pesa, porque o treino só tem dívidas de 476 a 842 dias. O ganho tem um custo de equidade que os documentos declaram: o M2 prevê mais pagamento nos setores de maior renda, e a fila se concentra ainda mais neles. O RIA (seção 2.4) recomenda, se a fila orientar o contato, cobertura mínima em todos os setores, para que as dívidas dos setores pobres não prescrevam sem contato. O M2 continua sem validação com pagamentos reais e não decide nada sobre cidadãos.
+
+## O que há em cada subpasta
+
+| subpasta | conteúdo |
+|---|---|
+| `Sprint5M2_repositorio/` | cópia exata do ramo local `sprint-5-m2` (commit `a162eaa`, 546 arquivos), com código, base v3, pacote v3, lote, relatórios e documentos; dentro dela, o verificador da Sprint 5 aprovou os 12 controles (358 testes no controle de testes) e a suíte completa passou (1.083 testes, 57 pulados) |
+| `Regra_v3/` | a regra pré-registrada, o protocolo v3, o código da regra e da base, a procedência da base v3 e a sensibilidade do M2 |
+| `E1_Model_Card/` | Model Card do pacote v3, cartão gravado no treino, dicionário de variáveis, parâmetros e desempenho com matriz de confusão |
+| `E2_RIA/` | RIA refeito para o v3, pré-registro, resultados de equidade, mitigação e explicação, figuras e referências; anexos B e C |
+| `E3_IPTU_Social/` | documento E3, a porta de proteção e os testes (a proteção é a mesma do v2) |
+| `E4_Portfolio/` | `SPRINT5.md`, ADRs (com o ADR-ML-15), diário, resultado do verificador e capturas do painel no pacote v3 |
+
+## Como reproduzir
+
 ```
+python scripts/construir_base_v3.py                         # base v3 pela regra registrada
+python treinar_sprint4.py --config configs/sprint5_v3.yaml  # pacote v3 e lote
+python scripts/sensibilidade_v3.py                          # M2 com e sem a desocupação
+python scripts/analisar_governanca_sprint5.py               # equidade, mitigação e explicação
+python scripts/gerar_documentos_sprint5.py --pdf            # documentos, com as conferências
+python scripts/verificar_sprint5.py                         # os 12 controles
+```
+
+Nada foi enviado ao GitHub: os commits `82b1331`, `24ab586` e `a162eaa` estão só no ramo local `sprint-5-m2` do repositório `Sprint3_teste`. O último commit só corrige textos (índices no v3, seção 8 do Model Card e rodapé do seu PDF); o pacote v3, a base v3, o lote e os relatórios de análise são idênticos aos do `24ab586`.

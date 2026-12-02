@@ -1,0 +1,27 @@
+# Regra de recuperação da dívida ativa do pacote v3 (alternativa 3; ADR-ML-15), registrada ANTES do treino.
+#
+# Substitui, só para as dívidas inscritas, a premissa da Sprint 3 (12% ao ano para todas, sem memória) pela cura em
+# mistura do anexo B, com uma terceira dimensão na chance de um dia pagar. Cada escolha e o seu motivo:
+#   - π médio = 0,30: centro da faixa compatível com a taxa real de Palmas e com a prescrição (0,25–0,36; anexo B);
+#   - λ: o do anexo B para π = 0,30, recalculado aqui com os dados oficiais (SICONFI + NUCLEOGOV) e conferido;
+#   - efeitos de 0,5 desvio-padrão no logito da chance de um dia pagar, iguais para as três dimensões, para que
+#     nenhuma domine por premissa; o sinal de cada uma vem da literatura citada ao lado;
+#   - a desocupação de cada imóvel é sorteada com a proporção de domicílios vagos e de uso ocasional do seu setor
+#     no Censo 2022 (pacote de dados brutos), porque a base sintética não tem esse campo do cadastro.
+# Nada aqui foi escolhido depois de ver o desempenho do pacote v3.
+versao: "3.0.0"
+pi_medio: 0.30
+efeitos_por_desvio:
+  valor_relativo_imovel: 0.5     # imóvel de menor valor paga menos (Alm, Hodge, Sands e Skidmore, 2014; Gobbo e Raiher, 2021)
+  atrasos_anteriores: -0.5       # persistência do atraso (premissa da Sprint 3)
+  imovel_desocupado: -0.5        # imóvel não ocupado pelo dono paga menos (Alm et al., 2014); abandono (O'Flaherty, 1990)
+desocupacao:
+  fonte: data/limpo/censo2022_domicilios_setores_palmas.csv
+  taxas: [taxa_vacancia, taxa_uso_ocasional]
+  semente: 20261125
+semente_pagamentos: 20261124     # a mesma do anexo B
+juros_mes: 0.01                  # o mesmo do gerador da Sprint 3 (saldo e valor pago)
+data_corte: "2026-07-31"
+conferencia_lambda: reports/sprint5/recuperacao/cenarios.json
+base_origem: data/pronto/base_analitica_creditos.csv.gz
+saida: data/pronto/base_analitica_creditos_v3.csv.gz

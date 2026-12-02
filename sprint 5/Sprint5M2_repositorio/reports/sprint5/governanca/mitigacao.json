@@ -1,0 +1,161 @@
+{
+  "alvo_fpr_validacao": 0.2274395366317372,
+  "average_precision_teste": {
+    "pacote": 0.6024001615485293,
+    "reponderacao": 0.5736315218696092
+  },
+  "decisoes": [
+    {
+      "adotada": false,
+      "condicoes": {
+        "perda_precisao": true,
+        "perda_recall": false,
+        "reducao_diferenca_fp": true
+      },
+      "perda_precisao": 0.016721066692302,
+      "perda_recall": 0.08817557013433297,
+      "reducao_diferenca_fp": 0.882396172209087,
+      "tecnica": "limiares por quintil"
+    },
+    {
+      "adotada": false,
+      "condicoes": {
+        "perda_precisao": true,
+        "perda_recall": true,
+        "reducao_diferenca_fp": false
+      },
+      "perda_precisao": -0.03475767728062762,
+      "perda_recall": 0.034182026450067626,
+      "reducao_diferenca_fp": 0.38473240967128497,
+      "tecnica": "reponderação (Kamiran e Calders)"
+    }
+  ],
+  "limiar_reponderacao": 0.5955550106391707,
+  "limiares_por_quintil": {
+    "1": 0.6404458500000001,
+    "2": 0.6150926900000001,
+    "3": 0.30342588000000004,
+    "4": 0.25878275000000006,
+    "5": 0.22378180000000003
+  },
+  "pesos": {
+    "maximo": 2.1378828926352256,
+    "minimo": 0.6884346733050267
+  },
+  "resumos": {
+    "limiares por quintil": {
+      "globais": {
+        "f1": 0.5652659371839164,
+        "fpr": 0.2404589784315763,
+        "precisao": 0.5704891952803924,
+        "recall": 0.5601374570446735,
+        "taxa_selecao": 0.3565452500023634
+      },
+      "resumo": {
+        "fpr": {
+          "alerta_quatro_quintos": false,
+          "diferenca": 0.0406607542808064,
+          "grupo_max": "3",
+          "grupo_min": "5",
+          "razao": 0.8411302437394839,
+          "valor_max": 0.2559376638945081,
+          "valor_min": 0.21527690961370172
+        },
+        "taxa_selecao": {
+          "alerta_quatro_quintos": true,
+          "diferenca": 0.15037345370511251,
+          "grupo_max": "1",
+          "grupo_min": "5",
+          "razao": 0.6314634968770859,
+          "valor_max": 0.4080286550473944,
+          "valor_min": 0.25765520134228187
+        },
+        "tpr": {
+          "alerta_quatro_quintos": true,
+          "diferenca": 0.13103024691762816,
+          "grupo_max": "3",
+          "grupo_min": "5",
+          "razao": 0.7849264312834282,
+          "valor_max": 0.6092345409970036,
+          "valor_min": 0.4782042940793754
+        }
+      }
+    },
+    "reponderação (Kamiran e Calders)": {
+      "globais": {
+        "f1": 0.6180246266701597,
+        "fpr": 0.21283417697092047,
+        "precisao": 0.621967939253322,
+        "recall": 0.6141310007289389,
+        "taxa_selecao": 0.35855888219778975
+      },
+      "resumo": {
+        "fpr": {
+          "alerta_quatro_quintos": true,
+          "diferenca": 0.21272474525044982,
+          "grupo_max": "1",
+          "grupo_min": "5",
+          "razao": 0.35290736609380613,
+          "valor_max": 0.3287392470631764,
+          "valor_min": 0.11601450181272659
+        },
+        "taxa_selecao": {
+          "alerta_quatro_quintos": true,
+          "diferenca": 0.36317350411837146,
+          "grupo_max": "1",
+          "grupo_min": "5",
+          "razao": 0.30842363751606394,
+          "valor_max": 0.5251386886821299,
+          "valor_min": 0.16196518456375839
+        },
+        "tpr": {
+          "alerta_quatro_quintos": true,
+          "diferenca": 0.2997712874408307,
+          "grupo_max": "1",
+          "grupo_min": "5",
+          "razao": 0.5722913681081582,
+          "valor_max": 0.7008773381890415,
+          "valor_min": 0.4011060507482108
+        }
+      }
+    },
+    "v3 (limiar único do pacote)": {
+      "globais": {
+        "f1": 0.6162507269150344,
+        "fpr": 0.2598601689254383,
+        "precisao": 0.5872102619726944,
+        "recall": 0.6483130271790065,
+        "taxa_selecao": 0.4009207876799743
+      },
+      "resumo": {
+        "fpr": {
+          "alerta_quatro_quintos": true,
+          "diferenca": 0.34574345958446917,
+          "grupo_max": "1",
+          "grupo_min": "5",
+          "razao": 0.23919549326934747,
+          "valor_max": 0.45444454722042366,
+          "valor_min": 0.1087010876359545
+        },
+        "taxa_selecao": {
+          "alerta_quatro_quintos": true,
+          "diferenca": 0.4631542180327095,
+          "grupo_max": "1",
+          "grupo_min": "5",
+          "razao": 0.24844134438454643,
+          "valor_max": 0.6162582448783471,
+          "valor_min": 0.1531040268456376
+        },
+        "tpr": {
+          "alerta_quatro_quintos": true,
+          "diferenca": 0.37685951463524514,
+          "grupo_max": "1",
+          "grupo_min": "5",
+          "razao": 0.5048160243803119,
+          "valor_max": 0.7610494951167025,
+          "valor_min": 0.38418998048145736
+        }
+      }
+    }
+  }
+}

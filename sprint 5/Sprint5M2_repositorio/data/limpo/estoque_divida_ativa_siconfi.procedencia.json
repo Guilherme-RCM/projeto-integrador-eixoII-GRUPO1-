@@ -1,0 +1,21 @@
+{
+  "fonte": "SICONFI — Tesouro Nacional, API de dados (DCA, Anexo I-AB)",
+  "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca",
+  "parametros": {
+    "id_ente": "1721000",
+    "no_anexo": "DCA-Anexo I-AB",
+    "an_exercicio": "2015–2025"
+  },
+  "coletado_em": "2026-11-23T20:15:43-03:00",
+  "contas": [
+    "1.1.2.5.0.00.00",
+    "1.1.2.6.0.00.00",
+    "1.2.1.1.1.04.00",
+    "1.2.1.1.1.05.00",
+    "1.1.2.9.0.00.00",
+    "1.2.1.1.1.99.00"
+  ],
+  "linhas": 53,
+  "sha256": "5bb83b787ff4157b4ca4a4de615dddfb2203081051cbd5768266e6c71e281219",
+  "nota": "valores do balanço patrimonial em 31/12 de cada ano; dívida ativa bruta, antes do ajuste para perdas; tributária = IPTU, ISS, ITBI e taxas, sem separação por tributo"
+}

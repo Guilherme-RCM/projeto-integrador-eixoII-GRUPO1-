@@ -1,0 +1,176 @@
+{
+  "base_log_chance": -0.9056678402393076,
+  "casos": {
+    "contraste_q5": {
+      "atributos": {
+        "debitos_abertos_t0": 3.0,
+        "exercicios_anteriores": 4.0,
+        "inadimplencias_anteriores": 4.0,
+        "inadimplente_exercicio_anterior": 1.0,
+        "valor_relativo_anterior": 0.4736285245728191
+      },
+      "carta": {
+        "contrafactual": [
+          {
+            "atributo": "debitos_abertos_t0",
+            "efeito_por_unidade": -0.0016342569381332403,
+            "possivel": false
+          }
+        ],
+        "fatores": [
+          {
+            "atributo": "inadimplente_exercicio_anterior",
+            "contribuicao_log_chance": 1.2400706892791844,
+            "descricao": "o IPTU do ano anterior ficou sem pagamento até o vencimento",
+            "probabilidade_sem_este_fator": 0.4293734141769511,
+            "sentido": "aumentou",
+            "valor": 1.0
+          },
+          {
+            "atributo": "inadimplencias_anteriores",
+            "contribuicao_log_chance": 0.5324237125849814,
+            "descricao": "quantos IPTUs anteriores do imóvel ficaram sem pagamento no vencimento",
+            "probabilidade_sem_este_fator": 0.604258033625785,
+            "sentido": "aumentou",
+            "valor": 4.0
+          },
+          {
+            "atributo": "valor_relativo_anterior",
+            "contribuicao_log_chance": 0.19368677275798915,
+            "descricao": "o valor do IPTU anterior comparado ao valor típico (mediana) do mesmo ano",
+            "probabilidade_sem_este_fator": 0.6817825596504762,
+            "sentido": "aumentou",
+            "valor": 0.4736285245728191
+          }
+        ],
+        "limiar": 0.29885958567065485,
+        "marcado": true,
+        "probabilidade": 0.7222525512161261,
+        "probabilidade_base": 0.28788714851074304
+      },
+      "desfecho_observado": 1,
+      "estabilidade": {
+        "cosseno_medio": 0.9999997066515934,
+        "cosseno_minimo": 0.9999993288244127,
+        "fracao_mesmo_fator_principal": 1.0,
+        "vizinhos": 20
+      },
+      "id_credito": 125690,
+      "id_imovel": 25138,
+      "phi": {
+        "debitos_abertos_t0": -0.004645702765036435,
+        "exercicios_anteriores": -0.10020500314143635,
+        "inadimplencias_anteriores": 0.5324237125849814,
+        "inadimplente_exercicio_anterior": 1.2400706892791844,
+        "valor_relativo_anterior": 0.19368677275798915
+      },
+      "quintil_renda": 5,
+      "regiao": "NORDESTE"
+    },
+    "exemplo": {
+      "atributos": {
+        "debitos_abertos_t0": 2.0,
+        "exercicios_anteriores": 4.0,
+        "inadimplencias_anteriores": 4.0,
+        "inadimplente_exercicio_anterior": 1.0,
+        "valor_relativo_anterior": 0.058403428027297255
+      },
+      "carta": {
+        "contrafactual": [
+          {
+            "atributo": "debitos_abertos_t0",
+            "efeito_por_unidade": -0.0016342569381332403,
+            "possivel": false
+          }
+        ],
+        "fatores": [
+          {
+            "atributo": "inadimplente_exercicio_anterior",
+            "contribuicao_log_chance": 1.2400706892791844,
+            "descricao": "o IPTU do ano anterior ficou sem pagamento até o vencimento",
+            "probabilidade_sem_este_fator": 0.4506421021628176,
+            "sentido": "aumentou",
+            "valor": 1.0
+          },
+          {
+            "atributo": "inadimplencias_anteriores",
+            "contribuicao_log_chance": 0.5324237125849814,
+            "descricao": "quantos IPTUs anteriores do imóvel ficaram sem pagamento no vencimento",
+            "probabilidade_sem_este_fator": 0.624705736974504,
+            "sentido": "aumentou",
+            "valor": 4.0
+          },
+          {
+            "atributo": "valor_relativo_anterior",
+            "contribuicao_log_chance": 0.2783838982985815,
+            "descricao": "o valor do IPTU anterior comparado ao valor típico (mediana) do mesmo ano",
+            "probabilidade_sem_este_fator": 0.6821370146493887,
+            "sentido": "aumentou",
+            "valor": 0.058403428027297255
+          }
+        ],
+        "limiar": 0.29885958567065485,
+        "marcado": true,
+        "probabilidade": 0.7392345685603723,
+        "probabilidade_base": 0.28788714851074304
+      },
+      "desfecho_observado": 1,
+      "estabilidade": {
+        "cosseno_medio": 0.9999557727001316,
+        "cosseno_minimo": 0.9999226747721618,
+        "fracao_mesmo_fator_principal": 1.0,
+        "vizinhos": 20
+      },
+      "id_credito": 535945,
+      "id_imovel": 107189,
+      "phi": {
+        "debitos_abertos_t0": -0.003011445826903195,
+        "exercicios_anteriores": -0.10020500314143635,
+        "inadimplencias_anteriores": 0.5324237125849814,
+        "inadimplente_exercicio_anterior": 1.2400706892791844,
+        "valor_relativo_anterior": 0.2783838982985815
+      },
+      "quintil_renda": 1,
+      "regiao": "SUL"
+    }
+  },
+  "fidelidade_erro_maximo": 1.1102230246251565e-15,
+  "limiar": 0.29885958567065485,
+  "media_abs_phi": {
+    "debitos_abertos_t0": 0.0011173028722197694,
+    "exercicios_anteriores": 0.10020500314143632,
+    "inadimplencias_anteriores": 0.17103374116656797,
+    "inadimplente_exercicio_anterior": 0.6215197358731998,
+    "valor_relativo_anterior": 0.2176566780767613
+  },
+  "n_teste": 105779,
+  "proxies_de_renda": {
+    "debitos_abertos_t0": {
+      "auc_separa_q1_de_q5": 0.7104088423874182,
+      "ausentes": 0,
+      "spearman_com_quintil": -0.28416650425772677
+    },
+    "exercicios_anteriores": {
+      "auc_separa_q1_de_q5": 0.5,
+      "ausentes": 0,
+      "nota": "constante no teste: não carrega renda nem informação para o modelo",
+      "spearman_com_quintil": null
+    },
+    "inadimplencias_anteriores": {
+      "auc_separa_q1_de_q5": 0.7735674920101745,
+      "ausentes": 0,
+      "spearman_com_quintil": -0.351417473315232
+    },
+    "inadimplente_exercicio_anterior": {
+      "auc_separa_q1_de_q5": 0.6815867520591857,
+      "ausentes": 0,
+      "spearman_com_quintil": -0.2643481652849735
+    },
+    "valor_relativo_anterior": {
+      "auc_separa_q1_de_q5": 0.9692389956947364,
+      "ausentes": 0,
+      "spearman_com_quintil": 0.6733643703257965
+    }
+  },
+  "tolerancia": 1e-09
+}

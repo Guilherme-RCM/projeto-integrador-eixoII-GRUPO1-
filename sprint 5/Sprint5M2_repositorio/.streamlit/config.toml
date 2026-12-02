@@ -1,0 +1,11 @@
+# Configuração do painel da Sprint 4 (streamlit run app/painel_sprint4.py, a partir da raiz do projeto)
+[server]
+# Só esta máquina acessa o painel; para apresentar de outra máquina, passe --server.address explicitamente.
+address = "localhost"
+
+[browser]
+# Sem telemetria de uso do Streamlit.
+gatherUsageStats = false
+
+[theme]
+base = "light"

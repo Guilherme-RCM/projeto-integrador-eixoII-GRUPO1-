@@ -1,0 +1,244 @@
+{
+  "M1": {
+    "bootstrap_metrica_principal": {
+      "erro_padrao": 0.0026816111251073385,
+      "estimativa": 0.6024780748660356,
+      "ic95": [
+        0.598152227241762,
+        0.6083735856822604
+      ],
+      "reamostras_validas": 200
+    },
+    "calibracao": {
+      "fracao_observada": [
+        0.128663,
+        0.163736,
+        0.203819,
+        0.23634,
+        0.260352,
+        0.286754,
+        0.407166,
+        0.608338,
+        0.644262,
+        0.691908
+      ],
+      "media_prevista": [
+        0.120815,
+        0.190304,
+        0.217907,
+        0.235512,
+        0.250662,
+        0.277496,
+        0.437057,
+        0.621016,
+        0.661952,
+        0.705254
+      ]
+    },
+    "classificacao": {
+      "acuracia": 0.7119938740203632,
+      "f1": 0.617095886278798,
+      "fn": 13863,
+      "fp": 16602,
+      "limiar": 0.3050181260071941,
+      "matriz_confusao": [
+        [
+          50765,
+          16602
+        ],
+        [
+          13863,
+          24549
+        ]
+      ],
+      "n": 105779,
+      "precisao": 0.5965590143617409,
+      "prevalencia": 0.3631344595808242,
+      "recall": 0.6390971571383942,
+      "taxa_prevista_positiva": 0.3890280679529963,
+      "vn": 50765,
+      "vp": 24549
+    },
+    "limiar": 0.3050181260071941,
+    "metrica_principal": "average_precision",
+    "modelo": "regressao_logistica",
+    "probabilidade": {
+      "average_precision": 0.6024780748660356,
+      "brier": 0.19017844852515406,
+      "brier_referencia_constante": 0.23478652517323945,
+      "ganho_brier_sobre_constante": 0.1899941941522023,
+      "log_loss": 0.5653299591043613,
+      "media_observada": 0.3631344595808242,
+      "media_prevista": 0.3717984939693133,
+      "motivo_indefinida": "",
+      "roc_auc": 0.7403111319571036
+    },
+    "referencia_no_teste": {
+      "average_precision": 0.3631344595808242,
+      "brier": 0.23478652517323945,
+      "brier_referencia_constante": 0.23478652517323945,
+      "ganho_brier_sobre_constante": 0.0,
+      "log_loss": 0.6632494307651112,
+      "media_observada": 0.3631344595808242,
+      "media_prevista": 0.3038158172542125,
+      "motivo_indefinida": "",
+      "roc_auc": 0.5
+    },
+    "tarefa": "M1",
+    "topo": [
+      {
+        "fracao": 0.01,
+        "fracao_principal_inadimplente": 0.004383141414894211,
+        "k": 1058,
+        "precisao_topo": 0.7334593572778828,
+        "principal_inadimplente_topo_centavos": 15963820,
+        "recall_topo": 0.020202020202020204
+      },
+      {
+        "fracao": 0.05,
+        "fracao_principal_inadimplente": 0.039920381705215356,
+        "k": 5289,
+        "precisao_topo": 0.7025902817167706,
+        "principal_inadimplente_topo_centavos": 145393846,
+        "recall_topo": 0.09674060189524107
+      },
+      {
+        "fracao": 0.1,
+        "fracao_principal_inadimplente": 0.08965170525867687,
+        "k": 10578,
+        "precisao_topo": 0.6919077330308187,
+        "principal_inadimplente_topo_centavos": 326520080,
+        "recall_topo": 0.19053941476621888
+      },
+      {
+        "fracao": 0.2,
+        "fracao_principal_inadimplente": 0.2070408983494482,
+        "k": 21156,
+        "precisao_topo": 0.668084704102855,
+        "principal_inadimplente_topo_centavos": 754062742,
+        "recall_topo": 0.3679579298135999
+      }
+    ]
+  },
+  "M2": {
+    "bootstrap_metrica_principal": {
+      "erro_padrao": 0.0009125280871676895,
+      "estimativa": 0.10486586865683795,
+      "ic95": [
+        0.10347309842852237,
+        0.10698149398459984
+      ],
+      "reamostras_validas": 200
+    },
+    "calibracao": {
+      "fracao_observada": [
+        0.121373,
+        0.118886,
+        0.111443,
+        0.119881,
+        0.114262,
+        0.113746,
+        0.116252,
+        0.11872,
+        0.128856,
+        0.126845
+      ],
+      "media_prevista": [
+        0.106834,
+        0.112022,
+        0.114432,
+        0.116131,
+        0.117873,
+        0.119592,
+        0.121144,
+        0.122513,
+        0.124056,
+        0.126799
+      ]
+    },
+    "classificacao": {
+      "acuracia": 0.12509534706331046,
+      "f1": 0.21246044539972536,
+      "fn": 61,
+      "fp": 52701,
+      "limiar": 0.10224397938517597,
+      "matriz_confusao": [
+        [
+          427,
+          52701
+        ],
+        [
+          61,
+          7117
+        ]
+      ],
+      "n": 60306,
+      "precisao": 0.11897756528135343,
+      "prevalencia": 0.11902629920737572,
+      "recall": 0.9915018110894399,
+      "taxa_prevista_positiva": 0.9919079361920871,
+      "vn": 427,
+      "vp": 7117
+    },
+    "limiar": 0.10224397938517597,
+    "metrica_principal": "neg_brier_score",
+    "modelo": "regressao_logistica",
+    "probabilidade": {
+      "average_precision": 0.12324262882625822,
+      "brier": 0.10486586865683795,
+      "brier_referencia_constante": 0.10486017358260884,
+      "ganho_brier_sobre_constante": -5.4311127232864465e-05,
+      "log_loss": 0.36501818057353363,
+      "media_observada": 0.11902629920737572,
+      "media_prevista": 0.11813946127914304,
+      "motivo_indefinida": "",
+      "roc_auc": 0.5071686666905255
+    },
+    "referencia_no_teste": {
+      "average_precision": 0.11902629920737572,
+      "brier": 0.10486017358260884,
+      "brier_referencia_constante": 0.10486017358260884,
+      "ganho_brier_sobre_constante": 0.0,
+      "log_loss": 0.3649858417060056,
+      "media_observada": 0.11902629920737572,
+      "media_prevista": 0.12009132420091322,
+      "motivo_indefinida": "",
+      "roc_auc": 0.5
+    },
+    "tarefa": "M2",
+    "topo": [
+      {
+        "fracao": 0.01,
+        "fracao_principal_recuperado": 0.003943761145665333,
+        "k": 603,
+        "precisao_topo": 0.15091210613598674,
+        "principal_recuperado_topo_centavos": 2007171,
+        "recall_topo": 0.012677626079687936
+      },
+      {
+        "fracao": 0.05,
+        "fracao_principal_recuperado": 0.02035465208901651,
+        "k": 3015,
+        "precisao_topo": 0.12669983416252073,
+        "principal_recuperado_topo_centavos": 10359468,
+        "recall_topo": 0.05321816662022848
+      },
+      {
+        "fracao": 0.1,
+        "fracao_principal_recuperado": 0.04657708741207427,
+        "k": 6031,
+        "precisao_topo": 0.12684463604709004,
+        "principal_recuperado_topo_centavos": 23705335,
+        "recall_topo": 0.10657564781276122
+      },
+      {
+        "fracao": 0.2,
+        "fracao_principal_recuperado": 0.11305774583809051,
+        "k": 12061,
+        "precisao_topo": 0.1278500953486444,
+        "principal_recuperado_topo_centavos": 57540561,
+        "recall_topo": 0.2148230704931736
+      }
+    ]
+  }
+}

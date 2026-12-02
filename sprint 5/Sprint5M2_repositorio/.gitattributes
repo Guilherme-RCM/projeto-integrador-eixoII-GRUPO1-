@@ -1,0 +1,18 @@
+# Arquivos binários: nunca converter fim de linha (um PDF ou ZIP alterado deixa de abrir)
+*.pdf binary
+*.png binary
+*.svg text eol=lf
+*.zip binary
+*.gz binary
+*.xlsx binary
+*.sqlite binary
+# Sprint 4: arquivos com SHA-256 registrado (pacote de modelos, relatórios e lote do painel) não podem
+# mudar de fim de linha no checkout, senão o hash deixa de conferir num clone com core.autocrlf=true
+models/** -text
+reports/sprint4/** -text
+configs/*.yaml text eol=lf
+# Sprint 5: entradas com SHA-256 registrado nos metadados (base sintética, Censo, cadastro sintético do
+# IPTU Social e manifesto da base vetorial) e evidências da Sprint 5 também não mudam de fim de linha
+data/** -text
+banco_vetorial/** -text
+reports/sprint5/** -text

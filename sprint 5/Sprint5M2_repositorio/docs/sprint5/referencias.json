@@ -1,0 +1,660 @@
+[
+ {
+  "id": "alvarezmelis2018",
+  "tipo": "artigo",
+  "doi": "10.48550/arXiv.1806.08049",
+  "titulo": "On the Robustness of Interpretability Methods",
+  "ano": 2018,
+  "uso": "instabilidade de explicações por amostragem (LIME): por que a explicação exata foi preferida (RIA, seção 3)"
+ },
+ {
+  "id": "barocas2016",
+  "tipo": "artigo",
+  "doi": "10.15779/Z38BG31",
+  "titulo": "Big Data's Disparate Impact",
+  "ano": 2016,
+  "uso": "atributo autorizado que carrega o atributo proibido (codificação redundante da renda) (RIA, seção 2)"
+ },
+ {
+  "id": "black2022",
+  "tipo": "artigo",
+  "doi": "10.1145/3531146.3533204",
+  "titulo": "Algorithmic Fairness and Vertical Equity: Income Fairness with IRS Tax Audit Models",
+  "ano": 2022,
+  "uso": "equidade vertical em modelos de fiscalização tributária: renda e seleção para auditoria (RIA, seção 2)"
+ },
+ {
+  "id": "brown2001",
+  "tipo": "artigo",
+  "doi": "10.1214/ss/1009213286",
+  "titulo": "Interval Estimation for a Binomial Proportion",
+  "ano": 2001,
+  "uso": "intervalo de Wilson para cada taxa por grupo (RIA, seção 2)"
+ },
+ {
+  "id": "chouldechova2017",
+  "tipo": "artigo",
+  "doi": "10.1089/big.2016.0047",
+  "titulo": "Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments",
+  "ano": 2017,
+  "uso": "taxas de erro desiguais quando a prevalência difere; falsos positivos como dano (RIA, seção 2)"
+ },
+ {
+  "id": "corbettdavies2017",
+  "tipo": "artigo",
+  "doi": "10.1145/3097983.3098095",
+  "titulo": "Algorithmic Decision Making and the Cost of Fairness",
+  "ano": 2017,
+  "uso": "custo das restrições de equidade e limiares por grupo (RIA, seção 2)"
+ },
+ {
+  "id": "doshivelez2017",
+  "tipo": "artigo",
+  "doi": "10.48550/arXiv.1702.08608",
+  "titulo": "Towards A Rigorous Science of Interpretable Machine Learning",
+  "ano": 2017,
+  "uso": "avaliação de explicações: fidelidade, estabilidade e teste com pessoas (RIA, seção 3)"
+ },
+ {
+  "id": "dwork2012",
+  "tipo": "artigo",
+  "doi": "10.1145/2090236.2090255",
+  "titulo": "Fairness through awareness",
+  "ano": 2012,
+  "uso": "por que esconder o atributo sensível não basta (RIA, seção 2)"
+ },
+ {
+  "id": "efron1979",
+  "tipo": "artigo",
+  "doi": "10.1214/aos/1176344552",
+  "titulo": "Bootstrap Methods: Another Look at the Jackknife",
+  "ano": 1979,
+  "uso": "intervalo por bootstrap de imóveis para diferenças e razões (RIA, seção 2)"
+ },
+ {
+  "id": "feldman2015",
+  "tipo": "artigo",
+  "doi": "10.1145/2783258.2783311",
+  "titulo": "Certifying and Removing Disparate Impact",
+  "ano": 2015,
+  "uso": "razão de impacto (mínimo/máximo) como medida de impacto desproporcional (RIA, seção 2)"
+ },
+ {
+  "id": "friedler2021",
+  "tipo": "artigo",
+  "doi": "10.1145/3433949",
+  "titulo": "The (Im)possibility of fairness: different value systems require different mechanisms for fair decision making",
+  "ano": 2021,
+  "uso": "escolher um critério de equidade é escolher valores (RIA, seção 4)"
+ },
+ {
+  "id": "gebru2021",
+  "tipo": "artigo",
+  "doi": "10.1145/3458723",
+  "titulo": "Datasheets for datasets",
+  "ano": 2021,
+  "uso": "documentação da origem e dos limites dos dados sintéticos (Model Card, dados)"
+ },
+ {
+  "id": "goodman2017",
+  "tipo": "artigo",
+  "doi": "10.1609/aimag.v38i3.2741",
+  "titulo": "European Union Regulations on Algorithmic Decision Making and a “Right to Explanation”",
+  "ano": 2017,
+  "uso": "art. 22 do GDPR e o debate sobre o direito à explicação (RIA, seção 3)"
+ },
+ {
+  "id": "hardt2016",
+  "tipo": "artigo",
+  "doi": "10.48550/arXiv.1610.02413",
+  "titulo": "Equality of Opportunity in Supervised Learning",
+  "ano": 2016,
+  "uso": "igualdade de oportunidade (recall por grupo) e pós-processamento por limiares (RIA, seção 2)"
+ },
+ {
+  "id": "kaminski2021",
+  "tipo": "artigo",
+  "doi": "10.1093/idpl/ipaa020",
+  "titulo": "Algorithmic impact assessments under the GDPR: producing multi-layered explanations",
+  "ano": 2021,
+  "uso": "avaliação de impacto algorítmico e explicações em camadas (RIA e Model Card)"
+ },
+ {
+  "id": "kamiran2012",
+  "tipo": "artigo",
+  "doi": "10.1007/s10115-011-0463-8",
+  "titulo": "Data preprocessing techniques for classification without discrimination",
+  "ano": 2012,
+  "uso": "reponderação P(g)P(y)/P(g,y) como mitigação no treino (RIA, seção 2)"
+ },
+ {
+  "id": "kearns2018",
+  "tipo": "artigo",
+  "doi": "10.48550/arXiv.1711.05144",
+  "titulo": "Preventing Fairness Gerrymandering: Auditing and Learning for Subgroup Fairness",
+  "ano": 2017,
+  "uso": "auditoria em subgrupos finos (setores) além dos grupos amplos (RIA, seção 2)"
+ },
+ {
+  "id": "kleinberg2017",
+  "tipo": "artigo",
+  "doi": "10.4230/LIPIcs.ITCS.2017.43",
+  "titulo": "Inherent Trade-Offs in the Fair Determination of Risk Scores",
+  "ano": 2017,
+  "uso": "impossibilidade de calibração e paridade de erros simultâneas (RIA, seção 2)"
+ },
+ {
+  "id": "lipton2018",
+  "tipo": "artigo",
+  "doi": "10.48550/arXiv.1711.07076",
+  "titulo": "Does mitigating ML's impact disparity require treatment disparity?",
+  "ano": 2017,
+  "uso": "dilema de usar a renda na decisão para corrigir efeito da renda (RIA, seção 2)"
+ },
+ {
+  "id": "lundberg2017",
+  "tipo": "artigo",
+  "doi": "10.48550/arXiv.1705.07874",
+  "titulo": "A Unified Approach to Interpreting Model Predictions",
+  "ano": 2017,
+  "uso": "valores SHAP; forma fechada para modelo linear (RIA, seção 3)"
+ },
+ {
+  "id": "metcalf2021",
+  "tipo": "artigo",
+  "doi": "10.1145/3442188.3445935",
+  "titulo": "Algorithmic Impact Assessments and Accountability: The Co-construction of Impacts",
+  "ano": 2021,
+  "uso": "o que um relatório de impacto algorítmico precisa construir e quem o legitima (RIA, introdução e seção 4)"
+ },
+ {
+  "id": "miller2019",
+  "tipo": "artigo",
+  "doi": "10.1016/j.artint.2018.07.007",
+  "titulo": "Explanation in artificial intelligence: Insights from the social sciences",
+  "ano": 2019,
+  "uso": "explicação contrastiva, seletiva e social: lista de conferência da carta (RIA, seção 3)"
+ },
+ {
+  "id": "mitchell2019",
+  "tipo": "artigo",
+  "doi": "10.1145/3287560.3287596",
+  "titulo": "Model Cards for Model Reporting",
+  "ano": 2019,
+  "uso": "estrutura do Model Card (E1)"
+ },
+ {
+  "id": "mitchell2021",
+  "tipo": "artigo",
+  "doi": "10.1146/annurev-statistics-042720-125902",
+  "titulo": "Algorithmic Fairness: Choices, Assumptions, and Definitions",
+  "ano": 2021,
+  "uso": "escolhas e pressupostos das definições de equidade (RIA, seção 2)"
+ },
+ {
+  "id": "nist2023",
+  "tipo": "artigo",
+  "doi": "10.6028/NIST.AI.100-1",
+  "titulo": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+  "ano": 2023,
+  "uso": "gestão de riscos e monitoramento contínuo (RIA, seção 4)"
+ },
+ {
+  "id": "passi2019",
+  "tipo": "artigo",
+  "doi": "10.1145/3287560.3287567",
+  "titulo": "Problem Formulation and Fairness",
+  "ano": 2019,
+  "uso": "a formulação do problema (ordenar por valor esperado) decide quem é afetado (RIA, seção 2)"
+ },
+ {
+  "id": "pleiss2017",
+  "tipo": "artigo",
+  "doi": "10.48550/arXiv.1709.02012",
+  "titulo": "On Fairness and Calibration",
+  "ano": 2017,
+  "uso": "calibração por grupo e igualdade de erros (RIA, seção 2)"
+ },
+ {
+  "id": "raji2020",
+  "tipo": "artigo",
+  "doi": "10.1145/3351095.3372873",
+  "titulo": "Closing the AI accountability gap: defining an end-to-end framework for internal algorithmic auditing",
+  "ano": 2020,
+  "uso": "auditoria interna de ponta a ponta (RIA, seção 4)"
+ },
+ {
+  "id": "ribeiro2016",
+  "tipo": "artigo",
+  "doi": "10.1145/2939672.2939778",
+  "titulo": "“Why Should I Trust You?”: Explaining the Predictions of Any Classifier",
+  "ano": 2016,
+  "uso": "LIME, citado e descartado para o modelo linear (RIA, seção 3)"
+ },
+ {
+  "id": "robinson1950",
+  "tipo": "artigo",
+  "doi": "10.2307/2087176",
+  "titulo": "Ecological Correlations and the Behavior of Individuals",
+  "ano": 1950,
+  "uso": "falácia ecológica: renda do setor não é renda da pessoa (RIA e E3)"
+ },
+ {
+  "id": "rodolfa2021",
+  "tipo": "artigo",
+  "doi": "10.1038/s42256-021-00396-x",
+  "titulo": "Empirical observation of negligible fairness–accuracy trade-offs in machine learning for public policy",
+  "ano": 2021,
+  "uso": "limiares por grupo com pouca perda de eficiência em políticas públicas, comparados com o custo medido aqui (RIA, seção 2)"
+ },
+ {
+  "id": "roth2006",
+  "tipo": "artigo",
+  "doi": "10.1037/0021-9010.91.3.507",
+  "titulo": "Modeling the behavior of the 4/5ths rule for determining adverse impact: Reasons for caution",
+  "ano": 2006,
+  "uso": "ressalvas ao critério dos 4/5 (RIA, seção 2)"
+ },
+ {
+  "id": "sarlet2020",
+  "tipo": "artigo",
+  "doi": "10.30899/dfj.v14i42.875",
+  "titulo": "Proteção de dados pessoais como direito fundamental na Constituição Federal brasileira de 1988",
+  "ano": 2020,
+  "uso": "proteção de dados como direito fundamental e dever do Estado (RIA, seção 1)"
+ },
+ {
+  "id": "selbst2017",
+  "tipo": "artigo",
+  "doi": "10.1093/idpl/ipx022",
+  "titulo": "Meaningful information and the right to explanation",
+  "ano": 2017,
+  "uso": "informação significativa sobre a lógica da decisão (RIA, seção 3)"
+ },
+ {
+  "id": "selbst2019",
+  "tipo": "artigo",
+  "doi": "10.1145/3287560.3287598",
+  "titulo": "Fairness and Abstraction in Sociotechnical Systems",
+  "ano": 2019,
+  "uso": "equidade depende do sistema sociotécnico, não só do modelo (RIA, seção 4)"
+ },
+ {
+  "id": "silva2023",
+  "tipo": "artigo",
+  "doi": "10.20873/uft.2359-0106.2023.v10n2.p584-612",
+  "titulo": "A visão dos tribunais sobre a revisão das decisões automatizadas à luz do art. 20 da LGPD",
+  "ano": 2023,
+  "uso": "revisão de decisões automatizadas no Judiciário brasileiro (RIA, seção 3)"
+ },
+ {
+  "id": "suresh2021",
+  "tipo": "artigo",
+  "doi": "10.1145/3465416.3483305",
+  "titulo": "A Framework for Understanding Sources of Harm throughout the Machine Learning Life Cycle",
+  "ano": 2021,
+  "uso": "fontes de viés ao longo do ciclo de vida (RIA, seção 2; Model Card)"
+ },
+ {
+  "id": "sweeney2002",
+  "tipo": "artigo",
+  "doi": "10.1142/S0218488502001648",
+  "titulo": "k-anonymity: a model for protecting privacy",
+  "ano": 2002,
+  "uso": "supressão de células pequenas e anonimato k (RIA, seção 1)"
+ },
+ {
+  "id": "verma2018",
+  "tipo": "artigo",
+  "doi": "10.1145/3194770.3194776",
+  "titulo": "Fairness definitions explained",
+  "ano": 2018,
+  "uso": "definições formais de paridade, oportunidade e erros (RIA, seção 2)"
+ },
+ {
+  "id": "wachter2017",
+  "tipo": "artigo",
+  "doi": "10.2139/ssrn.3063289",
+  "titulo": "Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR",
+  "ano": 2017,
+  "uso": "explicação contrafactual: o que mudaria o resultado (RIA, seção 3)"
+ },
+ {
+  "id": "zafar2017",
+  "tipo": "artigo",
+  "doi": "10.1145/3038912.3052660",
+  "titulo": "Fairness Beyond Disparate Treatment & Disparate Impact: Learning Classification without Disparate Mistreatment",
+  "ano": 2017,
+  "uso": "igualdade de taxas de erro (falsos positivos) como critério (RIA, seção 2)"
+ },
+ {
+  "id": "lgpd",
+  "tipo": "norma",
+  "doi": null,
+  "titulo": "Lei nº 13.709, de 14 de agosto de 2018 — Lei Geral de Proteção de Dados Pessoais (LGPD), texto compilado",
+  "ano": 2018,
+  "autores": "BRASIL",
+  "veiculo": "Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm (consultado em 23/11/2026; arts. 5º, 6º, 7º, 11, 16, 18, 19, 20, 23, 33, 37, 38, 41 e 46 conferidos; art. 20 com redação da Lei nº 13.853/2019 e § 3º vetado)",
+  "uso": "bases legais, princípios, direitos do titular, art. 20, RIPD e encarregado (RIA, Model Card, E3)"
+ },
+ {
+  "id": "ctn",
+  "tipo": "norma",
+  "doi": null,
+  "titulo": "Lei nº 5.172, de 25 de outubro de 1966 — Código Tributário Nacional, texto compilado",
+  "ano": 1966,
+  "autores": "BRASIL",
+  "veiculo": "Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (consultado em 23/11/2026 por leitura automatizada da página oficial, que este ambiente não conseguiu baixar por inteiro; arts. 142, 173, 174, 198, 201 e 204)",
+  "uso": "lançamento e cobrança como dever, prazos de decadência e prescrição, sigilo fiscal e dívida ativa (RIA, seção 1)"
+ },
+ {
+  "id": "lrf",
+  "tipo": "norma",
+  "doi": null,
+  "titulo": "Lei Complementar nº 101, de 4 de maio de 2000 — Lei de Responsabilidade Fiscal",
+  "ano": 2000,
+  "autores": "BRASIL",
+  "veiculo": "Disponível em: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm (consultado em 23/11/2026; art. 11)",
+  "uso": "dever de efetiva arrecadação dos tributos (RIA, seção 1)"
+ },
+ {
+  "id": "lef",
+  "tipo": "norma",
+  "doi": null,
+  "titulo": "Lei nº 6.830, de 22 de setembro de 1980 — Lei de Execução Fiscal",
+  "ano": 1980,
+  "autores": "BRASIL",
+  "veiculo": "Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l6830.htm (consultado em 23/11/2026; art. 1º)",
+  "uso": "cobrança judicial da dívida ativa (RIA, seção 4)"
+ },
+ {
+  "id": "cf_ec115",
+  "tipo": "norma",
+  "doi": null,
+  "titulo": "Constituição da República Federativa do Brasil de 1988, art. 5º, LXXIX (incluído pela Emenda Constitucional nº 115, de 2022)",
+  "ano": 2022,
+  "autores": "BRASIL",
+  "veiculo": "Disponível em: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (consultado em 23/11/2026)",
+  "uso": "proteção de dados pessoais como direito fundamental (RIA, seção 1)"
+ },
+ {
+  "id": "estatuto_idoso",
+  "tipo": "norma",
+  "doi": null,
+  "titulo": "Lei nº 10.741, de 1º de outubro de 2003 — Estatuto da Pessoa Idosa",
+  "ano": 2003,
+  "autores": "BRASIL",
+  "veiculo": "Disponível em: https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm (consultado em 23/11/2026; art. 1º, redação da Lei nº 14.423/2022: 60 anos ou mais)",
+  "uso": "idade de referência do Censo (60+) diferente da lei municipal (mais de 65) (E3)"
+ },
+ {
+  "id": "lbi",
+  "tipo": "norma",
+  "doi": null,
+  "titulo": "Lei nº 13.146, de 6 de julho de 2015 — Lei Brasileira de Inclusão da Pessoa com Deficiência",
+  "ano": 2015,
+  "autores": "BRASIL",
+  "veiculo": "Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm (consultado em 23/11/2026; arts. 2º e 4º)",
+  "uso": "terminologia e não discriminação da pessoa com deficiência (E3, RIA)"
+ },
+ {
+  "id": "palmas_ctm",
+  "tipo": "norma",
+  "doi": null,
+  "titulo": "Lei Complementar nº 285, de 31 de outubro de 2013 — Código Tributário do Município de Palmas, texto consolidado (versão de 21/02/2024)",
+  "ano": 2013,
+  "autores": "PALMAS (TO)",
+  "veiculo": "Disponível em: https://legislativo.palmas.to.gov.br/media/leis/lei-complementar-285-2013-10-31-21-2-2024-17-23-49.pdf (consultado em 23/11/2026; art. 20, II, a–d, e § 1º; art. 20, III)",
+  "uso": "base legal da isenção dos beneficiários protegidos (E3)"
+ },
+ {
+  "id": "anpd_poder_publico",
+  "tipo": "documentacao",
+  "doi": null,
+  "titulo": "Guia orientativo: Tratamento de dados pessoais pelo Poder Público",
+  "ano": 2024,
+  "autores": "AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS (ANPD)",
+  "veiculo": "Brasília: ANPD. Publicado em 22/11/2024, modificado em 23/01/2025. Disponível em: https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_tratamento_de_dados_pessoais_pelo_poder_publico (consultado em 23/11/2026)",
+  "uso": "tratamento pelo poder público e bases legais (RIA, seção 1; parecer simulado)"
+ },
+ {
+  "id": "anpd_encarregado",
+  "tipo": "documentacao",
+  "doi": null,
+  "titulo": "Guia Orientativo: Atuação do Encarregado pelo Tratamento de Dados Pessoais",
+  "ano": null,
+  "autores": "AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS (ANPD)",
+  "veiculo": "Brasília: ANPD. Disponível em: https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_da_atuacao_do_encarregado_anpd.pdf (consultado em 23/11/2026)",
+  "uso": "papel do encarregado como canal entre titular, controlador e ANPD (Model Card, contato)"
+ },
+ {
+  "id": "ibm_agentes",
+  "tipo": "documentacao",
+  "doi": null,
+  "titulo": "Governança de agentes de IA: grandes desafios, grandes oportunidades",
+  "ano": null,
+  "autores": "STRYKER, Cole",
+  "veiculo": "IBM Think (sem data na página). Disponível em: https://www.ibm.com/br-pt/think/insights/ai-agent-governance (consultado em 23/11/2026)",
+  "uso": "controles de governança do agente de programação que executou a sprint (README da Sprint 5)"
+ },
+ {
+  "id": "conexaoto2026",
+  "tipo": "documentacao",
+  "doi": null,
+  "titulo": "Prefeitura de Palmas isenta mais de 30 mil imóveis do IPTU 2026",
+  "ano": 2026,
+  "autores": "CONEXÃO TOCANTINS",
+  "veiculo": "Notícia de 14/02/2026. Disponível em: https://conexaoto.com.br/2026/02/14/prefeitura-de-palmas-isenta-mais-de-30-mil-imoveis-do-iptu-2026 (consultado em 23/11/2026)",
+  "uso": "30.304 imóveis isentos em 2026, somando os incisos II e III do art. 20: referência para a taxa-alvo hipotética (E3)"
+ },
+ {
+  "id": "conexaoto2025",
+  "tipo": "documentacao",
+  "doi": null,
+  "titulo": "Prefeitura de Palmas isenta mais de 31 mil contribuintes do IPTU 2025",
+  "ano": 2025,
+  "autores": "CONEXÃO TOCANTINS",
+  "veiculo": "Notícia de 19/02/2025. Disponível em: https://www.conexaoto.com.br/2025/02/19/prefeitura-de-palmas-isenta-mais-de-31-mil-contribuintes-do-iptu-2025 (consultado em 23/11/2026)",
+  "uso": "isenção automática (inciso III) e requerimento anual dos grupos do inciso II (E3)"
+ },
+ {
+  "id": "aula04_gdpr",
+  "tipo": "material",
+  "doi": null,
+  "titulo": "GDPR e Governança de Dados: análise comparativa de requisitos legais GDPR × LGPD (Aula 04)",
+  "ano": 2026,
+  "autores": "BRITO, George R.",
+  "veiculo": "Material didático do Módulo 7 (Ética em Dados, Impactos Sociais e LGPD), BIINAR/UFT, 2026; slides 5, 9, 14, 16 e 18",
+  "uso": "accountability, ROPA, RIPD/DPIA, transferência internacional e conformidade contínua (RIA)"
+ },
+ {
+  "id": "enunciado_s5",
+  "tipo": "material",
+  "doi": null,
+  "titulo": "Tarefa do Projeto Integrador — Sprint 5: Governança e Ética (Model Card, fairness e Relatório de Impacto Algorítmico)",
+  "ano": 2026,
+  "autores": "PRATA, David Nadler (coord.)",
+  "veiculo": "UFT/BIINAR, Eixo II, 2026/2",
+  "uso": "entregáveis E1–E4, rubrica e combinados da sprint"
+ },
+ {
+  "id": "benjamini1995",
+  "tipo": "artigo",
+  "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+  "titulo": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+  "ano": 1995,
+  "uso": "correção para testes múltiplos das correlações da carteira da coordenação (anexo B)"
+ },
+ {
+  "id": "chirico2019",
+  "tipo": "artigo",
+  "doi": "10.17310/ntj.2019.3.01",
+  "titulo": "Deterring Property Tax Delinquency in Philadelphia: An Experimental Evaluation of Nudge Strategies",
+  "ano": 2019,
+  "uso": "cartas com ameaça de sanção são as mais eficazes com contribuintes atrasados (anexo B)"
+ },
+ {
+  "id": "dirick2017",
+  "tipo": "artigo",
+  "doi": "10.1057/s41274-016-0128-9",
+  "titulo": "Time to default in credit scoring using survival analysis: a benchmark study",
+  "ano": 2017,
+  "uso": "modelo de cura em mistura para o tempo até o evento (forma da regra de recuperação, anexo B)"
+ },
+ {
+  "id": "gering2021",
+  "tipo": "artigo",
+  "doi": "10.21527/2237-6453.2021.55.10665",
+  "titulo": "Determinantes da Inadimplência do IPTU no Município de Santa Maria/RS",
+  "ano": 2021,
+  "uso": "valor tributável e localização do imóvel influenciam a inadimplência do IPTU (anexo B)"
+ },
+ {
+  "id": "gobbo2021",
+  "tipo": "artigo",
+  "doi": "10.36810/rde.v3i50.7171",
+  "titulo": "IPTU no município de Ponta Grossa: inadimplência e sua correlação com a segregação residencial",
+  "ano": 2021,
+  "uso": "inadimplência de IPTU maior onde o valor venal médio é menor (anexo B)"
+ },
+ {
+  "id": "mcfadden1989",
+  "tipo": "artigo",
+  "doi": "10.2307/1913621",
+  "titulo": "A Method of Simulated Moments for Estimation of Discrete Response Models Without Numerical Integration",
+  "ano": 1989,
+  "uso": "lógica de calibrar parâmetros reproduzindo momentos observados (anexo B)"
+ },
+ {
+  "id": "oecd2014",
+  "tipo": "artigo",
+  "doi": "10.1787/9789264223257-en",
+  "titulo": "Working Smarter in Tax Debt Management",
+  "ano": 2014,
+  "uso": "diferenciar devedores para decidir como garantir o pagamento (anexo B)"
+ },
+ {
+  "id": "stepanova2002",
+  "tipo": "artigo",
+  "doi": "10.1287/opre.50.2.277.426",
+  "titulo": "Survival Analysis Methods for Personal Loan Data",
+  "ano": 2002,
+  "uso": "riscos proporcionais e variáveis de comportamento para o tempo até o evento (anexo B)"
+ },
+ {
+  "id": "vaupel1979",
+  "tipo": "artigo",
+  "doi": "10.2307/2061224",
+  "titulo": "The impact of heterogeneity in individual frailty on the dynamics of mortality",
+  "ano": 1979,
+  "uso": "heterogeneidade faz a taxa agregada cair com a idade: dívida antiga recupera menos (anexo B)"
+ },
+ {
+  "id": "siconfi_dca",
+  "tipo": "documentacao",
+  "doi": null,
+  "titulo": "Declaração de Contas Anuais (DCA), Anexo I-AB — balanço patrimonial do Município de Palmas (TO), exercícios de 2015 a 2025",
+  "ano": null,
+  "autores": "BRASIL. Tesouro Nacional (SICONFI)",
+  "veiculo": "API de dados do SICONFI: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca (coletado em 23/11/2026 por scripts/coletar_estoque_divida_ativa.py)",
+  "uso": "estoque de dívida ativa tributária: denominador da taxa real de recuperação (anexo B)"
+ },
+ {
+  "id": "poc_coordenacao",
+  "tipo": "material",
+  "doi": null,
+  "titulo": "Prova de conceito — Inteligência Tributária de Palmas-TO: carteira sintética de contribuintes (src/sintetico.py)",
+  "ano": 2026,
+  "autores": "PRATA, David Nadler (coord.)",
+  "veiculo": "Material da coordenação do PI2, UFT/BIINAR, Eixo II, 2026/2; carteira recebida como DADOS SPRINT 3/carteira_contribuintes.csv",
+  "uso": "benchmark externo das correlações para inadimplência e recuperação (anexo B)"
+ },
+ {
+  "id": "matthews1975",
+  "tipo": "artigo",
+  "doi": "10.1016/0005-2795(75)90109-9",
+  "titulo": "Comparison of the predicted and observed secondary structure of T4 phage lysozyme",
+  "ano": 1975,
+  "uso": "origem do coeficiente de correlação de Matthews (MCC), que resume a matriz de confusão (Model Card, seção 8)"
+ },
+ {
+  "id": "chicco2020",
+  "tipo": "artigo",
+  "doi": "10.1186/s12864-019-6413-7",
+  "titulo": "The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation",
+  "ano": 2020,
+  "uso": "por que o MCC é mais informativo que o F1 e a acurácia quando as classes são desbalanceadas (Model Card, seção 8)"
+ },
+ {
+  "id": "hoglund2017",
+  "tipo": "artigo",
+  "doi": "10.1016/j.eswa.2017.07.027",
+  "titulo": "Tax payment default prediction using genetic algorithm-based variable selection",
+  "ano": 2017,
+  "uso": "o histórico de pagamento do próprio contribuinte como núcleo da previsão de inadimplência tributária (anexo C)"
+ },
+ {
+  "id": "abedin2021",
+  "tipo": "artigo",
+  "doi": "10.1109/ACCESS.2020.3048018",
+  "titulo": "Tax Default Prediction Using Feature Transformation-Based Machine Learning",
+  "ano": 2021,
+  "uso": "transformações de variáveis (logaritmo, razões) melhoram a previsão de inadimplência tributária (anexo C)"
+ },
+ {
+  "id": "alm2016",
+  "tipo": "artigo",
+  "doi": "10.1016/j.regsciurbeco.2016.02.006",
+  "titulo": "Property tax delinquency and its spillover effects on nearby properties",
+  "ano": 2016,
+  "uso": "a inadimplência de IPTU se transmite a imóveis vizinhos: base da dimensão de inadimplência da quadra (anexo C)"
+ },
+ {
+  "id": "farewell1982",
+  "tipo": "artigo",
+  "doi": "10.2307/2529885",
+  "titulo": "The Use of Mixture Models for the Analysis of Survival Data with Long-Term Survivors",
+  "ano": 1982,
+  "uso": "origem do modelo de cura em mistura: parte dos indivíduos nunca terá o evento (alternativa 3, regra do pacote v3)"
+ },
+ {
+  "id": "amico2018",
+  "tipo": "artigo",
+  "doi": "10.1146/annurev-statistics-031017-100101",
+  "titulo": "Cure Models in Survival Analysis",
+  "ano": 2018,
+  "uso": "revisão dos modelos de cura: a fração que nunca terá o evento depende de covariáveis (alternativa 3)"
+ },
+ {
+  "id": "tong2012",
+  "tipo": "artigo",
+  "doi": "10.1016/j.ejor.2011.10.007",
+  "titulo": "Mixture cure models in credit scoring: If and when borrowers default",
+  "ano": 2012,
+  "uso": "cura em mistura no crédito, separando se e quando o evento ocorre (alternativa 3)"
+ },
+ {
+  "id": "alm2014",
+  "tipo": "artigo",
+  "doi": "10.1177/152397211401400302",
+  "titulo": "Detroit Property Tax Delinquency: Social Contract in Crisis",
+  "ano": 2014,
+  "uso": "inadimplência de imposto predial maior em imóveis de menor valor e não ocupados pelo dono: base da dimensão de desocupação (alternativa 3)"
+ },
+ {
+  "id": "oflaherty1990",
+  "tipo": "artigo",
+  "doi": "10.1016/0094-1190(90)90030-Q",
+  "titulo": "The option value of tax delinquency: Theory",
+  "ano": 1990,
+  "uso": "multa baixa e cobrança lenta tornam racional esperar e levam ao abandono (alternativa 3)"
+ },
+ {
+  "id": "kriebel2020",
+  "tipo": "artigo",
+  "doi": "10.1111/eufm.12242",
+  "titulo": "Forecasting recoveries in debt collection: Debt collectors and information production",
+  "ano": 2020,
+  "uso": "a informação produzida sobre o devedor melhora a previsão da recuperação (alternativa 3, sensibilidade do M2)"
+ }
+]

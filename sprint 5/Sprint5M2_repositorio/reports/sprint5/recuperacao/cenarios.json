@@ -1,0 +1,216 @@
+{
+  "alvo_mediana_taxa_real": 0.04058481773213126,
+  "taxa_real_min": 0.018547813859459812,
+  "taxa_real_max": 0.07042863210129693,
+  "anos": [
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "faixa_viavel_pi": [
+    {
+      "pi": 0.15,
+      "viavel": false,
+      "lambda": 19.999999999999996,
+      "mediana_pagamento_anos": 0.03465735902799727,
+      "primeiro_ano": 0.14999999969082695
+    },
+    {
+      "pi": 0.2,
+      "viavel": false,
+      "lambda": 19.999999999999996,
+      "mediana_pagamento_anos": 0.03465735902799727,
+      "primeiro_ano": 0.1999999995877693
+    },
+    {
+      "pi": 0.25,
+      "viavel": true,
+      "lambda": 0.438498683559672,
+      "mediana_pagamento_anos": 1.5807280763834268,
+      "primeiro_ano": 0.08874898756826749
+    },
+    {
+      "pi": 0.3,
+      "viavel": true,
+      "lambda": 0.22613568032768572,
+      "mediana_pagamento_anos": 3.0651827237326223,
+      "primeiro_ano": 0.0607170376936308
+    },
+    {
+      "pi": 0.34,
+      "viavel": true,
+      "lambda": 0.17045144591097086,
+      "mediana_pagamento_anos": 4.066537405156337,
+      "primeiro_ano": 0.0532834286022993
+    },
+    {
+      "pi": 0.36,
+      "viavel": true,
+      "lambda": 0.15248545998479135,
+      "mediana_pagamento_anos": 4.545660816638377,
+      "primeiro_ano": 0.05091430409765079
+    },
+    {
+      "pi": 0.38,
+      "viavel": false,
+      "lambda": 0.13870154854160324,
+      "mediana_pagamento_anos": 4.9974004461243435,
+      "primeiro_ano": 0.049214640543520156
+    },
+    {
+      "pi": 0.4,
+      "viavel": false,
+      "lambda": 0.13870154854160324,
+      "mediana_pagamento_anos": 4.9974004461243435,
+      "primeiro_ano": 0.0518048847826528
+    },
+    {
+      "pi": 0.45,
+      "viavel": false,
+      "lambda": 0.13870154854160324,
+      "mediana_pagamento_anos": 4.9974004461243435,
+      "primeiro_ano": 0.058280495380484396
+    },
+    {
+      "pi": 0.5,
+      "viavel": false,
+      "lambda": 0.13870154854160324,
+      "mediana_pagamento_anos": 4.9974004461243435,
+      "primeiro_ano": 0.06475610597831599
+    },
+    {
+      "pi": 0.7,
+      "viavel": false,
+      "lambda": 0.13870154854160324,
+      "mediana_pagamento_anos": 4.9974004461243435,
+      "primeiro_ano": 0.09065854836964238
+    }
+  ],
+  "lambda_pi_030_nos_quartis_da_taxa": {
+    "0.25": 0.18088586820313707,
+    "0.75": 0.28661185023572433
+  },
+  "calibracao_lambda": {
+    "0.3": {
+      "lam": 0.22613568032768572,
+      "exata": true,
+      "raizes": [
+        0.22613568032768572
+      ],
+      "mediana_pagamento_anos": 3.0651827237326223
+    },
+    "0.25": {
+      "lam": 0.438498683559672,
+      "exata": true,
+      "raizes": [
+        0.438498683559672
+      ],
+      "mediana_pagamento_anos": 1.5807280763834268
+    },
+    "0.36": {
+      "lam": 0.15248545998479135,
+      "exata": true,
+      "raizes": [
+        0.15248545998479135
+      ],
+      "mediana_pagamento_anos": 4.545660816638377
+    }
+  },
+  "primeiro_ano_por_pi": {
+    "0.3": 0.0607170376936308,
+    "0.25": 0.08874898756826749,
+    "0.36": 0.05091430409765079
+  },
+  "cenarios": [
+    {
+      "cenario": "estrutura, sem heterogeneidade (π = 0,30)",
+      "pi": 0.3,
+      "lambda": 0.22613568032768572,
+      "g_valor": 0.0,
+      "g_hist": 0.0,
+      "familia": "regressao_logistica",
+      "supera_referencia": true,
+      "roc_auc": 0.5554573551457203,
+      "average_precision": 0.055664353362178606,
+      "prevalencia": 0.04760563797779787,
+      "ganho_brier_sobre_constante": 0.0024106718943707195,
+      "fila_q1": 0.01881152023332118,
+      "fila_q5": 0.4126029837452683,
+      "spearman_fila_principal": 0.9780522049385386
+    },
+    {
+      "cenario": "π = 0,25, heterogeneidade moderada",
+      "pi": 0.25,
+      "lambda": 0.438498683559672,
+      "g_valor": 0.5,
+      "g_hist": -0.5,
+      "familia": "regressao_logistica",
+      "supera_referencia": true,
+      "roc_auc": 0.6517264162107654,
+      "average_precision": 0.102660467191442,
+      "prevalencia": 0.055876205035410104,
+      "ganho_brier_sobre_constante": 0.03933830574149477,
+      "fila_q1": 0.009624639076034648,
+      "fila_q5": 0.5139240506329114,
+      "spearman_fila_principal": 0.9580894293795706
+    },
+    {
+      "cenario": "π = 0,30, heterogeneidade moderada",
+      "pi": 0.3,
+      "lambda": 0.22613568032768572,
+      "g_valor": 0.5,
+      "g_hist": -0.5,
+      "familia": "regressao_logistica",
+      "supera_referencia": true,
+      "roc_auc": 0.6084221955442383,
+      "average_precision": 0.0805686827190406,
+      "prevalencia": 0.04977811207220759,
+      "ganho_brier_sobre_constante": 0.01461523002302989,
+      "fila_q1": 0.008671573271150623,
+      "fila_q5": 0.524731182795699,
+      "spearman_fila_principal": 0.9569066171992625
+    },
+    {
+      "cenario": "π = 0,36, heterogeneidade moderada",
+      "pi": 0.36,
+      "lambda": 0.15248545998479135,
+      "g_valor": 0.5,
+      "g_hist": -0.5,
+      "familia": "regressao_logistica",
+      "supera_referencia": true,
+      "roc_auc": 0.6021636247298693,
+      "average_precision": 0.06701497221428168,
+      "prevalencia": 0.04561211187485186,
+      "ganho_brier_sobre_constante": 0.006899647553166188,
+      "fila_q1": 0.011004923255140457,
+      "fila_q5": 0.5008092485549133,
+      "spearman_fila_principal": 0.9815414315508775
+    },
+    {
+      "cenario": "π = 0,30, heterogeneidade forte",
+      "pi": 0.3,
+      "lambda": 0.22613568032768572,
+      "g_valor": 1.0,
+      "g_hist": -1.0,
+      "familia": "regressao_logistica",
+      "supera_referencia": true,
+      "roc_auc": 0.6789142809957522,
+      "average_precision": 0.1040586639274567,
+      "prevalencia": 0.05071618037135279,
+      "ganho_brier_sobre_constante": 0.031000583589811948,
+      "fila_q1": 0.005889624082018469,
+      "fila_q5": 0.5655552770117824,
+      "spearman_fila_principal": 0.8811614846915988
+    }
+  ],
+  "oficial_v2": {
+    "roc_auc_m2": 0.5072,
+    "nota": "regra de 12% ao ano, constante"
+  }
+}

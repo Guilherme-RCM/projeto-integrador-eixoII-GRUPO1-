@@ -1,0 +1,10 @@
+{
+  "fonte": "carteira SINTÉTICA da prova de conceito da coordenação do PI2 (Prof. Dr. David Nadler Prata), gerada por src/sintetico.py e calibrada por agregados oficiais da Sefin; nenhum registro de pessoa real",
+  "recebida_como": "DADOS SPRINT 3/carteira_contribuintes.csv (pasta Downloads do integrante, 23/11/2026)",
+  "sha256": "a3c8b7c4f7c1b58742b3f12151c9812de5d6226f59ebdbeb7fce9ffc1af77487",
+  "sha256_copia_do_repositorio_da_poc": "0646fea78b8027a170d4e34710fe42f5cb9f26caf6c4beadce0f7b92f855e3a7",
+  "conteudo_identico_ao_da_poc": true,
+  "diferenca_de_bytes": "só o fim de linha (CRLF na cópia da PoC, LF nesta); 20.000 linhas e 17 colunas iguais valor a valor, conferido em 23/11/2026",
+  "pseudonimo": "id_contribuinte = 16 primeiros dígitos do SHA-256 de um índice, sem segredo: reversível por quem conhece a regra; aceitável só porque os dados são sintéticos (com dado real, usar HMAC com segredo guardado à parte)",
+  "uso_no_projeto": "só benchmark externo das correlações para os dois alvos (anexo B do RIA); não treina nem pontua o pacote v2"
+}

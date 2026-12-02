@@ -1,0 +1,61 @@
+# Protocolo da análise de governança da Sprint 5 (RIA, seções 2 e 3), PRÉ-REGISTRADO.
+#
+# Escrito e commitado em 23/11/2026, enquanto o pacote v2 treinava e antes de qualquer número do v2 ser
+# lido. Os números do v1 (Sprint 4) já eram conhecidos — Q1 com 59,9% de marcados e 42,9% de falsos
+# positivos contra 15,1% e 10,7% no Q5 —, e isso é declarado no RIA. O que fica fixado aqui é o que
+# não pode ser escolhido depois de ver o resultado: grupos, métricas, intervalos, o critério de adoção
+# da mitigação e a regra que escolhe o exemplo de explicação (para evitar escolha seletiva).
+versao: "1.0.0"
+semente: 20261123
+
+fontes:
+  protocolo_modelos: configs/sprint5_v3.yaml   # alternativa 3 (pacote v3); critérios iguais aos do v2
+  predicoes_m1: reports/sprint5/predicoes_m1.csv.gz
+  predicoes_m2: reports/sprint5/predicoes_m2.csv.gz
+  lote: reports/sprint5/lote
+saida: reports/sprint5/governanca
+
+# Seção 2 do RIA: dois testes exigidos e uma lente complementar.
+#  - paridade demográfica: taxa de marcados (previsão positiva ou entrada na lista) por grupo;
+#  - igualdade de oportunidade: taxa de verdadeiros positivos (recall) por grupo (Hardt et al., 2016);
+#  - igualdade de falsos positivos: num uso de cobrança, o dano recai sobre quem pagaria e foi marcado.
+# Resumo de cada teste: diferença = máximo − mínimo entre grupos; razão = mínimo / máximo (critério dos
+# 4/5 como sinal de alerta, com as ressalvas de Roth et al., 2006). Intervalos de 95%: Wilson para cada
+# taxa (Brown et al., 2001) e bootstrap por imóvel para as diferenças e razões.
+equidade:
+  grupos: [quintil_renda, regiao, cd_setor]
+  grupos_com_bootstrap: [quintil_renda, regiao]   # 635 setores: dispersão e piores setores, sem bootstrap
+  suporte_minimo: 30
+  confianca: 0.95
+  reamostras_bootstrap: 1000
+  razao_alerta: 0.8
+  lista_de_acao:
+    fracao_topo: 0.10          # a fila de cobrança: 10% dos devedores com maior valor esperado
+    ordem: valor_esperado_centavos
+
+# Mitigação: duas técnicas medidas, com o critério de adoção fixado antes de medir.
+#  (a) limiares por quintil de renda ajustados na VALIDAÇÃO para igualar a taxa de falsos positivos à
+#      taxa global da validação (pós-processamento; Hardt et al., 2016), aplicados uma única vez no teste;
+#  (b) reponderação de Kamiran e Calders (2012): peso P(g)P(y)/P(g,y) no treino do M1, mesma família e
+#      mesmos hiperparâmetros do v2, limiar de F1 máximo na validação.
+# Uma técnica é ADOTADA no modelo só se, no teste, cumprir as três condições ao mesmo tempo:
+mitigacao:
+  grupo: quintil_renda
+  criterio_adocao:
+    reducao_minima_diferenca_fp: 0.50     # a diferença máx−mín de falsos positivos cai pelo menos à metade
+    perda_maxima_recall_global: 0.05      # em pontos absolutos (0,05 = 5 pontos percentuais)
+    perda_maxima_precisao_global: 0.05
+  # Se nenhuma técnica passar, nenhuma é adotada no modelo e o RIA registra o motivo; a medida de política
+  # (gradação da ação com revisão humana) vale em qualquer caso, porque não depende do modelo.
+
+# Seção 3 do RIA: explicação exata (SHAP linear) do M1, que é uma regressão logística sobre atributos
+# padronizados pela média do treino: φⱼ = βⱼ · xⱼ (padronizado) e φ₀ = intercepto (Lundberg e Lee, 2017).
+explicacao:
+  tarefa: M1
+  exemplo: maior_risco_no_teste            # o crédito de maior risco previsto no teste de 2025
+  contraste: maior_risco_no_quintil_5      # o de maior risco entre os imóveis do quintil de renda mais alta
+  fatores_na_carta: 3
+  tolerancia_fidelidade: 1.0e-9            # |Σφ + φ₀ − logito(p)| máximo aceito, em todo o teste
+  vizinhos_estabilidade: 20
+  reamostras_importancia: 10               # permutation_importance na validação (average_precision)
+  atributos_acionaveis: [debitos_abertos_t0]   # o que o contribuinte pode mudar (contrafactual; Wachter et al., 2017)
