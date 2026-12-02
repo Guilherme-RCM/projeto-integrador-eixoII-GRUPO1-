@@ -1,4 +1,4 @@
-name: Qualidade e Governanca PI2 (A01-A15)
+name: Qualidade e Governanca PI2 (Pacote v3 + Gates A01-A15)
 
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Instalar dependencias de teste
+      - name: Instalar dependencias leves de teste
         run: |
           python -m pip install --upgrade pip
           pip install pytest pytest-bdd numpy pandas pyyaml
@@ -40,31 +40,26 @@ jobs:
           pytest tests/test_camadas.py tests/test_qualidade.py tests/test_tabelas.py \
                  tests/test_coleta_politica.py tests/test_remediacao_s3_a07_a10_v01.py -v
 
-  modelos-e-governanca:
-    name: Sprint 4 (ML/Contratos) e Sprint 5 (Gate Critico A01-A03)
+  modelos-e-governanca-v3:
+    name: Sprint 4 e Sprint 5 (Pacote Canonico v3 + Verificador 12 Controles)
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Instalar dependencias cientificas e de governanca
+        working-directory: sprint 5/Sprint5M2_repositorio
         run: |
           python -m pip install --upgrade pip
-          pip install -r "sprint 4/requirements.txt" -r "sprint 4/requirements-dev.txt"
-      - name: Contratos arquiteturais import-linter e Suite Temporal ML (Sprint 4 — A08/A14)
-        working-directory: sprint 4
+          pip install -r requirements-dev.txt
+      - name: Contratos import-linter, Governanca IPTU Social e Suite v3
+        working-directory: sprint 5/Sprint5M2_repositorio
         run: |
-          lint-imports --no-cache --no-logo --config pyproject.toml
-          pytest tests/ml/test_publicacao.py tests/ml/test_dados_tempo.py \
-                 tests/ml/test_divisao_protocolo.py tests/ml/test_avaliacao.py \
-                 tests/ml/test_remediacao_a08_a14.py -v
-      - name: Gate Eliminatorio A01 (Intersecao Zero), A02 (MVP Limpo) e 15 Controles E4
-        working-directory: sprint 5/E4
-        run: |
-          pytest tests -v
-          python codigo/verificar_portfolio_e4.py
+          lint-imports --no-cache --no-logo
+          pytest tests/governanca tests/ml tests/vetorial tests/test_remediacao_a06_a13_a14.py -q
+          python scripts/verificar_sprint5.py
       - name: Ensaio Ponta a Ponta de Prontidao para a Banca (ENT-10)
         run: |
           python scripts/ensaio_defesa_ponta_a_ponta.py

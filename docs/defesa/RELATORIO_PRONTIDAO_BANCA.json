@@ -1,6 +1,6 @@
 {
-  "projeto": "Sistema de Inteligencia Tributaria — Priorizacao da Divida Ativa de Palmas-TO (Grupo 1)",
-  "data_verificacao_utc": "2026-12-01T18:47:48.254744+00:00",
+  "projeto": "Sistema de Inteligencia Tributaria — Priorizacao da Divida Ativa de Palmas-TO (Grupo 1 · Pacote v3)",
+  "data_verificacao_utc": "2026-12-02T01:26:34.820447+00:00",
   "total_etapas": 5,
   "etapas_aprovadas": 5,
   "pronto_para_defesa_banca": true,
@@ -40,20 +40,27 @@
       "etapa": "E4_Sprint4_Checksums_ML_e_Isolamento_Sintetico",
       "aprovado": true,
       "detalhes": {
-        "artefatos_v1_integros_a08": 6,
-        "preservar_blob_original_default_false_a14": true,
+        "artefatos_v3_conferidos_sha256_a08": 6,
         "bloqueio_documento_nao_sintetico_a14": true
       }
     },
     {
-      "etapa": "E5_Sprint5_Portfolio_15_Controles_e_Gate_A01",
+      "etapa": "E5_Sprint5_Pacote_v3_Cura_Mistura_e_Gate_A01",
       "aprovado": true,
       "detalhes": {
-        "controles_e4": "15/15",
-        "id_lote_governado_ativo": "20261201T083000-a01f5e",
-        "devedores_elegiveis": 37863,
-        "creditos_elegiveis": 56458,
-        "protegidos_expostos": 0
+        "versao_modelo": "sprint5-v3",
+        "lote_ativo": "20261124T124459-a74fce",
+        "imoveis_protegidos_excluidos": 5473,
+        "devedores_cobraveis_m2": 53078,
+        "creditos_cobraveis_m2": 84127,
+        "protegidos_expostos": {
+          "creditos_m2": 0,
+          "devedores_m2": 0,
+          "risco_m1": 0
+        },
+        "m1_roc_auc": 0.74,
+        "m2_roc_auc": 0.633,
+        "pdfs_e_zero_placeholders": true
       }
     }
   ]
