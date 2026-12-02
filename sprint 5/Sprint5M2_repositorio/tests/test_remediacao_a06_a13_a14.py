@@ -120,3 +120,16 @@ def test_a01_a15_bloqueia_reativacao_acidental_lote_s4_e_confere_licenca(monkeyp
     monkeypatch.delenv("PI2_PERMITIR_LOTE_HISTORICO_S4", raising=False)
     with pytest.raises(ErroLote, match="Gate A01"):
         servico_qt.pastas_padrao()
+
+
+def test_painel_streamlit_principal_exibe_atestado_iptu_social_no_lote_v3(monkeypatch) -> None:
+    from streamlit.testing.v1 import AppTest
+
+    monkeypatch.delenv("PI2_LOTE_SPRINT4", raising=False)
+    monkeypatch.delenv("PI2_MODELOS_SPRINT4", raising=False)
+    at = AppTest.from_file(str(RAIZ_REPO / "app" / "painel_sprint4.py"), default_timeout=120).run()
+    assert not at.exception
+    assert len(at.tabs) == 4
+    assert any("5.473 imóveis protegidos" in s.value and "0 imóveis protegidos expostos" in s.value for s in at.success)
+    assert at.metric[0].value == "84.127"
+    assert at.metric[1].value == "53.078"

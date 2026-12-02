@@ -5,9 +5,9 @@ Bem-vindo(a) à vitrine documental do **Grupo 1** (*Sistema de Inteligência Tri
 ## 1. Os Três Componentes Oficiais da Fase Final (`E2`)
 
 1. **Componente A — MVP Técnico Integrado e Governado (`sprint5-v3`, Lote `20261124T124459-a74fce`)**
-   - Documentação e guia executável: [`Sprint5M2_repositorio/README.md`](../sprint%205/Sprint5M2_repositorio/README.md) · [`E4_mvp.md`](../sprint%205/Sprint5M2_repositorio/docs/sprint4/E4_mvp.md)
-   - Capturas das 5 telas Qt sobre o lote `v3` (`53.078` devedores cobráveis, `0` protegidos expostos): [`sprint 5/E4_Portfolio/painel/`](../sprint%205/E4_Portfolio/painel)
-   - Certificado dos `12/12` controles de governança da Sprint 5: [`verificacoes.json`](../sprint%205/E4_Portfolio/verificacoes.json)
+   - Painel Principal em **Streamlit** (`app/painel_sprint4.py`) e Contingência Desktop Qt (`app/qt/`): [`Sprint5M2_repositorio/README.md`](../sprint%205/Sprint5M2_repositorio/README.md) · [`E4_mvp.md`](../sprint%205/Sprint5M2_repositorio/docs/sprint4/E4_mvp.md)
+   - Capturas de contingência sobre o lote `v3` (`53.078` devedores cobráveis, `0` protegidos expostos): [`sprint 5/E4_Portfolio/painel/`](../sprint%205/E4_Portfolio/painel)
+   - Registro histórico dos controles de governança da Sprint 5: [`verificacoes.json`](../sprint%205/E4_Portfolio/verificacoes.json)
 2. **Componente B — Model Card Consolidado (`v3` — Mitchell et al., 2019)**
    - [`MODEL_CARD.md`](../sprint%205/Sprint5M2_repositorio/docs/sprint5/MODEL_CARD.md) · [`MODEL_CARD.pdf`](../sprint%205/E1_Model_Card/MODEL_CARD.pdf) · [`dicionario_variaveis.csv`](../sprint%205/E1_Model_Card/dicionario_variaveis.csv) · [`desempenho.json`](../sprint%205/E1_Model_Card/desempenho.json)
 3. **Componente C — Relatório de Impacto Algorítmico (RIA), Anexos B/C, IPTU Social e Adoção Sefin**
@@ -19,7 +19,7 @@ Bem-vindo(a) à vitrine documental do **Grupo 1** (*Sistema de Inteligência Tri
 
 ## 2. Trilha Completa por Etapa (Da Engenharia de Software à Defesa)
 
-- **Módulo 2 — Engenharia de Software:** [`Atividade Final engenharia de software/Documentos/README.md`](../Atividade%20Final%20engenharia%20de%20software/Documentos/README.md)
+- **Módulo 2 — Engenharia de Software:** [`Atividade Final Engenharia de software/Documentos/README.md`](../Atividade%20Final%20Engenharia%20de%20software/Documentos/README.md)
 - **Sprint 0 (18/08) — Análise Quantitativa e Variáveis Candidatas:** [`sprint0/README.md`](sprint0/README.md)
 - **Sprint 1 / Pasta `sprint 2` (30/09) — Estruturas (Big-O), ER 3FN e MySQL 8.4:** [`sprint 2/README.md`](../sprint%202/README.md) · [`COMO_O_SISTEMA_FUNCIONA.md`](../sprint%202/COMO_O_SISTEMA_FUNCIONA.md)
 - **Sprint 2 / Pasta `sprint 3` + Módulo 5 (27/10) — Coleta RFC 9309, Pipeline ETL, BI e EDA:** [`sprint 3/README.md`](../sprint%203/README.md) · [`EDA.md`](../sprint%203/docs/sprint3/EDA.md)

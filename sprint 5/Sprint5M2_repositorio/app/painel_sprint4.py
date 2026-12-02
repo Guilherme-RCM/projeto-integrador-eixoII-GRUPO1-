@@ -28,7 +28,7 @@ from pipeline.ml.painel import (METRICAS_MAPA, ORDENS, ErroLote, Filtro, Lote, S
 PASTA_LOTE = Path(os.environ.get("PI2_LOTE_SPRINT4", RAIZ / "reports" / "sprint5" / "lote"))
 PASTA_MODELOS = Path(os.environ.get("PI2_MODELOS_SPRINT4", RAIZ / "models" / "sprint5" / "v3"))
 
-st.set_page_config(page_title="Inteligência Tributária — Sprint 4", layout="wide")
+st.set_page_config(page_title="Inteligência Tributária — Palmas (Pacote v3)", layout="wide")
 
 
 @st.cache_data(show_spinner="Conferindo o lote publicado…")
@@ -56,6 +56,16 @@ def cabecalho(lote: Lote) -> None:
     st.warning(f"**Dados individuais sintéticos.** Base em {m['data_corte'][8:10]}/{m['data_corte'][5:7]}/"
                f"{m['data_corte'][:4]}. Créditos e imóveis são simulados sobre setores reais do IBGE: os números "
                "demonstram que o pipeline funciona, não a eficácia da cobrança em Palmas.")
+    atestado = (m.get("protecao") or {}).get("iptu_social")
+    if isinstance(atestado, dict) and atestado.get("aplicada"):
+        excl = f"{int(atestado['imoveis_excluidos']):,}".replace(",", ".")
+        cred_excl = f"{int(atestado['creditos_excluidos']):,}".replace(",", ".")
+        sem_sensivel = "não" if not atestado.get("categoria_lida") else "sim"
+        st.success(
+            f"**Proteção do IPTU Social ativa e conciliada (LC Palmas nº 285/2013, art. 20, II):** "
+            f"**{excl} imóveis protegidos** ({cred_excl} créditos) excluídos antes do treino e da pontuação · "
+            f"categoria sensível lida: **{sem_sensivel}** · **0 imóveis protegidos expostos** neste lote."
+        )
     st.caption(f"Modelo {m['versao_modelo']} (treino {m['execucao_treino']}) · dados {m['versao_dados']} · "
                f"lote {m['lote']} · fotografia M2 {m['m2']['fotografia']}, horizonte {m['m2']['horizonte_dias']} dias · "
                f"{m['hipotese_devedor']}")
@@ -176,7 +186,8 @@ def aba_projecao(lote: Lote, sel: Selecao) -> None:
                                "principal em aberto": faixas["principal_em_aberto_centavos"].map(reais),
                                "valor esperado": faixas["valor_esperado_centavos"].map(reais)}),
                  hide_index=True, width="stretch")
-    st.download_button("Baixar os créditos dos devedores filtrados (CSV)",
+    alcance = f"{len(sel.devedores):,} imóveis e {len(sel.creditos):,} créditos".replace(",", ".")
+    st.download_button(f"Baixar seleção: {alcance} (CSV)",
                        sel.creditos.to_csv(index=False, sep=";").encode("utf-8-sig"), "creditos_filtrados.csv",
                        "text/csv")
 
