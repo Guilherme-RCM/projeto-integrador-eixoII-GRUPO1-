@@ -1,0 +1,8 @@
+# Leitura do lote e interface web; não instala Qt, MySQL nem ferramentas de treino.
+streamlit>=1.50,<2
+pydeck>=0.9,<1
+pandas>=2.2,<4
+numpy>=2.0,<3
+scikit-learn==1.9.1
+scipy>=1.10,<2
+joblib>=1.4,<2

@@ -1,0 +1,88 @@
+{
+  "arquivos": {
+    "comparacao_modelos.csv": "d4f56ead5619b6f0d23c76463c2fea4962f8d1871f78e232b887a7a256883614",
+    "creditos_m2.csv.gz": "f478a74ddc7985bb67dd30a46e80f3576324b079a7ddd06a4492f4d79320a3e7",
+    "devedores_m2.csv.gz": "5b68216dd32c45f66246535a63938285c771d4e1711750617718c5a63a329e8a",
+    "metricas_subgrupos.csv": "6bcd49bae373bd21d549208253b89db12a62908590cc6ecd474f5222f5a21a8a",
+    "risco_m1.csv.gz": "d1f320ae6bcc2b8b38bdf2fd5cf50580671e7754d3ead0f3df7dff0bffc30da2",
+    "selecao_validacao.csv": "1e6ae9fc66bdc1feb146f86b5f37dbedd9a4528351e93ef23cccdad4230b8f21",
+    "setores.geojson": "8c507afc248c75d80084b1af9af97ff8424f73ed7ef7bc028bd71ac7ca7cb603"
+  },
+  "codigo": {
+    "lote": {
+      "arvore_com_alteracoes": false,
+      "commit": "82b133175e3067b0110b810bb4ef9cc81c444c81"
+    },
+    "treino": {
+      "arvore_com_alteracoes": false,
+      "commit": "82b133175e3067b0110b810bb4ef9cc81c444c81"
+    }
+  },
+  "data_corte": "2026-07-31",
+  "execucao_treino": "20261124T123927-6c55fd",
+  "gerado_em": "2026-11-24T12:44:59-03:00",
+  "hipotese_devedor": "1 imóvel = 1 devedor sintético; não representa pessoa real",
+  "lote": "20261124T124459-a74fce",
+  "m1": {
+    "creditos": 105779,
+    "exercicio": 2025,
+    "limiar": 0.29885958567065485,
+    "t0": "2025-01-01"
+  },
+  "m2": {
+    "concilia": true,
+    "creditos": 84127,
+    "devedores": 53078,
+    "exclusoes": {
+      "a_vencer": 0,
+      "elegiveis_inscritos_e_abertos": 84127,
+      "pagos_ate_t0": 444768,
+      "total_base": 528895,
+      "vencidos_nao_inscritos": 0
+    },
+    "fotografia": "2026-07-31",
+    "horizonte_dias": 365,
+    "principal_em_aberto_centavos": 6221795708,
+    "rotulo": "futuro: projeção, sem métrica de acerto",
+    "valor_esperado_centavos": 412814081
+  },
+  "modelos_sha256": {
+    "M1": "83b33066fe09ee47fabca4be4cd05cc3084ab447083260470123e994eaf50f9d",
+    "M2": "65b4d30fdb68f359b85d7d69c6de025c10015dd24febb6bfb79701db6dc400e8"
+  },
+  "origem": "SINTETICO",
+  "politica": {
+    "faixa_alta": 0.66,
+    "faixa_media": 0.33,
+    "k_minimo_imoveis": 10,
+    "nota": "cortes de apresentação e supressão do protocolo aplicado; não são política pública"
+  },
+  "protecao": {
+    "iptu_social": {
+      "aplicada": true,
+      "cadastro_sha256": "0552fb19e840b559a31856bbf8e317568b51389497fbda408939bd867e627620",
+      "categoria_lida": false,
+      "concilia": true,
+      "creditos_cobraveis": 528895,
+      "creditos_excluidos": 27365,
+      "data_referencia": "2026-07-31",
+      "imoveis_do_cadastro_sem_credito": 0,
+      "imoveis_excluidos": 5473,
+      "imoveis_protegidos_vigentes": 5473,
+      "linhas_no_cadastro": 5473,
+      "m1_creditos_protegidos_nao_pontuados": 5473,
+      "m2_carteira_cobravel": 84127,
+      "m2_carteira_protegida_nao_pontuada": 5352,
+      "regra": "beneficiarios_fora_do_treino_e_da_pontuacao"
+    }
+  },
+  "protocolo": {
+    "definicao_sha256": "650626d29378e7c56d2b0990b8cce69c1a7f4952bfdc445a9f401442f1ed532c",
+    "sha256": "99d4940d2866782c67e41e9f1f941131899f820cb7292ea273f7a26c77a2f060",
+    "sha256_treino": "99d4940d2866782c67e41e9f1f941131899f820cb7292ea273f7a26c77a2f060",
+    "versao": "3.0.0"
+  },
+  "versao_dados": "2d5e889ce14b",
+  "versao_dados_treino": "2d5e889ce14b",
+  "versao_modelo": "sprint5-v3"
+}
